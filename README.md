@@ -114,6 +114,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [Nice3point Revit Templates](<https://github.com/Nice3point/RevitTemplates>) | Nice3point | Revit | open-source | Scaffolds .NET Revit add-in projects with multi-version project templates. |
 | [RevitDevTool](<https://github.com/Zhuangkh/RevitDevTool>) | Zhuangkh | Revit | open-source | Provides Revit development and debugging utilities, including transient geometry tracing. |
 | [RevitLookup](<https://github.com/lookup-foundation/RevitLookup>) | Lookup Foundation | Revit | open-source | Inspects Revit database elements, properties, parameters and object relationships. |
+| [specklepy](<https://speckle.systems/>) | specklesystems | Standalone | open-source | Provides a Python SDK to send and receive data from a Speckle Server and interact with the Speckle API. |
 
 <!-- END TOOLS -->
 

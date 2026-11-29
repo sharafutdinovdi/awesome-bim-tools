@@ -1,0 +1,19 @@
+{
+  "slug": "specklepy",
+  "name": "specklepy",
+  "vendor": "specklesystems",
+  "category": "developer",
+  "platforms": [
+    "Standalone"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Provides a Python SDK to send and receive data from a Speckle Server and interact with the Speckle API.",
+  "website": "https://speckle.systems/",
+  "addedAt": "2026-11-29",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/specklesystems/specklepy",
+  "license": "Apache-2.0",
+  "githubRepo": "specklesystems/specklepy",
+  "released": "2020-11-12",
+  "logo": "logos/specklepy.webp"
+}

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-21T00:00:00.000Z",
-  "count": 46,
+  "generatedAt": "2026-11-29T00:00:00.000Z",
+  "count": 47,
   "tools": [
     {
       "slug": "archeform-bim",
@@ -707,6 +707,25 @@
       "released": "2024-07-04",
       "source": "editor",
       "sourceUrl": "https://speckle.systems/integrations/revit"
+    },
+    {
+      "slug": "specklepy",
+      "name": "specklepy",
+      "vendor": "specklesystems",
+      "category": "developer",
+      "platforms": [
+        "Standalone"
+      ],
+      "pricing": "open-source",
+      "license": "Apache-2.0",
+      "oneLiner": "Provides a Python SDK to send and receive data from a Speckle Server and interact with the Speckle API.",
+      "website": "https://speckle.systems/",
+      "githubRepo": "specklesystems/specklepy",
+      "addedAt": "2026-11-29",
+      "released": "2020-11-12",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/specklesystems/specklepy",
+      "logo": "logos/specklepy.webp"
     },
     {
       "slug": "tablegen",
