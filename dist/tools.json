@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:00:00.000Z",
-  "count": 47,
+  "generatedAt": "2026-12-05T00:00:00.000Z",
+  "count": 48,
   "tools": [
     {
       "slug": "archeform-bim",
@@ -396,6 +396,25 @@
       "released": "2018-02-28",
       "source": "editor",
       "sourceUrl": "https://apps.autodesk.com/RVT/en/Detail/Index?id=2077603980990329161\u0026appLang=en\u0026os=Win64"
+    },
+    {
+      "slug": "mcp-server-for-revit-python",
+      "name": "mcp-server-for-revit-python",
+      "vendor": "mcp-servers-for-revit",
+      "category": "ai-mcp",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "open-source",
+      "license": "MIT",
+      "oneLiner": "Provides an MCP server and pyRevit Routes bridge to give LLMs access to Revit models and Python execution.",
+      "website": "https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python",
+      "githubRepo": "mcp-servers-for-revit/mcp-server-for-revit-python",
+      "addedAt": "2026-12-05",
+      "released": "2025-05-19",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python",
+      "logo": "logos/mcp-server-for-revit-python.webp"
     },
     {
       "slug": "mcp-servers-for-revit",

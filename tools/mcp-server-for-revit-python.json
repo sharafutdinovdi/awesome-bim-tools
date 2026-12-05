@@ -1,0 +1,19 @@
+{
+  "slug": "mcp-server-for-revit-python",
+  "name": "mcp-server-for-revit-python",
+  "vendor": "mcp-servers-for-revit",
+  "category": "ai-mcp",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Provides an MCP server and pyRevit Routes bridge to give LLMs access to Revit models and Python execution.",
+  "website": "https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python",
+  "addedAt": "2026-12-05",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/mcp-servers-for-revit/mcp-server-for-revit-python",
+  "license": "MIT",
+  "githubRepo": "mcp-servers-for-revit/mcp-server-for-revit-python",
+  "released": "2025-05-19",
+  "logo": "logos/mcp-server-for-revit-python.webp"
+}
