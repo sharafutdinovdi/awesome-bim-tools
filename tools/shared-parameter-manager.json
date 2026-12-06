@@ -1,0 +1,17 @@
+{
+  "slug": "shared-parameter-manager",
+  "name": "Shared Parameter Manager",
+  "vendor": "Trisita Engineering LLP",
+  "category": "data",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "free",
+  "oneLiner": "Edits shared parameters in bulk, imports and exports Excel data, and validates parameters in Revit.",
+  "website": "https://marketplace.autodesk.com/apps/a8fb4d2d-e1ef-45ba-854c-ec957b2464d7",
+  "addedAt": "2026-12-06",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/a8fb4d2d-e1ef-45ba-854c-ec957b2464d7",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/a8fb4d2d-e1ef-45ba-854c-ec957b2464d7",
+  "released": "2026-09-21"
+}

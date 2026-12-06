@@ -1,0 +1,17 @@
+{
+  "slug": "bimroom",
+  "name": "bimroom",
+  "vendor": "Bimform AG",
+  "category": "data",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "free",
+  "oneLiner": "Provides access to generic and manufacturer BIM objects to search, place, and replace directly within Revit.",
+  "website": "https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c",
+  "addedAt": "2026-12-06",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c",
+  "released": "2026-01-13"
+}

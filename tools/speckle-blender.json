@@ -1,0 +1,19 @@
+{
+  "slug": "speckle-blender",
+  "name": "speckle-blender",
+  "vendor": "specklesystems",
+  "category": "interop-ifc",
+  "platforms": [
+    "Blender"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Provides a Blender connector to get CAD and BIM models into other software.",
+  "website": "https://speckle.systems/integrations/blender",
+  "addedAt": "2026-12-06",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/specklesystems/speckle-blender",
+  "license": "Apache-2.0",
+  "githubRepo": "specklesystems/speckle-blender",
+  "released": "2021-03-16",
+  "logo": "logos/speckle-blender.webp"
+}

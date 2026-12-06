@@ -1,0 +1,17 @@
+{
+  "slug": "cable-modeling",
+  "name": "Cable Modeling",
+  "vendor": "ABM_Engineer",
+  "category": "mep",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Creates cables as conduits over existing cable trays in host or linked models and facilitates cable BOQ.",
+  "website": "https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf",
+  "addedAt": "2026-12-06",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf",
+  "released": "2024-12-05"
+}

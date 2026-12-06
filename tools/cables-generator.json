@@ -1,0 +1,17 @@
+{
+  "slug": "cables-generator",
+  "name": "Cables Generator",
+  "vendor": "BIM Minutes",
+  "category": "mep",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Creates cables lying over trays or between Electrical Manholes.",
+  "website": "https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc",
+  "addedAt": "2026-12-06",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc",
+  "released": "2024-06-27"
+}

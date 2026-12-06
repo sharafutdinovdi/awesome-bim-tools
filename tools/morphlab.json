@@ -1,0 +1,17 @@
+{
+  "slug": "morphlab",
+  "name": "MorphLab",
+  "vendor": "MorphBIM",
+  "category": "documentation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "free",
+  "oneLiner": "Automates room documentation, tagging, dimensioning, sheet creation, and view placement.",
+  "website": "https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3",
+  "addedAt": "2026-12-06",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3",
+  "released": "2026-07-29"
+}

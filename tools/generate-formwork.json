@@ -1,0 +1,17 @@
+{
+  "slug": "generate-formwork",
+  "name": "Generate Formwork",
+  "vendor": "Trisita Engineering LLP",
+  "category": "automation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Automates concrete formwork creation and quantity calculation in Revit.",
+  "website": "https://marketplace.autodesk.com/apps/72791a65-3f17-49aa-8201-a85b24e4e316",
+  "addedAt": "2026-12-06",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/72791a65-3f17-49aa-8201-a85b24e4e316",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/72791a65-3f17-49aa-8201-a85b24e4e316",
+  "released": "2026-10-07"
+}

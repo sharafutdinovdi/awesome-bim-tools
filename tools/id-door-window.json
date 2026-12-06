@@ -1,0 +1,17 @@
+{
+  "slug": "id-door-window",
+  "name": "Id:door&window",
+  "vendor": "id:arq",
+  "category": "automation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Creates configurable parametric doors and windows from more than ten preset types through a graphical interface.",
+  "website": "https://marketplace.autodesk.com/apps/bc605cd2-ebfa-4257-800f-80e21d3e05b1",
+  "addedAt": "2026-12-06",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/bc605cd2-ebfa-4257-800f-80e21d3e05b1",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/bc605cd2-ebfa-4257-800f-80e21d3e05b1",
+  "released": "2021-05-17"
+}

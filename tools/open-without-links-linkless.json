@@ -1,0 +1,17 @@
+{
+  "slug": "open-without-links-linkless",
+  "name": "Open without Links (LinkLess)",
+  "vendor": "PROISAC-BIM-VDC",
+  "category": "automation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Opens Revit files without loading links to other RVT files, CAD files, or DWF Markups.",
+  "website": "https://marketplace.autodesk.com/apps/6c7f009b-16ba-46da-bfad-f6dc99aa54f7",
+  "addedAt": "2026-12-06",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/6c7f009b-16ba-46da-bfad-f6dc99aa54f7",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/6c7f009b-16ba-46da-bfad-f6dc99aa54f7",
+  "released": "2018-09-27"
+}

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T00:00:00.000Z",
-  "count": 48,
+  "generatedAt": "2026-12-06T00:00:00.000Z",
+  "count": 58,
   "tools": [
     {
       "slug": "archeform-bim",
@@ -81,6 +81,23 @@
       "sourceUrl": "https://github.com/IPedrax/BIMCraft"
     },
     {
+      "slug": "bimroom",
+      "name": "bimroom",
+      "vendor": "Bimform AG",
+      "category": "data",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "free",
+      "oneLiner": "Provides access to generic and manufacturer BIM objects to search, place, and replace directly within Revit.",
+      "website": "https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c",
+      "addedAt": "2026-12-06",
+      "released": "2026-01-13",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c"
+    },
+    {
       "slug": "bimwright-rvt-mcp",
       "name": "BIMwright rvt-mcp",
       "vendor": "BIMwright contributors",
@@ -115,6 +132,40 @@
       "released": "2015-08-10",
       "source": "editor",
       "sourceUrl": "https://bonsaibim.org/"
+    },
+    {
+      "slug": "cable-modeling",
+      "name": "Cable Modeling",
+      "vendor": "ABM\u005fEngineer",
+      "category": "mep",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Creates cables as conduits over existing cable trays in host or linked models and facilitates cable BOQ.",
+      "website": "https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf",
+      "addedAt": "2026-12-06",
+      "released": "2024-12-05",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf"
+    },
+    {
+      "slug": "cables-generator",
+      "name": "Cables Generator",
+      "vendor": "BIM Minutes",
+      "category": "mep",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Creates cables lying over trays or between Electrical Manholes.",
+      "website": "https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc",
+      "addedAt": "2026-12-06",
+      "released": "2024-06-27",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc"
     },
     {
       "slug": "ctc-bim-project-suite",
@@ -221,6 +272,23 @@
       "sourceUrl": "https://docs.finch3d.com/site-to-bim-forma-finch-and-revit"
     },
     {
+      "slug": "generate-formwork",
+      "name": "Generate Formwork",
+      "vendor": "Trisita Engineering LLP",
+      "category": "automation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Automates concrete formwork creation and quantity calculation in Revit.",
+      "website": "https://marketplace.autodesk.com/apps/72791a65-3f17-49aa-8201-a85b24e4e316",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/72791a65-3f17-49aa-8201-a85b24e4e316",
+      "addedAt": "2026-12-06",
+      "released": "2026-10-07",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/72791a65-3f17-49aa-8201-a85b24e4e316"
+    },
+    {
       "slug": "glyph",
       "name": "Glyph",
       "vendor": "EvolveLAB / Chaos",
@@ -269,6 +337,23 @@
       "released": "2026-08-02",
       "source": "editor",
       "sourceUrl": "https://github.com/HorizunGroup/horizun-revit-mcp"
+    },
+    {
+      "slug": "id-door-window",
+      "name": "Id:door\u0026window",
+      "vendor": "id:arq",
+      "category": "automation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Creates configurable parametric doors and windows from more than ten preset types through a graphical interface.",
+      "website": "https://marketplace.autodesk.com/apps/bc605cd2-ebfa-4257-800f-80e21d3e05b1",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/bc605cd2-ebfa-4257-800f-80e21d3e05b1",
+      "addedAt": "2026-12-06",
+      "released": "2021-05-17",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/bc605cd2-ebfa-4257-800f-80e21d3e05b1"
     },
     {
       "slug": "ideate-automation",
@@ -435,6 +520,23 @@
       "sourceUrl": "https://github.com/mcp-servers-for-revit/mcp-servers-for-revit"
     },
     {
+      "slug": "morphlab",
+      "name": "MorphLab",
+      "vendor": "MorphBIM",
+      "category": "documentation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "free",
+      "oneLiner": "Automates room documentation, tagging, dimensioning, sheet creation, and view placement.",
+      "website": "https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3",
+      "addedAt": "2026-12-06",
+      "released": "2026-07-29",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3"
+    },
+    {
       "slug": "naviate-accelerate",
       "name": "Naviate Accelerate",
       "vendor": "Naviate",
@@ -481,6 +583,23 @@
       "addedAt": "2026-11-21",
       "source": "editor",
       "sourceUrl": "https://diroots.com/revit-plugins/revit-advanced-filter-onefilter/"
+    },
+    {
+      "slug": "open-without-links-linkless",
+      "name": "Open without Links (LinkLess)",
+      "vendor": "PROISAC-BIM-VDC",
+      "category": "automation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Opens Revit files without loading links to other RVT files, CAD files, or DWF Markups.",
+      "website": "https://marketplace.autodesk.com/apps/6c7f009b-16ba-46da-bfad-f6dc99aa54f7",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/6c7f009b-16ba-46da-bfad-f6dc99aa54f7",
+      "addedAt": "2026-12-06",
+      "released": "2018-09-27",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/6c7f009b-16ba-46da-bfad-f6dc99aa54f7"
     },
     {
       "slug": "paramanager",
@@ -650,6 +769,40 @@
       "sourceUrl": "https://www.rhino3d.com/inside/revit/1.0/getting-started"
     },
     {
+      "slug": "rockit",
+      "name": "Rockit",
+      "vendor": "Rock CAD Support",
+      "category": "automation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Renames elements in bulk, searches project categories and materials, and publishes PDFs in Revit.",
+      "website": "https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208",
+      "addedAt": "2026-12-06",
+      "released": "2015-08-05",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208"
+    },
+    {
+      "slug": "shared-parameter-manager",
+      "name": "Shared Parameter Manager",
+      "vendor": "Trisita Engineering LLP",
+      "category": "data",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "free",
+      "oneLiner": "Edits shared parameters in bulk, imports and exports Excel data, and validates parameters in Revit.",
+      "website": "https://marketplace.autodesk.com/apps/a8fb4d2d-e1ef-45ba-854c-ec957b2464d7",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/a8fb4d2d-e1ef-45ba-854c-ec957b2464d7",
+      "addedAt": "2026-12-06",
+      "released": "2026-09-21",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/a8fb4d2d-e1ef-45ba-854c-ec957b2464d7"
+    },
+    {
       "slug": "sheetgen",
       "name": "SheetGen",
       "vendor": "DiRoots",
@@ -708,6 +861,25 @@
       "addedAt": "2026-11-21",
       "source": "editor",
       "sourceUrl": "https://www.solibri.com/our-offerings"
+    },
+    {
+      "slug": "speckle-blender",
+      "name": "speckle-blender",
+      "vendor": "specklesystems",
+      "category": "interop-ifc",
+      "platforms": [
+        "Blender"
+      ],
+      "pricing": "open-source",
+      "license": "Apache-2.0",
+      "oneLiner": "Provides a Blender connector to get CAD and BIM models into other software.",
+      "website": "https://speckle.systems/integrations/blender",
+      "githubRepo": "specklesystems/speckle-blender",
+      "addedAt": "2026-12-06",
+      "released": "2021-03-16",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/specklesystems/speckle-blender",
+      "logo": "logos/speckle-blender.webp"
     },
     {
       "slug": "speckle-revit",

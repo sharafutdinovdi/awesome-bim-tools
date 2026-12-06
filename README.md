@@ -31,10 +31,14 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [BIM Project Suite](<https://ctcsoftware.com/product/bim-project-suite>) | CTC Software | Revit | freemium | Bundles Revit tools for sheet production, model data editing and project analysis. |
 | [Dynamo](<https://github.com/DynamoDS/Dynamo>) | Autodesk and Dynamo contributors | Revit, Standalone | open-source | Provides visual programming and textual scripting for computational design and automation. |
 | [DynamoRevit](<https://github.com/DynamoDS/DynamoRevit>) | DynamoDS | Revit, Dynamo | open-source | Provides a Revit plugin and a library of Dynamo nodes. |
+| [Generate Formwork](<https://marketplace.autodesk.com/apps/72791a65-3f17-49aa-8201-a85b24e4e316>) | Trisita Engineering LLP | Revit | paid | Automates concrete formwork creation and quantity calculation in Revit. |
+| [Id:door&#38;window](<https://marketplace.autodesk.com/apps/bc605cd2-ebfa-4257-800f-80e21d3e05b1>) | id:arq | Revit | paid | Creates configurable parametric doors and windows from more than ten preset types through a graphical interface. |
 | [Ideate Automation](<https://ideatesoftware.com/ideate-automation>) | Ideate Software, GRAITEC Group | Revit | paid | Runs background Revit tasks such as exports, data extraction and warning reports. |
 | [Bonus Tools](<https://apps.autodesk.com/RVT/en/Detail/Index?id=2077603980990329161&amp;appLang=en&amp;os=Win64>) | KiwiCodes | Revit | paid | Bundles Revit commands for sheets, families, parameters, Excel exchange and quality control. |
 | [Naviate Accelerate](<https://store.naviate.com/products/naviate-accelerate>) | Naviate | Revit | paid | Provides Revit parameter editing, project cleanup, publishing and productivity commands. |
+| [Open without Links (LinkLess)](<https://marketplace.autodesk.com/apps/6c7f009b-16ba-46da-bfad-f6dc99aa54f7>) | PROISAC-BIM-VDC | Revit | paid | Opens Revit files without loading links to other RVT files, CAD files, or DWF Markups. |
 | [pyRevit](<https://github.com/pyrevitlabs/pyRevit>) | pyRevit Labs | Revit | open-source | Provides a scripting environment, deployment utilities and productivity commands for Revit. |
+| [Rockit](<https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208>) | Rock CAD Support | Revit | paid | Renames elements in bulk, searches project categories and materials, and publishes PDFs in Revit. |
 
 ### Documentation and sheets
 
@@ -44,6 +48,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [Tiny Tools](<https://www.archilizer.com/projects/tiny-tools>) | Archilizer | Revit | free | Duplicates Revit views and sheets and aligns viewports for drawing production. |
 | [Glyph](<https://www.evolvelab.io/glyph>) | EvolveLAB / Chaos | Revit | paid | Automates Revit views, sheets, tags, dimensions and sheet packing. |
 | [Ideate Sticky](<https://ideatesoftware.com/ideate-sticky>) | Ideate Software, GRAITEC Group | Revit | paid | Links formatted Excel, Word and PDF content into Revit project documentation. |
+| [MorphLab](<https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3>) | MorphBIM | Revit | free | Automates room documentation, tagging, dimensioning, sheet creation, and view placement. |
 | [ProSheets](<https://diroots.com/apps/>) | DiRoots | Revit | freemium | Batch exports Revit views and sheets to PDF, CAD, model and image formats. |
 | [SheetGen](<https://diroots.com/revit-plugins/batch-create-revit-sheets-and-place-views-with-sheetgen/>) | DiRoots | Revit | free | Automates Revit sheet creation and management. |
 | [TableGen](<https://diroots.com/revit-plugins/excel-to-revit-as-drafting-legend-and-schedule-views-with-tablegen/>) | DiRoots | Revit | paid | Imports spreadsheet tables into Revit legends, drafting views and schedules. |
@@ -52,10 +57,12 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
+| [bimroom](<https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c>) | Bimform AG | Revit | free | Provides access to generic and manufacturer BIM objects to search, place, and replace directly within Revit. |
 | [FamilyReviser](<https://diroots.com/revit-plugins/manage-revit-families-and-worksets-with-familyreviser/>) | DiRoots | Revit | freemium | Manages Revit families and worksets and exports families from projects. |
 | [Ideate BIMLink](<https://ideatesoftware.com/ideate-bimlink>) | Ideate Software, GRAITEC Group | Revit | paid | Exports Revit model data to Excel and imports spreadsheet edits back into the model. |
 | [OneFilter](<https://diroots.com/revit-plugins/revit-advanced-filter-onefilter/>) | DiRoots | Revit | freemium | Finds and filters Revit elements, including searches in linked models. |
 | [ParaManager](<https://diroots.com/revit-plugins/manage-revit-paramanager-in-projects-and-families-with-paramanager/>) | DiRoots | Revit | free | Manages project, family and shared parameters in Revit. |
+| [Shared Parameter Manager](<https://marketplace.autodesk.com/apps/a8fb4d2d-e1ef-45ba-854c-ec957b2464d7>) | Trisita Engineering LLP | Revit | free | Edits shared parameters in bulk, imports and exports Excel data, and validates parameters in Revit. |
 | [SheetLink](<https://diroots.com/revit-plugins/revit-to-excel-sheetlink/>) | DiRoots | Revit | paid | Exports and edits Revit model data through spreadsheet workflows. |
 
 ### Model QA and coordination
@@ -74,6 +81,8 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
 | [Atomatiq Electrical Pack](<https://www.apps.atomatiq.io/electrical-pack>) | atomatiq | Revit | paid | Calculates voltage drop, sizes wires and generates synchronized single-line diagrams in Revit. |
+| [Cable Modeling](<https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf>) | ABM&#95;Engineer | Revit | paid | Creates cables as conduits over existing cable trays in host or linked models and facilitates cable BOQ. |
+| [Cables Generator](<https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc>) | BIM Minutes | Revit | paid | Creates cables lying over trays or between Electrical Manholes. |
 
 ### AI and MCP
 
@@ -106,6 +115,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [IES Sync for Revit](<https://www.iesve.com/products/ies-sync>) | Integrated Environmental Solutions | Revit, Standalone | paid | Prepares and transfers Revit analytical geometry for building-performance analysis in IES VE. |
 | [IfcConvert](<https://docs.ifcopenshell.org/ifcconvert.html>) | IfcOpenShell contributors | Standalone | open-source | Converts IFC models into other geometry and data formats from the command line. |
 | [Rhino.Inside.Revit](<https://www.rhino3d.com/inside/revit/1.0/getting-started>) | Robert McNeel &#38; Associates | Revit, Rhino | open-source | Embeds Rhino and Grasshopper within Revit for geometry and BIM workflows. |
+| [speckle-blender](<https://speckle.systems/integrations/blender>) | specklesystems | Blender | open-source | Provides a Blender connector to get CAD and BIM models into other software. |
 | [Speckle for Revit](<https://speckle.systems/integrations/revit>) | Speckle | Revit | open-source | Exchanges Revit geometry and object data with other design tools through Speckle connectors. |
 
 ### Developer tools
