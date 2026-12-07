@@ -1,0 +1,17 @@
+{
+  "slug": "tabmanager-themes-view-navigation",
+  "name": "TabManager - Themes & View Navigation",
+  "vendor": "NOVA Addins",
+  "category": "automation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Provides custom UI themes, visual tab previews, and instant view search across open Revit models.",
+  "website": "https://marketplace.autodesk.com/apps/d2df7113-415c-4d65-97e4-85db80f698a9",
+  "addedAt": "2026-12-07",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/d2df7113-415c-4d65-97e4-85db80f698a9",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/d2df7113-415c-4d65-97e4-85db80f698a9",
+  "released": "2023-09-24"
+}

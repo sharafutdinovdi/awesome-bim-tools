@@ -1,7 +1,24 @@
 {
-  "generatedAt": "2026-12-06T00:00:00.000Z",
-  "count": 58,
+  "generatedAt": "2026-12-07T00:00:00.000Z",
+  "count": 63,
   "tools": [
+    {
+      "slug": "ag-hanger-generator",
+      "name": "AG Hanger Generator",
+      "vendor": "BIM Minutes",
+      "category": "mep",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Creates hangers automatically on pipes, ducts, conduits and cable trays in Revit.",
+      "website": "https://marketplace.autodesk.com/apps/f8a0348c-f102-424c-ad1c-3bd069f97935",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/f8a0348c-f102-424c-ad1c-3bd069f97935",
+      "addedAt": "2026-12-07",
+      "released": "2024-01-30",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/f8a0348c-f102-424c-ad1c-3bd069f97935"
+    },
     {
       "slug": "archeform-bim",
       "name": "Archeform BIM for SketchUp",
@@ -735,6 +752,24 @@
       "sourceUrl": "https://github.com/lookup-foundation/RevitLookup"
     },
     {
+      "slug": "revitunit",
+      "name": "RevitUnit",
+      "vendor": "Nice3point",
+      "category": "developer",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "open-source",
+      "license": "MIT",
+      "oneLiner": "Runs unit tests and hooks for Revit add-ins within Revit's single-threaded API context.",
+      "website": "https://github.com/Nice3point/RevitUnit",
+      "githubRepo": "Nice3point/RevitUnit",
+      "addedAt": "2026-12-07",
+      "released": "2025-07-18",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/Nice3point/RevitUnit"
+    },
+    {
       "slug": "revizto",
       "name": "Revizto",
       "vendor": "Revizto",
@@ -833,6 +868,23 @@
       "sourceUrl": "https://diroots.com/revit-plugins/revit-to-excel-sheetlink/"
     },
     {
+      "slug": "sheetori",
+      "name": "Sheetori",
+      "vendor": "BIM Ninja",
+      "category": "documentation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "free",
+      "oneLiner": "Manages project sheets in Autodesk Revit.",
+      "website": "https://marketplace.autodesk.com/apps/7b34af99-8ce8-4775-9158-1d56a0c5ab99",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/7b34af99-8ce8-4775-9158-1d56a0c5ab99",
+      "addedAt": "2026-12-07",
+      "released": "2022-02-09",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/7b34af99-8ce8-4775-9158-1d56a0c5ab99"
+    },
+    {
       "slug": "snaptrude-agent",
       "name": "Snaptrude Agent",
       "vendor": "Snaptrude",
@@ -919,6 +971,23 @@
       "logo": "logos/specklepy.webp"
     },
     {
+      "slug": "svs-exporter",
+      "name": "SVS Exporter",
+      "vendor": "SVS Team",
+      "category": "automation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "free",
+      "oneLiner": "Exports Revit sheets, schedules, site data, and model formats.",
+      "website": "https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672",
+      "addedAt": "2026-12-07",
+      "released": "2026-07-07",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672"
+    },
+    {
       "slug": "tablegen",
       "name": "TableGen",
       "vendor": "DiRoots",
@@ -932,6 +1001,23 @@
       "addedAt": "2026-11-21",
       "source": "editor",
       "sourceUrl": "https://diroots.com/revit-plugins/excel-to-revit-as-drafting-legend-and-schedule-views-with-tablegen/"
+    },
+    {
+      "slug": "tabmanager-themes-view-navigation",
+      "name": "TabManager - Themes \u0026 View Navigation",
+      "vendor": "NOVA Addins",
+      "category": "automation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Provides custom UI themes, visual tab previews, and instant view search across open Revit models.",
+      "website": "https://marketplace.autodesk.com/apps/d2df7113-415c-4d65-97e4-85db80f698a9",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/d2df7113-415c-4d65-97e4-85db80f698a9",
+      "addedAt": "2026-12-07",
+      "released": "2023-09-24",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/d2df7113-415c-4d65-97e4-85db80f698a9"
     },
     {
       "slug": "testfit-site-solver",

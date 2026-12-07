@@ -1,0 +1,17 @@
+{
+  "slug": "ag-hanger-generator",
+  "name": "AG Hanger Generator",
+  "vendor": "BIM Minutes",
+  "category": "mep",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Creates hangers automatically on pipes, ducts, conduits and cable trays in Revit.",
+  "website": "https://marketplace.autodesk.com/apps/f8a0348c-f102-424c-ad1c-3bd069f97935",
+  "addedAt": "2026-12-07",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/f8a0348c-f102-424c-ad1c-3bd069f97935",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/f8a0348c-f102-424c-ad1c-3bd069f97935",
+  "released": "2024-01-30"
+}

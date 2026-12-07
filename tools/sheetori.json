@@ -1,0 +1,17 @@
+{
+  "slug": "sheetori",
+  "name": "Sheetori",
+  "vendor": "BIM Ninja",
+  "category": "documentation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "free",
+  "oneLiner": "Manages project sheets in Autodesk Revit.",
+  "website": "https://marketplace.autodesk.com/apps/7b34af99-8ce8-4775-9158-1d56a0c5ab99",
+  "addedAt": "2026-12-07",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/7b34af99-8ce8-4775-9158-1d56a0c5ab99",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/7b34af99-8ce8-4775-9158-1d56a0c5ab99",
+  "released": "2022-02-09"
+}

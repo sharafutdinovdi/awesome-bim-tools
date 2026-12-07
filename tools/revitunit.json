@@ -1,0 +1,18 @@
+{
+  "slug": "revitunit",
+  "name": "RevitUnit",
+  "vendor": "Nice3point",
+  "category": "developer",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Runs unit tests and hooks for Revit add-ins within Revit's single-threaded API context.",
+  "website": "https://github.com/Nice3point/RevitUnit",
+  "addedAt": "2026-12-07",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/Nice3point/RevitUnit",
+  "license": "MIT",
+  "githubRepo": "Nice3point/RevitUnit",
+  "released": "2025-07-18"
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "svs-exporter",
+  "name": "SVS Exporter",
+  "vendor": "SVS Team",
+  "category": "automation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "free",
+  "oneLiner": "Exports Revit sheets, schedules, site data, and model formats.",
+  "website": "https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672",
+  "addedAt": "2026-12-07",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672",
+  "released": "2026-07-07"
+}

@@ -39,6 +39,8 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [Open without Links (LinkLess)](<https://marketplace.autodesk.com/apps/6c7f009b-16ba-46da-bfad-f6dc99aa54f7>) | PROISAC-BIM-VDC | Revit | paid | Opens Revit files without loading links to other RVT files, CAD files, or DWF Markups. |
 | [pyRevit](<https://github.com/pyrevitlabs/pyRevit>) | pyRevit Labs | Revit | open-source | Provides a scripting environment, deployment utilities and productivity commands for Revit. |
 | [Rockit](<https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208>) | Rock CAD Support | Revit | paid | Renames elements in bulk, searches project categories and materials, and publishes PDFs in Revit. |
+| [SVS Exporter](<https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672>) | SVS Team | Revit | free | Exports Revit sheets, schedules, site data, and model formats. |
+| [TabManager - Themes &#38; View Navigation](<https://marketplace.autodesk.com/apps/d2df7113-415c-4d65-97e4-85db80f698a9>) | NOVA Addins | Revit | paid | Provides custom UI themes, visual tab previews, and instant view search across open Revit models. |
 
 ### Documentation and sheets
 
@@ -51,6 +53,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [MorphLab](<https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3>) | MorphBIM | Revit | free | Automates room documentation, tagging, dimensioning, sheet creation, and view placement. |
 | [ProSheets](<https://diroots.com/apps/>) | DiRoots | Revit | freemium | Batch exports Revit views and sheets to PDF, CAD, model and image formats. |
 | [SheetGen](<https://diroots.com/revit-plugins/batch-create-revit-sheets-and-place-views-with-sheetgen/>) | DiRoots | Revit | free | Automates Revit sheet creation and management. |
+| [Sheetori](<https://marketplace.autodesk.com/apps/7b34af99-8ce8-4775-9158-1d56a0c5ab99>) | BIM Ninja | Revit | free | Manages project sheets in Autodesk Revit. |
 | [TableGen](<https://diroots.com/revit-plugins/excel-to-revit-as-drafting-legend-and-schedule-views-with-tablegen/>) | DiRoots | Revit | paid | Imports spreadsheet tables into Revit legends, drafting views and schedules. |
 
 ### Data and parameters
@@ -80,6 +83,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
+| [AG Hanger Generator](<https://marketplace.autodesk.com/apps/f8a0348c-f102-424c-ad1c-3bd069f97935>) | BIM Minutes | Revit | paid | Creates hangers automatically on pipes, ducts, conduits and cable trays in Revit. |
 | [Atomatiq Electrical Pack](<https://www.apps.atomatiq.io/electrical-pack>) | atomatiq | Revit | paid | Calculates voltage drop, sizes wires and generates synchronized single-line diagrams in Revit. |
 | [Cable Modeling](<https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf>) | ABM&#95;Engineer | Revit | paid | Creates cables as conduits over existing cable trays in host or linked models and facilitates cable BOQ. |
 | [Cables Generator](<https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc>) | BIM Minutes | Revit | paid | Creates cables lying over trays or between Electrical Manholes. |
@@ -125,6 +129,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [Nice3point Revit Templates](<https://github.com/Nice3point/RevitTemplates>) | Nice3point | Revit | open-source | Scaffolds .NET Revit add-in projects with multi-version project templates. |
 | [RevitDevTool](<https://github.com/Zhuangkh/RevitDevTool>) | Zhuangkh | Revit | open-source | Provides Revit development and debugging utilities, including transient geometry tracing. |
 | [RevitLookup](<https://github.com/lookup-foundation/RevitLookup>) | Lookup Foundation | Revit | open-source | Inspects Revit database elements, properties, parameters and object relationships. |
+| [RevitUnit](<https://github.com/Nice3point/RevitUnit>) | Nice3point | Revit | open-source | Runs unit tests and hooks for Revit add-ins within Revit's single-threaded API context. |
 | [specklepy](<https://speckle.systems/>) | specklesystems | Standalone | open-source | Provides a Python SDK to send and receive data from a Speckle Server and interact with the Speckle API. |
 
 <!-- END TOOLS -->
