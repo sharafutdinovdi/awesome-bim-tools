@@ -1,0 +1,19 @@
+{
+  "slug": "engine-web-ifc",
+  "name": "engine_web-ifc",
+  "vendor": "ThatOpen",
+  "category": "interop-ifc",
+  "platforms": [
+    "IFC"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Reads and writes IFC files with JavaScript and fetches model geometry or properties.",
+  "website": "https://github.com/ThatOpen/engine_web-ifc",
+  "addedAt": "2026-12-07",
+  "source": "community",
+  "sourceUrl": "https://github.com/sharafutdinovdi/awesome-bim-tools/issues/2",
+  "license": "MPL-2.0",
+  "githubRepo": "ThatOpen/engine_web-ifc",
+  "released": "2020-12-05",
+  "logo": "logos/engine-web-ifc.webp"
+}

@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-07T00:00:00.000Z",
-  "count": 63,
+  "count": 64,
   "tools": [
     {
       "slug": "ag-hanger-generator",
@@ -237,6 +237,25 @@
       "source": "community",
       "sourceUrl": "https://github.com/DynamoDS/DynamoRevit",
       "logo": "logos/dynamorevit.webp"
+    },
+    {
+      "slug": "engine-web-ifc",
+      "name": "engine\u005fweb-ifc",
+      "vendor": "ThatOpen",
+      "category": "interop-ifc",
+      "platforms": [
+        "IFC"
+      ],
+      "pricing": "open-source",
+      "license": "MPL-2.0",
+      "oneLiner": "Reads and writes IFC files with JavaScript and fetches model geometry or properties.",
+      "website": "https://github.com/ThatOpen/engine\u005fweb-ifc",
+      "githubRepo": "ThatOpen/engine\u005fweb-ifc",
+      "addedAt": "2026-12-07",
+      "released": "2020-12-05",
+      "source": "community",
+      "sourceUrl": "https://github.com/sharafutdinovdi/awesome-bim-tools/issues/2",
+      "logo": "logos/engine-web-ifc.webp"
     },
     {
       "slug": "enscape",

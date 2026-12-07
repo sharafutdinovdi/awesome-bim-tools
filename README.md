@@ -116,6 +116,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | --- | --- | --- | --- | --- |
 | [BIMCraft](<https://github.com/IPedrax/BIMCraft>) | IPedrax and contributors | Standalone | open-source | Open-source BIM authoring app in Rust that follows the Revit workflow and reads RVT and RFA files. |
 | [Bonsai](<https://bonsaibim.org/>) | IfcOpenShell contributors | Blender | open-source | Authors and edits native IFC models within Blender. |
+| [engine&#95;web-ifc](<https://github.com/ThatOpen/engine_web-ifc>) | ThatOpen | IFC | open-source | Reads and writes IFC files with JavaScript and fetches model geometry or properties. |
 | [IES Sync for Revit](<https://www.iesve.com/products/ies-sync>) | Integrated Environmental Solutions | Revit, Standalone | paid | Prepares and transfers Revit analytical geometry for building-performance analysis in IES VE. |
 | [IfcConvert](<https://docs.ifcopenshell.org/ifcconvert.html>) | IfcOpenShell contributors | Standalone | open-source | Converts IFC models into other geometry and data formats from the command line. |
 | [Rhino.Inside.Revit](<https://www.rhino3d.com/inside/revit/1.0/getting-started>) | Robert McNeel &#38; Associates | Revit, Rhino | open-source | Embeds Rhino and Grasshopper within Revit for geometry and BIM workflows. |
