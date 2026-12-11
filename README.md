@@ -63,6 +63,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [bimroom](<https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c>) | Bimform AG | Revit | free | Provides access to generic and manufacturer BIM objects to search, place, and replace directly within Revit. |
 | [FamilyReviser](<https://diroots.com/revit-plugins/manage-revit-families-and-worksets-with-familyreviser/>) | DiRoots | Revit | freemium | Manages Revit families and worksets and exports families from projects. |
 | [Ideate BIMLink](<https://ideatesoftware.com/ideate-bimlink>) | Ideate Software, GRAITEC Group | Revit | paid | Exports Revit model data to Excel and imports spreadsheet edits back into the model. |
+| [Linked Id Finder](<https://marketplace.autodesk.com/apps/eeca46ee-b101-4b17-8da3-3b11798bd91e>) | BIMODEL | Revit | free | Finds the ID of a linked element in an Autodesk Revit file. |
 | [OneFilter](<https://diroots.com/revit-plugins/revit-advanced-filter-onefilter/>) | DiRoots | Revit | freemium | Finds and filters Revit elements, including searches in linked models. |
 | [ParaManager](<https://diroots.com/revit-plugins/manage-revit-paramanager-in-projects-and-families-with-paramanager/>) | DiRoots | Revit | free | Manages project, family and shared parameters in Revit. |
 | [Shared Parameter Manager](<https://marketplace.autodesk.com/apps/a8fb4d2d-e1ef-45ba-854c-ec957b2464d7>) | Trisita Engineering LLP | Revit | free | Edits shared parameters in bulk, imports and exports Excel data, and validates parameters in Revit. |
@@ -73,6 +74,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
 | [BIMcollab Zoom](<https://www.bimcollab.com/en/plans/bimcollab-modelchecking>) | BIMcollab | Standalone | freemium | Federates models and provides clash detection, IDS validation and coordination workflows. |
+| [Eazy Struct](<https://marketplace.autodesk.com/apps/307ca9b8-7fc2-45b2-a3a6-b62f2bfff764>) | Eazy Struct | Revit | free | Detects concrete mismatches between architectural and structural models, manages openings, and copies elements from links. |
 | [Guardian](<https://www.getguardian.tech/>) | Guardian | Revit | paid | Enforces Revit standards, protects model elements and reports model and user activity. |
 | [Ideate Explorer](<https://ideatesoftware.com/ideate-explorer>) | Ideate Software, GRAITEC Group | Revit | paid | Browses model elements, filters parameters and reviews Revit warnings. |
 | [Pinly for Revit](<https://www.apps.atomatiq.io/pinly>) | atomatiq | Revit | freemium | Attaches comment threads and coordination feedback to Revit model elements. |

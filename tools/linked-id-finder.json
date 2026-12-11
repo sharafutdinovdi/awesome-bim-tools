@@ -1,0 +1,17 @@
+{
+  "slug": "linked-id-finder",
+  "name": "Linked Id Finder",
+  "vendor": "BIMODEL",
+  "category": "data",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "free",
+  "oneLiner": "Finds the ID of a linked element in an Autodesk Revit file.",
+  "website": "https://marketplace.autodesk.com/apps/eeca46ee-b101-4b17-8da3-3b11798bd91e",
+  "addedAt": "2026-12-11",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/eeca46ee-b101-4b17-8da3-3b11798bd91e",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/eeca46ee-b101-4b17-8da3-3b11798bd91e",
+  "released": "2018-02-22"
+}

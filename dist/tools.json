@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T00:00:00.000Z",
-  "count": 64,
+  "generatedAt": "2026-12-11T00:00:00.000Z",
+  "count": 66,
   "tools": [
     {
       "slug": "ag-hanger-generator",
@@ -237,6 +237,23 @@
       "source": "community",
       "sourceUrl": "https://github.com/DynamoDS/DynamoRevit",
       "logo": "logos/dynamorevit.webp"
+    },
+    {
+      "slug": "eazy-struct",
+      "name": "Eazy Struct",
+      "vendor": "Eazy Struct",
+      "category": "qa-coordination",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "free",
+      "oneLiner": "Detects concrete mismatches between architectural and structural models, manages openings, and copies elements from links.",
+      "website": "https://marketplace.autodesk.com/apps/307ca9b8-7fc2-45b2-a3a6-b62f2bfff764",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/307ca9b8-7fc2-45b2-a3a6-b62f2bfff764",
+      "addedAt": "2026-12-11",
+      "released": "2026-08-13",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/307ca9b8-7fc2-45b2-a3a6-b62f2bfff764"
     },
     {
       "slug": "engine-web-ifc",
@@ -517,6 +534,23 @@
       "released": "2018-02-28",
       "source": "editor",
       "sourceUrl": "https://apps.autodesk.com/RVT/en/Detail/Index?id=2077603980990329161\u0026appLang=en\u0026os=Win64"
+    },
+    {
+      "slug": "linked-id-finder",
+      "name": "Linked Id Finder",
+      "vendor": "BIMODEL",
+      "category": "data",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "free",
+      "oneLiner": "Finds the ID of a linked element in an Autodesk Revit file.",
+      "website": "https://marketplace.autodesk.com/apps/eeca46ee-b101-4b17-8da3-3b11798bd91e",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/eeca46ee-b101-4b17-8da3-3b11798bd91e",
+      "addedAt": "2026-12-11",
+      "released": "2018-02-22",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/eeca46ee-b101-4b17-8da3-3b11798bd91e"
     },
     {
       "slug": "mcp-server-for-revit-python",

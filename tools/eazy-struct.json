@@ -1,0 +1,17 @@
+{
+  "slug": "eazy-struct",
+  "name": "Eazy Struct",
+  "vendor": "Eazy Struct",
+  "category": "qa-coordination",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "free",
+  "oneLiner": "Detects concrete mismatches between architectural and structural models, manages openings, and copies elements from links.",
+  "website": "https://marketplace.autodesk.com/apps/307ca9b8-7fc2-45b2-a3a6-b62f2bfff764",
+  "addedAt": "2026-12-11",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/307ca9b8-7fc2-45b2-a3a6-b62f2bfff764",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/307ca9b8-7fc2-45b2-a3a6-b62f2bfff764",
+  "released": "2026-08-13"
+}
