@@ -60,6 +60,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
+| [addins-excelexporterimporter](<https://github.com/bimone/addins-excelexporterimporter>) | bimone | Revit | open-source | Exports Revit schedules to Excel and imports modified data to update schedules automatically. |
 | [bimroom](<https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c>) | Bimform AG | Revit | free | Provides access to generic and manufacturer BIM objects to search, place, and replace directly within Revit. |
 | [FamilyReviser](<https://diroots.com/revit-plugins/manage-revit-families-and-worksets-with-familyreviser/>) | DiRoots | Revit | freemium | Manages Revit families and worksets and exports families from projects. |
 | [Ideate BIMLink](<https://ideatesoftware.com/ideate-bimlink>) | Ideate Software, GRAITEC Group | Revit | paid | Exports Revit model data to Excel and imports spreadsheet edits back into the model. |
@@ -118,6 +119,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | --- | --- | --- | --- | --- |
 | [BIMCraft](<https://github.com/IPedrax/BIMCraft>) | IPedrax and contributors | Standalone | open-source | Open-source BIM authoring app in Rust that follows the Revit workflow and reads RVT and RFA files. |
 | [Bonsai](<https://bonsaibim.org/>) | IfcOpenShell contributors | Blender | open-source | Authors and edits native IFC models within Blender. |
+| [City2BIM](<https://github.com/dd-bim/City2BIM>) | dd-bim | Revit | open-source | Imports administrative geodata, CityGML buildings and ALKIS parcels into Revit. |
 | [engine&#95;web-ifc](<https://github.com/ThatOpen/engine_web-ifc>) | ThatOpen | IFC | open-source | Reads and writes IFC files with JavaScript and fetches model geometry or properties. |
 | [IES Sync for Revit](<https://www.iesve.com/products/ies-sync>) | Integrated Environmental Solutions | Revit, Standalone | paid | Prepares and transfers Revit analytical geometry for building-performance analysis in IES VE. |
 | [IfcConvert](<https://docs.ifcopenshell.org/ifcconvert.html>) | IfcOpenShell contributors | Standalone | open-source | Converts IFC models into other geometry and data formats from the command line. |
@@ -129,6 +131,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
+| [itwinjs-core](<https://www.itwinjs.org/>) | iTwin | Web | open-source | Creates, queries, modifies, and displays infrastructure digital twins that aggregate engineering models. |
 | [Nice3point Revit Templates](<https://github.com/Nice3point/RevitTemplates>) | Nice3point | Revit | open-source | Scaffolds .NET Revit add-in projects with multi-version project templates. |
 | [RevitDevTool](<https://github.com/Zhuangkh/RevitDevTool>) | Zhuangkh | Revit | open-source | Provides Revit development and debugging utilities, including transient geometry tracing. |
 | [RevitLookup](<https://github.com/lookup-foundation/RevitLookup>) | Lookup Foundation | Revit | open-source | Inspects Revit database elements, properties, parameters and object relationships. |

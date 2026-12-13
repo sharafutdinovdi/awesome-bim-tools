@@ -1,7 +1,26 @@
 {
-  "generatedAt": "2026-12-11T00:00:00.000Z",
-  "count": 66,
+  "generatedAt": "2026-12-13T00:00:00.000Z",
+  "count": 69,
   "tools": [
+    {
+      "slug": "addins-excelexporterimporter",
+      "name": "addins-excelexporterimporter",
+      "vendor": "bimone",
+      "category": "data",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "open-source",
+      "license": "MIT",
+      "oneLiner": "Exports Revit schedules to Excel and imports modified data to update schedules automatically.",
+      "website": "https://github.com/bimone/addins-excelexporterimporter",
+      "githubRepo": "bimone/addins-excelexporterimporter",
+      "addedAt": "2026-12-13",
+      "released": "2021-07-07",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/bimone/addins-excelexporterimporter",
+      "logo": "logos/addins-excelexporterimporter.webp"
+    },
     {
       "slug": "ag-hanger-generator",
       "name": "AG Hanger Generator",
@@ -183,6 +202,25 @@
       "released": "2024-06-27",
       "source": "scanner",
       "sourceUrl": "https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc"
+    },
+    {
+      "slug": "city2bim",
+      "name": "City2BIM",
+      "vendor": "dd-bim",
+      "category": "interop-ifc",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "open-source",
+      "license": "GPL-3.0",
+      "oneLiner": "Imports administrative geodata, CityGML buildings and ALKIS parcels into Revit.",
+      "website": "https://github.com/dd-bim/City2BIM",
+      "githubRepo": "dd-bim/City2BIM",
+      "addedAt": "2026-12-13",
+      "released": "2019-12-20",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/dd-bim/City2BIM",
+      "logo": "logos/city2bim.webp"
     },
     {
       "slug": "ctc-bim-project-suite",
@@ -499,6 +537,25 @@
       "addedAt": "2026-11-21",
       "source": "editor",
       "sourceUrl": "https://docs.ifcopenshell.org/ifcconvert.html"
+    },
+    {
+      "slug": "itwinjs-core",
+      "name": "itwinjs-core",
+      "vendor": "iTwin",
+      "category": "developer",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "open-source",
+      "license": "MIT",
+      "oneLiner": "Creates, queries, modifies, and displays infrastructure digital twins that aggregate engineering models.",
+      "website": "https://www.itwinjs.org/",
+      "githubRepo": "iTwin/itwinjs-core",
+      "addedAt": "2026-12-13",
+      "released": "2018-10-13",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/iTwin/itwinjs-core",
+      "logo": "logos/itwinjs-core.webp"
     },
     {
       "slug": "kenlp-revit-mcp-server",

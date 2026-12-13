@@ -1,0 +1,19 @@
+{
+  "slug": "city2bim",
+  "name": "City2BIM",
+  "vendor": "dd-bim",
+  "category": "interop-ifc",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Imports administrative geodata, CityGML buildings and ALKIS parcels into Revit.",
+  "website": "https://github.com/dd-bim/City2BIM",
+  "addedAt": "2026-12-13",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/dd-bim/City2BIM",
+  "license": "GPL-3.0",
+  "githubRepo": "dd-bim/City2BIM",
+  "released": "2019-12-20",
+  "logo": "logos/city2bim.webp"
+}

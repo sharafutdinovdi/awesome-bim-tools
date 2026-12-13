@@ -1,0 +1,19 @@
+{
+  "slug": "addins-excelexporterimporter",
+  "name": "addins-excelexporterimporter",
+  "vendor": "bimone",
+  "category": "data",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Exports Revit schedules to Excel and imports modified data to update schedules automatically.",
+  "website": "https://github.com/bimone/addins-excelexporterimporter",
+  "addedAt": "2026-12-13",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/bimone/addins-excelexporterimporter",
+  "license": "MIT",
+  "githubRepo": "bimone/addins-excelexporterimporter",
+  "released": "2021-07-07",
+  "logo": "logos/addins-excelexporterimporter.webp"
+}

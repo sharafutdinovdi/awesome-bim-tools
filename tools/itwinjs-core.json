@@ -1,0 +1,19 @@
+{
+  "slug": "itwinjs-core",
+  "name": "itwinjs-core",
+  "vendor": "iTwin",
+  "category": "developer",
+  "platforms": [
+    "Web"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Creates, queries, modifies, and displays infrastructure digital twins that aggregate engineering models.",
+  "website": "https://www.itwinjs.org/",
+  "addedAt": "2026-12-13",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/iTwin/itwinjs-core",
+  "license": "MIT",
+  "githubRepo": "iTwin/itwinjs-core",
+  "released": "2018-10-13",
+  "logo": "logos/itwinjs-core.webp"
+}
