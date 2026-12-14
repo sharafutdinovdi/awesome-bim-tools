@@ -1,0 +1,17 @@
+{
+  "slug": "export-sheets-to-dwg",
+  "name": "Export sheets to DWG",
+  "vendor": "MLabs",
+  "category": "documentation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Exports multiple sheets to one DWG file with multiple layouts, model space or one layout.",
+  "website": "https://marketplace.autodesk.com/apps/3d7e4cd2-e2ba-48a6-9063-9a4ca897769a",
+  "addedAt": "2026-12-14",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/3d7e4cd2-e2ba-48a6-9063-9a4ca897769a",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/3d7e4cd2-e2ba-48a6-9063-9a4ca897769a",
+  "released": "2021-06-16"
+}

@@ -48,6 +48,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | --- | --- | --- | --- | --- |
 | [Archeform BIM for SketchUp](<https://archeform.eu/>) | Archeform s.r.o. | SketchUp | paid | Adds BIM elements, technical drawings, material schedules and IFC4 export to SketchUp. |
 | [Tiny Tools](<https://www.archilizer.com/projects/tiny-tools>) | Archilizer | Revit | free | Duplicates Revit views and sheets and aligns viewports for drawing production. |
+| [Export sheets to DWG](<https://marketplace.autodesk.com/apps/3d7e4cd2-e2ba-48a6-9063-9a4ca897769a>) | MLabs | Revit | paid | Exports multiple sheets to one DWG file with multiple layouts, model space or one layout. |
 | [Glyph](<https://www.evolvelab.io/glyph>) | EvolveLAB / Chaos | Revit | paid | Automates Revit views, sheets, tags, dimensions and sheet packing. |
 | [Ideate Sticky](<https://ideatesoftware.com/ideate-sticky>) | Ideate Software, GRAITEC Group | Revit | paid | Links formatted Excel, Word and PDF content into Revit project documentation. |
 | [MorphLab](<https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3>) | MorphBIM | Revit | free | Automates room documentation, tagging, dimensioning, sheet creation, and view placement. |
@@ -86,10 +87,12 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
+| [AB MEP Supports](<https://marketplace.autodesk.com/apps/915bf475-4eca-4324-aaad-2c30ecbd6cea>) | AB Adv Tools | Revit | paid | Creates pipe, duct and cable tray supports hosted to linked structure and kept in step with their runs. |
 | [AG Hanger Generator](<https://marketplace.autodesk.com/apps/f8a0348c-f102-424c-ad1c-3bd069f97935>) | BIM Minutes | Revit | paid | Creates hangers automatically on pipes, ducts, conduits and cable trays in Revit. |
 | [Atomatiq Electrical Pack](<https://www.apps.atomatiq.io/electrical-pack>) | atomatiq | Revit | paid | Calculates voltage drop, sizes wires and generates synchronized single-line diagrams in Revit. |
 | [Cable Modeling](<https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf>) | ABM&#95;Engineer | Revit | paid | Creates cables as conduits over existing cable trays in host or linked models and facilitates cable BOQ. |
 | [Cables Generator](<https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc>) | BIM Minutes | Revit | paid | Creates cables lying over trays or between Electrical Manholes. |
+| [PARS-BIM : MEP TOOLS](<https://marketplace.autodesk.com/apps/624f9391-0ee2-451a-9bc1-742c58aa9768>) | PARS-BIM | Revit | paid | Automates pipe/duct routing and solves complex clash detection for MEP workflows in Revit. |
 
 ### AI and MCP
 

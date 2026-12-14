@@ -1,7 +1,24 @@
 {
-  "generatedAt": "2026-12-13T00:00:00.000Z",
-  "count": 69,
+  "generatedAt": "2026-12-14T00:00:00.000Z",
+  "count": 72,
   "tools": [
+    {
+      "slug": "ab-mep-supports",
+      "name": "AB MEP Supports",
+      "vendor": "AB Adv Tools",
+      "category": "mep",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Creates pipe, duct and cable tray supports hosted to linked structure and kept in step with their runs.",
+      "website": "https://marketplace.autodesk.com/apps/915bf475-4eca-4324-aaad-2c30ecbd6cea",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/915bf475-4eca-4324-aaad-2c30ecbd6cea",
+      "addedAt": "2026-12-14",
+      "released": "2026-11-06",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/915bf475-4eca-4324-aaad-2c30ecbd6cea"
+    },
     {
       "slug": "addins-excelexporterimporter",
       "name": "addins-excelexporterimporter",
@@ -329,6 +346,23 @@
       "addedAt": "2026-11-21",
       "source": "editor",
       "sourceUrl": "https://www.chaos.com/enscape"
+    },
+    {
+      "slug": "export-sheets-to-dwg",
+      "name": "Export sheets to DWG",
+      "vendor": "MLabs",
+      "category": "documentation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Exports multiple sheets to one DWG file with multiple layouts, model space or one layout.",
+      "website": "https://marketplace.autodesk.com/apps/3d7e4cd2-e2ba-48a6-9063-9a4ca897769a",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/3d7e4cd2-e2ba-48a6-9063-9a4ca897769a",
+      "addedAt": "2026-12-14",
+      "released": "2021-06-16",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/3d7e4cd2-e2ba-48a6-9063-9a4ca897769a"
     },
     {
       "slug": "familyreviser",
@@ -742,6 +776,23 @@
       "addedAt": "2026-11-21",
       "source": "editor",
       "sourceUrl": "https://diroots.com/revit-plugins/manage-revit-paramanager-in-projects-and-families-with-paramanager/"
+    },
+    {
+      "slug": "pars-bim-mep-tools",
+      "name": "PARS-BIM : MEP TOOLS",
+      "vendor": "PARS-BIM",
+      "category": "mep",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Automates pipe/duct routing and solves complex clash detection for MEP workflows in Revit.",
+      "website": "https://marketplace.autodesk.com/apps/624f9391-0ee2-451a-9bc1-742c58aa9768",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/624f9391-0ee2-451a-9bc1-742c58aa9768",
+      "addedAt": "2026-12-14",
+      "released": "2025-08-19",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/624f9391-0ee2-451a-9bc1-742c58aa9768"
     },
     {
       "slug": "pinly",

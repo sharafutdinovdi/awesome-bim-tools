@@ -1,0 +1,17 @@
+{
+  "slug": "pars-bim-mep-tools",
+  "name": "PARS-BIM : MEP TOOLS",
+  "vendor": "PARS-BIM",
+  "category": "mep",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Automates pipe/duct routing and solves complex clash detection for MEP workflows in Revit.",
+  "website": "https://marketplace.autodesk.com/apps/624f9391-0ee2-451a-9bc1-742c58aa9768",
+  "addedAt": "2026-12-14",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/624f9391-0ee2-451a-9bc1-742c58aa9768",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/624f9391-0ee2-451a-9bc1-742c58aa9768",
+  "released": "2025-08-19"
+}

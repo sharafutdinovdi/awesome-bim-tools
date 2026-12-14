@@ -1,0 +1,17 @@
+{
+  "slug": "ab-mep-supports",
+  "name": "AB MEP Supports",
+  "vendor": "AB Adv Tools",
+  "category": "mep",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Creates pipe, duct and cable tray supports hosted to linked structure and kept in step with their runs.",
+  "website": "https://marketplace.autodesk.com/apps/915bf475-4eca-4324-aaad-2c30ecbd6cea",
+  "addedAt": "2026-12-14",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/915bf475-4eca-4324-aaad-2c30ecbd6cea",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/915bf475-4eca-4324-aaad-2c30ecbd6cea",
+  "released": "2026-11-06"
+}
