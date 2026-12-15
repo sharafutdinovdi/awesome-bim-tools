@@ -1,0 +1,18 @@
+{
+  "slug": "previsions",
+  "name": "PRevisions",
+  "vendor": "Pholio Productivity Apps",
+  "category": "documentation",
+  "platforms": [
+    "AutoCAD",
+    "Civil 3D"
+  ],
+  "pricing": "free",
+  "oneLiner": "Streamlines file and revision management in Autodesk AutoCAD with smart tools.",
+  "website": "https://marketplace.autodesk.com/apps/5b0b0573-fc26-480e-9ca5-9b6e7ba77a8c",
+  "addedAt": "2026-12-15",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/5b0b0573-fc26-480e-9ca5-9b6e7ba77a8c",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/5b0b0573-fc26-480e-9ca5-9b6e7ba77a8c",
+  "released": "2025-09-12"
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "steelcase-smarttools-for-autodesk-revit",
+  "name": "Steelcase SmartTools for Autodesk® Revit®",
+  "vendor": "Steelcase",
+  "category": "data",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "free",
+  "oneLiner": "Imports product families, planning ideas and material libraries from Steelcase and its community of brands into Revit.",
+  "website": "https://marketplace.autodesk.com/apps/2f9c5045-cf2f-4b77-baf1-8cfbffea6963",
+  "addedAt": "2026-12-15",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/2f9c5045-cf2f-4b77-baf1-8cfbffea6963",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/2f9c5045-cf2f-4b77-baf1-8cfbffea6963",
+  "released": "2025-09-29"
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "section-box-pro",
+  "name": "Section Box Pro",
+  "vendor": "Penguin Tools (PTP)",
+  "category": "automation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "free",
+  "oneLiner": "Creates precise 3D views around selected elements in Revit, with auto-naming, batch view creation, and buffer presets.",
+  "website": "https://marketplace.autodesk.com/apps/38e18e6c-ce04-4f1b-964f-62cc9250eb09",
+  "addedAt": "2026-12-15",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/38e18e6c-ce04-4f1b-964f-62cc9250eb09",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/38e18e6c-ce04-4f1b-964f-62cc9250eb09",
+  "released": "2026-09-25"
+}

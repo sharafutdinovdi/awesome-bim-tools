@@ -1,0 +1,18 @@
+{
+  "slug": "maestro",
+  "name": "Maestro",
+  "vendor": "BLT SMRT, LLC",
+  "category": "automation",
+  "platforms": [
+    "Revit",
+    "Dynamo"
+  ],
+  "pricing": "free",
+  "oneLiner": "Creates and manages custom Revit ribbon interfaces and connects buttons to Python scripts, Dynamo graphs, and other resources.",
+  "website": "https://marketplace.autodesk.com/apps/44ce5e56-4a69-47ef-b753-8427790aca62",
+  "addedAt": "2026-12-15",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/44ce5e56-4a69-47ef-b753-8427790aca62",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/44ce5e56-4a69-47ef-b753-8427790aca62",
+  "released": "2026-08-13"
+}

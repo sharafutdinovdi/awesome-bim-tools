@@ -1,0 +1,17 @@
+{
+  "slug": "neurorenders",
+  "name": "Neurorenders",
+  "vendor": "Neurorenders",
+  "category": "visualization",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "free",
+  "oneLiner": "Provides AI render enhancement for user-selected Revit 3D view images through the Neurorenders cloud service.",
+  "website": "https://marketplace.autodesk.com/apps/02a184b9-6165-4e98-b13f-0c4c0f2d5797",
+  "addedAt": "2026-12-15",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/02a184b9-6165-4e98-b13f-0c4c0f2d5797",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/02a184b9-6165-4e98-b13f-0c4c0f2d5797",
+  "released": "2026-11-10"
+}

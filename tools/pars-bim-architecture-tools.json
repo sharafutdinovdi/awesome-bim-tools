@@ -1,0 +1,17 @@
+{
+  "slug": "pars-bim-architecture-tools",
+  "name": "PARS-BIM : ARCHITECTURE TOOLS",
+  "vendor": "PARS-BIM",
+  "category": "automation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Supports sheet management, rule-based modeling, and CAD-to-BIM conversion in Revit.",
+  "website": "https://marketplace.autodesk.com/apps/c0da6c7e-c749-4270-8155-415fadb12c48",
+  "addedAt": "2026-12-15",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/c0da6c7e-c749-4270-8155-415fadb12c48",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/c0da6c7e-c749-4270-8155-415fadb12c48",
+  "released": "2025-08-28"
+}

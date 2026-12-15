@@ -32,13 +32,17 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [Dynamo](<https://github.com/DynamoDS/Dynamo>) | Autodesk and Dynamo contributors | Revit, Standalone | open-source | Provides visual programming and textual scripting for computational design and automation. |
 | [DynamoRevit](<https://github.com/DynamoDS/DynamoRevit>) | DynamoDS | Revit, Dynamo | open-source | Provides a Revit plugin and a library of Dynamo nodes. |
 | [Generate Formwork](<https://marketplace.autodesk.com/apps/72791a65-3f17-49aa-8201-a85b24e4e316>) | Trisita Engineering LLP | Revit | paid | Automates concrete formwork creation and quantity calculation in Revit. |
+| [GSA-Grasshopper](<https://github.com/arup-group/GSA-Grasshopper>) | arup-group | Rhino | open-source | Provides a Grasshopper plugin for structural analysis using Oasys GSA. |
 | [Id:door&#38;window](<https://marketplace.autodesk.com/apps/bc605cd2-ebfa-4257-800f-80e21d3e05b1>) | id:arq | Revit | paid | Creates configurable parametric doors and windows from more than ten preset types through a graphical interface. |
 | [Ideate Automation](<https://ideatesoftware.com/ideate-automation>) | Ideate Software, GRAITEC Group | Revit | paid | Runs background Revit tasks such as exports, data extraction and warning reports. |
 | [Bonus Tools](<https://apps.autodesk.com/RVT/en/Detail/Index?id=2077603980990329161&amp;appLang=en&amp;os=Win64>) | KiwiCodes | Revit | paid | Bundles Revit commands for sheets, families, parameters, Excel exchange and quality control. |
+| [Maestro](<https://marketplace.autodesk.com/apps/44ce5e56-4a69-47ef-b753-8427790aca62>) | BLT SMRT, LLC | Revit, Dynamo | free | Creates and manages custom Revit ribbon interfaces and connects buttons to Python scripts, Dynamo graphs, and other resources. |
 | [Naviate Accelerate](<https://store.naviate.com/products/naviate-accelerate>) | Naviate | Revit | paid | Provides Revit parameter editing, project cleanup, publishing and productivity commands. |
 | [Open without Links (LinkLess)](<https://marketplace.autodesk.com/apps/6c7f009b-16ba-46da-bfad-f6dc99aa54f7>) | PROISAC-BIM-VDC | Revit | paid | Opens Revit files without loading links to other RVT files, CAD files, or DWF Markups. |
+| [PARS-BIM : ARCHITECTURE TOOLS](<https://marketplace.autodesk.com/apps/c0da6c7e-c749-4270-8155-415fadb12c48>) | PARS-BIM | Revit | paid | Supports sheet management, rule-based modeling, and CAD-to-BIM conversion in Revit. |
 | [pyRevit](<https://github.com/pyrevitlabs/pyRevit>) | pyRevit Labs | Revit | open-source | Provides a scripting environment, deployment utilities and productivity commands for Revit. |
 | [Rockit](<https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208>) | Rock CAD Support | Revit | paid | Renames elements in bulk, searches project categories and materials, and publishes PDFs in Revit. |
+| [Section Box Pro](<https://marketplace.autodesk.com/apps/38e18e6c-ce04-4f1b-964f-62cc9250eb09>) | Penguin Tools (PTP) | Revit | free | Creates precise 3D views around selected elements in Revit, with auto-naming, batch view creation, and buffer presets. |
 | [SVS Exporter](<https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672>) | SVS Team | Revit | free | Exports Revit sheets, schedules, site data, and model formats. |
 | [TabManager - Themes &#38; View Navigation](<https://marketplace.autodesk.com/apps/d2df7113-415c-4d65-97e4-85db80f698a9>) | NOVA Addins | Revit | paid | Provides custom UI themes, visual tab previews, and instant view search across open Revit models. |
 
@@ -46,12 +50,15 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
+| [Advanced Revision Cloud](<https://marketplace.autodesk.com/apps/a4dee151-99eb-4123-892e-25283ddd2776>) | PROISAC-BIM-VDC | Revit | paid | Manages Revision Clouds and creates Excel Reports for BIM projects. |
 | [Archeform BIM for SketchUp](<https://archeform.eu/>) | Archeform s.r.o. | SketchUp | paid | Adds BIM elements, technical drawings, material schedules and IFC4 export to SketchUp. |
 | [Tiny Tools](<https://www.archilizer.com/projects/tiny-tools>) | Archilizer | Revit | free | Duplicates Revit views and sheets and aligns viewports for drawing production. |
+| [DetailManager](<https://marketplace.autodesk.com/apps/555591e8-8e6d-4e2f-83f0-c7983eda777d>) | CADManagerTools | AutoCAD, Civil 3D | free | Manages corporate level Autodesk AutoCAD Detail Drawings library. |
 | [Export sheets to DWG](<https://marketplace.autodesk.com/apps/3d7e4cd2-e2ba-48a6-9063-9a4ca897769a>) | MLabs | Revit | paid | Exports multiple sheets to one DWG file with multiple layouts, model space or one layout. |
 | [Glyph](<https://www.evolvelab.io/glyph>) | EvolveLAB / Chaos | Revit | paid | Automates Revit views, sheets, tags, dimensions and sheet packing. |
 | [Ideate Sticky](<https://ideatesoftware.com/ideate-sticky>) | Ideate Software, GRAITEC Group | Revit | paid | Links formatted Excel, Word and PDF content into Revit project documentation. |
 | [MorphLab](<https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3>) | MorphBIM | Revit | free | Automates room documentation, tagging, dimensioning, sheet creation, and view placement. |
+| [PRevisions](<https://marketplace.autodesk.com/apps/5b0b0573-fc26-480e-9ca5-9b6e7ba77a8c>) | Pholio Productivity Apps | AutoCAD, Civil 3D | free | Streamlines file and revision management in Autodesk AutoCAD with smart tools. |
 | [ProSheets](<https://diroots.com/apps/>) | DiRoots | Revit | freemium | Batch exports Revit views and sheets to PDF, CAD, model and image formats. |
 | [SheetGen](<https://diroots.com/revit-plugins/batch-create-revit-sheets-and-place-views-with-sheetgen/>) | DiRoots | Revit | free | Automates Revit sheet creation and management. |
 | [Sheetori](<https://marketplace.autodesk.com/apps/7b34af99-8ce8-4775-9158-1d56a0c5ab99>) | BIM Ninja | Revit | free | Manages project sheets in Autodesk Revit. |
@@ -70,6 +77,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [ParaManager](<https://diroots.com/revit-plugins/manage-revit-paramanager-in-projects-and-families-with-paramanager/>) | DiRoots | Revit | free | Manages project, family and shared parameters in Revit. |
 | [Shared Parameter Manager](<https://marketplace.autodesk.com/apps/a8fb4d2d-e1ef-45ba-854c-ec957b2464d7>) | Trisita Engineering LLP | Revit | free | Edits shared parameters in bulk, imports and exports Excel data, and validates parameters in Revit. |
 | [SheetLink](<https://diroots.com/revit-plugins/revit-to-excel-sheetlink/>) | DiRoots | Revit | paid | Exports and edits Revit model data through spreadsheet workflows. |
+| [Steelcase SmartTools for Autodesk® Revit®](<https://marketplace.autodesk.com/apps/2f9c5045-cf2f-4b77-baf1-8cfbffea6963>) | Steelcase | Revit | free | Imports product families, planning ideas and material libraries from Steelcase and its community of brands into Revit. |
 
 ### Model QA and coordination
 
@@ -92,6 +100,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [Atomatiq Electrical Pack](<https://www.apps.atomatiq.io/electrical-pack>) | atomatiq | Revit | paid | Calculates voltage drop, sizes wires and generates synchronized single-line diagrams in Revit. |
 | [Cable Modeling](<https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf>) | ABM&#95;Engineer | Revit | paid | Creates cables as conduits over existing cable trays in host or linked models and facilitates cable BOQ. |
 | [Cables Generator](<https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc>) | BIM Minutes | Revit | paid | Creates cables lying over trays or between Electrical Manholes. |
+| [Easy Openings](<https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8>) | PROISAC-BIM-VDC | Revit | paid | Creates openings in Walls, Slabs, Beams, Columns and Ceilings for DUCTS, PIPES, TRAYS, CONDUITS or families. |
 | [PARS-BIM : MEP TOOLS](<https://marketplace.autodesk.com/apps/624f9391-0ee2-451a-9bc1-742c58aa9768>) | PARS-BIM | Revit | paid | Automates pipe/duct routing and solves complex clash detection for MEP workflows in Revit. |
 
 ### AI and MCP
@@ -115,6 +124,8 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
 | [Enscape](<https://www.chaos.com/enscape>) | Chaos | Revit, Rhino, SketchUp, Archicad | paid | Provides real-time rendering and virtual reality linked to supported design applications. |
+| [NavVis IVION Add-In for Autodesk® Revit®](<https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228>) | NavVis GmbH | Revit | free | Provides a side-by-side comparison of as-planned BIM and as-is 360-degree immersive images and point clouds. |
+| [Neurorenders](<https://marketplace.autodesk.com/apps/02a184b9-6165-4e98-b13f-0c4c0f2d5797>) | Neurorenders | Revit | free | Provides AI render enhancement for user-selected Revit 3D view images through the Neurorenders cloud service. |
 
 ### Interoperability and IFC
 

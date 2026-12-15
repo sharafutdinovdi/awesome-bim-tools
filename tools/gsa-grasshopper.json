@@ -1,0 +1,19 @@
+{
+  "slug": "gsa-grasshopper",
+  "name": "GSA-Grasshopper",
+  "vendor": "arup-group",
+  "category": "automation",
+  "platforms": [
+    "Rhino"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Provides a Grasshopper plugin for structural analysis using Oasys GSA.",
+  "website": "https://github.com/arup-group/GSA-Grasshopper",
+  "addedAt": "2026-12-15",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/arup-group/GSA-Grasshopper",
+  "license": "MIT",
+  "githubRepo": "arup-group/GSA-Grasshopper",
+  "released": "2020-09-24",
+  "logo": "logos/gsa-grasshopper.webp"
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "easy-openings",
+  "name": "Easy Openings",
+  "vendor": "PROISAC-BIM-VDC",
+  "category": "mep",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Creates openings in Walls, Slabs, Beams, Columns and Ceilings for DUCTS, PIPES, TRAYS, CONDUITS or families.",
+  "website": "https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8",
+  "addedAt": "2026-12-15",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8",
+  "released": "2021-06-30"
+}

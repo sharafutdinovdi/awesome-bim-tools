@@ -1,0 +1,17 @@
+{
+  "slug": "navvis-ivion-add-in-for-autodesk-revit",
+  "name": "NavVis IVION Add-In for Autodesk® Revit®",
+  "vendor": "NavVis GmbH",
+  "category": "visualization",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "free",
+  "oneLiner": "Provides a side-by-side comparison of as-planned BIM and as-is 360-degree immersive images and point clouds.",
+  "website": "https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228",
+  "addedAt": "2026-12-15",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228",
+  "released": "2018-04-17"
+}

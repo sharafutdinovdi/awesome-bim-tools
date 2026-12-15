@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T00:00:00.000Z",
-  "count": 72,
+  "generatedAt": "2026-12-15T00:00:00.000Z",
+  "count": 83,
   "tools": [
     {
       "slug": "ab-mep-supports",
@@ -37,6 +37,23 @@
       "source": "scanner",
       "sourceUrl": "https://github.com/bimone/addins-excelexporterimporter",
       "logo": "logos/addins-excelexporterimporter.webp"
+    },
+    {
+      "slug": "advanced-revision-cloud",
+      "name": "Advanced Revision Cloud",
+      "vendor": "PROISAC-BIM-VDC",
+      "category": "documentation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Manages Revision Clouds and creates Excel Reports for BIM projects.",
+      "website": "https://marketplace.autodesk.com/apps/a4dee151-99eb-4123-892e-25283ddd2776",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/a4dee151-99eb-4123-892e-25283ddd2776",
+      "addedAt": "2026-12-15",
+      "released": "2018-04-06",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/a4dee151-99eb-4123-892e-25283ddd2776"
     },
     {
       "slug": "ag-hanger-generator",
@@ -255,6 +272,24 @@
       "sourceUrl": "https://ctcsoftware.com/product/bim-project-suite"
     },
     {
+      "slug": "detailmanager",
+      "name": "DetailManager",
+      "vendor": "CADManagerTools",
+      "category": "documentation",
+      "platforms": [
+        "AutoCAD",
+        "Civil 3D"
+      ],
+      "pricing": "free",
+      "oneLiner": "Manages corporate level Autodesk AutoCAD Detail Drawings library.",
+      "website": "https://marketplace.autodesk.com/apps/555591e8-8e6d-4e2f-83f0-c7983eda777d",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/555591e8-8e6d-4e2f-83f0-c7983eda777d",
+      "addedAt": "2026-12-15",
+      "released": "2016-02-01",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/555591e8-8e6d-4e2f-83f0-c7983eda777d"
+    },
+    {
       "slug": "dynamo",
       "name": "Dynamo",
       "vendor": "Autodesk and Dynamo contributors",
@@ -292,6 +327,23 @@
       "source": "community",
       "sourceUrl": "https://github.com/DynamoDS/DynamoRevit",
       "logo": "logos/dynamorevit.webp"
+    },
+    {
+      "slug": "easy-openings",
+      "name": "Easy Openings",
+      "vendor": "PROISAC-BIM-VDC",
+      "category": "mep",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Creates openings in Walls, Slabs, Beams, Columns and Ceilings for DUCTS, PIPES, TRAYS, CONDUITS or families.",
+      "website": "https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8",
+      "addedAt": "2026-12-15",
+      "released": "2021-06-30",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8"
     },
     {
       "slug": "eazy-struct",
@@ -429,6 +481,25 @@
       "released": "2024-12-06",
       "source": "editor",
       "sourceUrl": "https://www.evolvelab.io/glyph"
+    },
+    {
+      "slug": "gsa-grasshopper",
+      "name": "GSA-Grasshopper",
+      "vendor": "arup-group",
+      "category": "automation",
+      "platforms": [
+        "Rhino"
+      ],
+      "pricing": "open-source",
+      "license": "MIT",
+      "oneLiner": "Provides a Grasshopper plugin for structural analysis using Oasys GSA.",
+      "website": "https://github.com/arup-group/GSA-Grasshopper",
+      "githubRepo": "arup-group/GSA-Grasshopper",
+      "addedAt": "2026-12-15",
+      "released": "2020-09-24",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/arup-group/GSA-Grasshopper",
+      "logo": "logos/gsa-grasshopper.webp"
     },
     {
       "slug": "guardian",
@@ -644,6 +715,24 @@
       "sourceUrl": "https://marketplace.autodesk.com/apps/eeca46ee-b101-4b17-8da3-3b11798bd91e"
     },
     {
+      "slug": "maestro",
+      "name": "Maestro",
+      "vendor": "BLT SMRT, LLC",
+      "category": "automation",
+      "platforms": [
+        "Revit",
+        "Dynamo"
+      ],
+      "pricing": "free",
+      "oneLiner": "Creates and manages custom Revit ribbon interfaces and connects buttons to Python scripts, Dynamo graphs, and other resources.",
+      "website": "https://marketplace.autodesk.com/apps/44ce5e56-4a69-47ef-b753-8427790aca62",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/44ce5e56-4a69-47ef-b753-8427790aca62",
+      "addedAt": "2026-12-15",
+      "released": "2026-08-13",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/44ce5e56-4a69-47ef-b753-8427790aca62"
+    },
+    {
       "slug": "mcp-server-for-revit-python",
       "name": "mcp-server-for-revit-python",
       "vendor": "mcp-servers-for-revit",
@@ -713,6 +802,40 @@
       "sourceUrl": "https://store.naviate.com/products/naviate-accelerate"
     },
     {
+      "slug": "navvis-ivion-add-in-for-autodesk-revit",
+      "name": "NavVis IVION Add-In for Autodesk® Revit®",
+      "vendor": "NavVis GmbH",
+      "category": "visualization",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "free",
+      "oneLiner": "Provides a side-by-side comparison of as-planned BIM and as-is 360-degree immersive images and point clouds.",
+      "website": "https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228",
+      "addedAt": "2026-12-15",
+      "released": "2018-04-17",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228"
+    },
+    {
+      "slug": "neurorenders",
+      "name": "Neurorenders",
+      "vendor": "Neurorenders",
+      "category": "visualization",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "free",
+      "oneLiner": "Provides AI render enhancement for user-selected Revit 3D view images through the Neurorenders cloud service.",
+      "website": "https://marketplace.autodesk.com/apps/02a184b9-6165-4e98-b13f-0c4c0f2d5797",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/02a184b9-6165-4e98-b13f-0c4c0f2d5797",
+      "addedAt": "2026-12-15",
+      "released": "2026-11-10",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/02a184b9-6165-4e98-b13f-0c4c0f2d5797"
+    },
+    {
       "slug": "nice3point-revit-templates",
       "name": "Nice3point Revit Templates",
       "vendor": "Nice3point",
@@ -778,6 +901,23 @@
       "sourceUrl": "https://diroots.com/revit-plugins/manage-revit-paramanager-in-projects-and-families-with-paramanager/"
     },
     {
+      "slug": "pars-bim-architecture-tools",
+      "name": "PARS-BIM : ARCHITECTURE TOOLS",
+      "vendor": "PARS-BIM",
+      "category": "automation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Supports sheet management, rule-based modeling, and CAD-to-BIM conversion in Revit.",
+      "website": "https://marketplace.autodesk.com/apps/c0da6c7e-c749-4270-8155-415fadb12c48",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/c0da6c7e-c749-4270-8155-415fadb12c48",
+      "addedAt": "2026-12-15",
+      "released": "2025-08-28",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/c0da6c7e-c749-4270-8155-415fadb12c48"
+    },
+    {
       "slug": "pars-bim-mep-tools",
       "name": "PARS-BIM : MEP TOOLS",
       "vendor": "PARS-BIM",
@@ -808,6 +948,24 @@
       "addedAt": "2026-11-21",
       "source": "editor",
       "sourceUrl": "https://www.apps.atomatiq.io/pinly"
+    },
+    {
+      "slug": "previsions",
+      "name": "PRevisions",
+      "vendor": "Pholio Productivity Apps",
+      "category": "documentation",
+      "platforms": [
+        "AutoCAD",
+        "Civil 3D"
+      ],
+      "pricing": "free",
+      "oneLiner": "Streamlines file and revision management in Autodesk AutoCAD with smart tools.",
+      "website": "https://marketplace.autodesk.com/apps/5b0b0573-fc26-480e-9ca5-9b6e7ba77a8c",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/5b0b0573-fc26-480e-9ca5-9b6e7ba77a8c",
+      "addedAt": "2026-12-15",
+      "released": "2025-09-12",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/5b0b0573-fc26-480e-9ca5-9b6e7ba77a8c"
     },
     {
       "slug": "prosheets",
@@ -982,6 +1140,23 @@
       "sourceUrl": "https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208"
     },
     {
+      "slug": "section-box-pro",
+      "name": "Section Box Pro",
+      "vendor": "Penguin Tools (PTP)",
+      "category": "automation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "free",
+      "oneLiner": "Creates precise 3D views around selected elements in Revit, with auto-naming, batch view creation, and buffer presets.",
+      "website": "https://marketplace.autodesk.com/apps/38e18e6c-ce04-4f1b-964f-62cc9250eb09",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/38e18e6c-ce04-4f1b-964f-62cc9250eb09",
+      "addedAt": "2026-12-15",
+      "released": "2026-09-25",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/38e18e6c-ce04-4f1b-964f-62cc9250eb09"
+    },
+    {
       "slug": "shared-parameter-manager",
       "name": "Shared Parameter Manager",
       "vendor": "Trisita Engineering LLP",
@@ -1130,6 +1305,23 @@
       "source": "scanner",
       "sourceUrl": "https://github.com/specklesystems/specklepy",
       "logo": "logos/specklepy.webp"
+    },
+    {
+      "slug": "steelcase-smarttools-for-autodesk-revit",
+      "name": "Steelcase SmartTools for Autodesk® Revit®",
+      "vendor": "Steelcase",
+      "category": "data",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "free",
+      "oneLiner": "Imports product families, planning ideas and material libraries from Steelcase and its community of brands into Revit.",
+      "website": "https://marketplace.autodesk.com/apps/2f9c5045-cf2f-4b77-baf1-8cfbffea6963",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/2f9c5045-cf2f-4b77-baf1-8cfbffea6963",
+      "addedAt": "2026-12-15",
+      "released": "2025-09-29",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/2f9c5045-cf2f-4b77-baf1-8cfbffea6963"
     },
     {
       "slug": "svs-exporter",

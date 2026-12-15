@@ -1,0 +1,18 @@
+{
+  "slug": "detailmanager",
+  "name": "DetailManager",
+  "vendor": "CADManagerTools",
+  "category": "documentation",
+  "platforms": [
+    "AutoCAD",
+    "Civil 3D"
+  ],
+  "pricing": "free",
+  "oneLiner": "Manages corporate level Autodesk AutoCAD Detail Drawings library.",
+  "website": "https://marketplace.autodesk.com/apps/555591e8-8e6d-4e2f-83f0-c7983eda777d",
+  "addedAt": "2026-12-15",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/555591e8-8e6d-4e2f-83f0-c7983eda777d",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/555591e8-8e6d-4e2f-83f0-c7983eda777d",
+  "released": "2016-02-01"
+}

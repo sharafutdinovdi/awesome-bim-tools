@@ -1,0 +1,17 @@
+{
+  "slug": "advanced-revision-cloud",
+  "name": "Advanced Revision Cloud",
+  "vendor": "PROISAC-BIM-VDC",
+  "category": "documentation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Manages Revision Clouds and creates Excel Reports for BIM projects.",
+  "website": "https://marketplace.autodesk.com/apps/a4dee151-99eb-4123-892e-25283ddd2776",
+  "addedAt": "2026-12-15",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/a4dee151-99eb-4123-892e-25283ddd2776",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/a4dee151-99eb-4123-892e-25283ddd2776",
+  "released": "2018-04-06"
+}
