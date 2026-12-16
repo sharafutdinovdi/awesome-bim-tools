@@ -1,0 +1,19 @@
+{
+  "slug": "addins-nwcbatchexport",
+  "name": "addins-NWCBatchExport",
+  "vendor": "bimone",
+  "category": "automation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Exports multiple Revit 3D views in batch to NWC files in a predefined folder for Navisworks.",
+  "website": "https://github.com/bimone/addins-NWCBatchExport",
+  "addedAt": "2026-12-16",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/bimone/addins-NWCBatchExport",
+  "license": "MIT",
+  "githubRepo": "bimone/addins-NWCBatchExport",
+  "released": "2021-07-07",
+  "logo": "logos/addins-nwcbatchexport.webp"
+}

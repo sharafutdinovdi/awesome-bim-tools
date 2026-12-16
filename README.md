@@ -28,6 +28,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
+| [addins-NWCBatchExport](<https://github.com/bimone/addins-NWCBatchExport>) | bimone | Revit | open-source | Exports multiple Revit 3D views in batch to NWC files in a predefined folder for Navisworks. |
 | [BIM Project Suite](<https://ctcsoftware.com/product/bim-project-suite>) | CTC Software | Revit | freemium | Bundles Revit tools for sheet production, model data editing and project analysis. |
 | [Dynamo](<https://github.com/DynamoDS/Dynamo>) | Autodesk and Dynamo contributors | Revit, Standalone | open-source | Provides visual programming and textual scripting for computational design and automation. |
 | [DynamoRevit](<https://github.com/DynamoDS/DynamoRevit>) | DynamoDS | Revit, Dynamo | open-source | Provides a Revit plugin and a library of Dynamo nodes. |
@@ -72,6 +73,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [bimroom](<https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c>) | Bimform AG | Revit | free | Provides access to generic and manufacturer BIM objects to search, place, and replace directly within Revit. |
 | [FamilyReviser](<https://diroots.com/revit-plugins/manage-revit-families-and-worksets-with-familyreviser/>) | DiRoots | Revit | freemium | Manages Revit families and worksets and exports families from projects. |
 | [Ideate BIMLink](<https://ideatesoftware.com/ideate-bimlink>) | Ideate Software, GRAITEC Group | Revit | paid | Exports Revit model data to Excel and imports spreadsheet edits back into the model. |
+| [IN-OUT-Coordinates (txt-csv-gsi-sdr)](<https://marketplace.autodesk.com/apps/c1cf9600-b07a-4413-b5d2-7000f76211b1>) | AHMED SABER | AutoCAD, Civil 3D | paid | Exports coordinates for polylines, points, blocks and circles in SDR, GSI, TXT and CSV formats and creates a table in AutoCAD. |
 | [Linked Id Finder](<https://marketplace.autodesk.com/apps/eeca46ee-b101-4b17-8da3-3b11798bd91e>) | BIMODEL | Revit | free | Finds the ID of a linked element in an Autodesk Revit file. |
 | [OneFilter](<https://diroots.com/revit-plugins/revit-advanced-filter-onefilter/>) | DiRoots | Revit | freemium | Finds and filters Revit elements, including searches in linked models. |
 | [ParaManager](<https://diroots.com/revit-plugins/manage-revit-paramanager-in-projects-and-families-with-paramanager/>) | DiRoots | Revit | free | Manages project, family and shared parameters in Revit. |

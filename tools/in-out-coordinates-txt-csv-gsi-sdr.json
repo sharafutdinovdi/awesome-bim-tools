@@ -1,0 +1,18 @@
+{
+  "slug": "in-out-coordinates-txt-csv-gsi-sdr",
+  "name": "IN-OUT-Coordinates (txt-csv-gsi-sdr)",
+  "vendor": "AHMED SABER",
+  "category": "data",
+  "platforms": [
+    "AutoCAD",
+    "Civil 3D"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Exports coordinates for polylines, points, blocks and circles in SDR, GSI, TXT and CSV formats and creates a table in AutoCAD.",
+  "website": "https://marketplace.autodesk.com/apps/c1cf9600-b07a-4413-b5d2-7000f76211b1",
+  "addedAt": "2026-12-16",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/c1cf9600-b07a-4413-b5d2-7000f76211b1",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/c1cf9600-b07a-4413-b5d2-7000f76211b1",
+  "released": "2022-06-27"
+}
