@@ -1,0 +1,19 @@
+{
+  "slug": "revit-gltf-exporter",
+  "name": "revit-glTF-exporter",
+  "vendor": "EverseDevelopment",
+  "category": "visualization",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Exports glTF files from Revit 3D views with selected properties.",
+  "website": "https://github.com/EverseDevelopment/revit-glTF-exporter",
+  "addedAt": "2026-12-17",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/EverseDevelopment/revit-glTF-exporter",
+  "license": "MIT",
+  "githubRepo": "EverseDevelopment/revit-glTF-exporter",
+  "released": "2021-08-10",
+  "logo": "logos/revit-gltf-exporter.webp"
+}

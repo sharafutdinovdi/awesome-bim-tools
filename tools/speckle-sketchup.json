@@ -1,0 +1,19 @@
+{
+  "slug": "speckle-sketchup",
+  "name": "speckle-sketchup",
+  "vendor": "specklesystems",
+  "category": "interop-ifc",
+  "platforms": [
+    "SketchUp"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Connects SketchUp to object-based sharing and version control for geometry and BIM data.",
+  "website": "https://speckle.systems/integrations/sketchup",
+  "addedAt": "2026-12-17",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/specklesystems/speckle-sketchup",
+  "license": "Apache-2.0",
+  "githubRepo": "specklesystems/speckle-sketchup",
+  "released": "2021-09-15",
+  "logo": "logos/speckle-sketchup.webp"
+}

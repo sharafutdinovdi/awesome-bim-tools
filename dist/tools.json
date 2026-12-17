@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-16T00:00:00.000Z",
-  "count": 85,
+  "generatedAt": "2026-12-17T00:00:00.000Z",
+  "count": 91,
   "tools": [
     {
       "slug": "ab-mep-supports",
@@ -120,6 +120,25 @@
       "addedAt": "2026-11-21",
       "source": "editor",
       "sourceUrl": "https://www.archilizer.com/projects/tiny-tools"
+    },
+    {
+      "slug": "astral3d",
+      "name": "Astral3D",
+      "vendor": "mlt131220",
+      "category": "visualization",
+      "platforms": [
+        "Web",
+        "IFC"
+      ],
+      "pricing": "open-source",
+      "license": "Apache-2.0",
+      "oneLiner": "Displays lightweight RVT and IFC BIM models in a web-based 3D editor.",
+      "website": "https://github.com/mlt131220/Astral3D",
+      "githubRepo": "mlt131220/Astral3D",
+      "addedAt": "2026-12-17",
+      "released": "2021-09-29",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/mlt131220/Astral3D"
     },
     {
       "slug": "atomatiq-electric-pack",
@@ -419,6 +438,23 @@
       "sourceUrl": "https://www.chaos.com/enscape"
     },
     {
+      "slug": "export-import-excel",
+      "name": "Export/ Import Excel",
+      "vendor": "MLabs",
+      "category": "data",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "free",
+      "oneLiner": "Exports Autodesk Revit schedules to Excel for modification.",
+      "website": "https://marketplace.autodesk.com/apps/284d1b90-504e-4ea2-8eb2-7788694d868c",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/284d1b90-504e-4ea2-8eb2-7788694d868c",
+      "addedAt": "2026-12-17",
+      "released": "2021-04-23",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/284d1b90-504e-4ea2-8eb2-7788694d868c"
+    },
+    {
       "slug": "export-sheets-to-dwg",
       "name": "Export sheets to DWG",
       "vendor": "MLabs",
@@ -629,6 +665,24 @@
       "addedAt": "2026-11-21",
       "source": "editor",
       "sourceUrl": "https://ideatesoftware.com/ideate-sticky"
+    },
+    {
+      "slug": "ids",
+      "name": "IDS",
+      "vendor": "buildingSMART",
+      "category": "interop-ifc",
+      "platforms": [
+        "IFC"
+      ],
+      "pricing": "open-source",
+      "oneLiner": "Provides an XML based schema to define IFC based Information Delivery Specifications.",
+      "website": "https://github.com/buildingSMART/IDS",
+      "githubRepo": "buildingSMART/IDS",
+      "addedAt": "2026-12-17",
+      "released": "2020-02-25",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/buildingSMART/IDS",
+      "logo": "logos/ids.webp"
     },
     {
       "slug": "ies-sync-revit",
@@ -1053,6 +1107,25 @@
       "sourceUrl": "https://www.qonic.com/posts/qonic-november-2026-release"
     },
     {
+      "slug": "revit-gltf-exporter",
+      "name": "revit-glTF-exporter",
+      "vendor": "EverseDevelopment",
+      "category": "visualization",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "open-source",
+      "license": "MIT",
+      "oneLiner": "Exports glTF files from Revit 3D views with selected properties.",
+      "website": "https://github.com/EverseDevelopment/revit-glTF-exporter",
+      "githubRepo": "EverseDevelopment/revit-glTF-exporter",
+      "addedAt": "2026-12-17",
+      "released": "2021-08-10",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/EverseDevelopment/revit-glTF-exporter",
+      "logo": "logos/revit-gltf-exporter.webp"
+    },
+    {
       "slug": "revit-model-mcp",
       "name": "Revit Model MCP",
       "vendor": "Dinar Sharafutdinov",
@@ -1325,6 +1398,25 @@
       "sourceUrl": "https://speckle.systems/integrations/revit"
     },
     {
+      "slug": "speckle-sketchup",
+      "name": "speckle-sketchup",
+      "vendor": "specklesystems",
+      "category": "interop-ifc",
+      "platforms": [
+        "SketchUp"
+      ],
+      "pricing": "open-source",
+      "license": "Apache-2.0",
+      "oneLiner": "Connects SketchUp to object-based sharing and version control for geometry and BIM data.",
+      "website": "https://speckle.systems/integrations/sketchup",
+      "githubRepo": "specklesystems/speckle-sketchup",
+      "addedAt": "2026-12-17",
+      "released": "2021-09-15",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/specklesystems/speckle-sketchup",
+      "logo": "logos/speckle-sketchup.webp"
+    },
+    {
       "slug": "specklepy",
       "name": "specklepy",
       "vendor": "specklesystems",
@@ -1441,6 +1533,25 @@
       "addedAt": "2026-11-21",
       "source": "editor",
       "sourceUrl": "https://www.chaos.com/veras"
+    },
+    {
+      "slug": "xeokit-convert",
+      "name": "xeokit-convert",
+      "vendor": "xeokit",
+      "category": "interop-ifc",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "open-source",
+      "license": "AGPL-3.0",
+      "oneLiner": "Converts BIM and AEC models into XKT files for loading into browser viewers.",
+      "website": "https://github.com/xeokit/xeokit-convert",
+      "githubRepo": "xeokit/xeokit-convert",
+      "addedAt": "2026-12-17",
+      "released": "2021-09-15",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/xeokit/xeokit-convert",
+      "logo": "logos/xeokit-convert.webp"
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "slug": "export-import-excel",
+  "name": "Export/ Import Excel",
+  "vendor": "MLabs",
+  "category": "data",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "free",
+  "oneLiner": "Exports Autodesk Revit schedules to Excel for modification.",
+  "website": "https://marketplace.autodesk.com/apps/284d1b90-504e-4ea2-8eb2-7788694d868c",
+  "addedAt": "2026-12-17",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/284d1b90-504e-4ea2-8eb2-7788694d868c",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/284d1b90-504e-4ea2-8eb2-7788694d868c",
+  "released": "2021-04-23"
+}

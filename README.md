@@ -71,6 +71,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | --- | --- | --- | --- | --- |
 | [addins-excelexporterimporter](<https://github.com/bimone/addins-excelexporterimporter>) | bimone | Revit | open-source | Exports Revit schedules to Excel and imports modified data to update schedules automatically. |
 | [bimroom](<https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c>) | Bimform AG | Revit | free | Provides access to generic and manufacturer BIM objects to search, place, and replace directly within Revit. |
+| [Export/ Import Excel](<https://marketplace.autodesk.com/apps/284d1b90-504e-4ea2-8eb2-7788694d868c>) | MLabs | Revit | free | Exports Autodesk Revit schedules to Excel for modification. |
 | [FamilyReviser](<https://diroots.com/revit-plugins/manage-revit-families-and-worksets-with-familyreviser/>) | DiRoots | Revit | freemium | Manages Revit families and worksets and exports families from projects. |
 | [Ideate BIMLink](<https://ideatesoftware.com/ideate-bimlink>) | Ideate Software, GRAITEC Group | Revit | paid | Exports Revit model data to Excel and imports spreadsheet edits back into the model. |
 | [IN-OUT-Coordinates (txt-csv-gsi-sdr)](<https://marketplace.autodesk.com/apps/c1cf9600-b07a-4413-b5d2-7000f76211b1>) | AHMED SABER | AutoCAD, Civil 3D | paid | Exports coordinates for polylines, points, blocks and circles in SDR, GSI, TXT and CSV formats and creates a table in AutoCAD. |
@@ -125,9 +126,11 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
+| [Astral3D](<https://github.com/mlt131220/Astral3D>) | mlt131220 | Web, IFC | open-source | Displays lightweight RVT and IFC BIM models in a web-based 3D editor. |
 | [Enscape](<https://www.chaos.com/enscape>) | Chaos | Revit, Rhino, SketchUp, Archicad | paid | Provides real-time rendering and virtual reality linked to supported design applications. |
 | [NavVis IVION Add-In for Autodesk® Revit®](<https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228>) | NavVis GmbH | Revit | free | Provides a side-by-side comparison of as-planned BIM and as-is 360-degree immersive images and point clouds. |
 | [Neurorenders](<https://marketplace.autodesk.com/apps/02a184b9-6165-4e98-b13f-0c4c0f2d5797>) | Neurorenders | Revit | free | Provides AI render enhancement for user-selected Revit 3D view images through the Neurorenders cloud service. |
+| [revit-glTF-exporter](<https://github.com/EverseDevelopment/revit-glTF-exporter>) | EverseDevelopment | Revit | open-source | Exports glTF files from Revit 3D views with selected properties. |
 
 ### Interoperability and IFC
 
@@ -137,11 +140,14 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [Bonsai](<https://bonsaibim.org/>) | IfcOpenShell contributors | Blender | open-source | Authors and edits native IFC models within Blender. |
 | [City2BIM](<https://github.com/dd-bim/City2BIM>) | dd-bim | Revit | open-source | Imports administrative geodata, CityGML buildings and ALKIS parcels into Revit. |
 | [engine&#95;web-ifc](<https://github.com/ThatOpen/engine_web-ifc>) | ThatOpen | IFC | open-source | Reads and writes IFC files with JavaScript and fetches model geometry or properties. |
+| [IDS](<https://github.com/buildingSMART/IDS>) | buildingSMART | IFC | open-source | Provides an XML based schema to define IFC based Information Delivery Specifications. |
 | [IES Sync for Revit](<https://www.iesve.com/products/ies-sync>) | Integrated Environmental Solutions | Revit, Standalone | paid | Prepares and transfers Revit analytical geometry for building-performance analysis in IES VE. |
 | [IfcConvert](<https://docs.ifcopenshell.org/ifcconvert.html>) | IfcOpenShell contributors | Standalone | open-source | Converts IFC models into other geometry and data formats from the command line. |
 | [Rhino.Inside.Revit](<https://www.rhino3d.com/inside/revit/1.0/getting-started>) | Robert McNeel &#38; Associates | Revit, Rhino | open-source | Embeds Rhino and Grasshopper within Revit for geometry and BIM workflows. |
 | [speckle-blender](<https://speckle.systems/integrations/blender>) | specklesystems | Blender | open-source | Provides a Blender connector to get CAD and BIM models into other software. |
 | [Speckle for Revit](<https://speckle.systems/integrations/revit>) | Speckle | Revit | open-source | Exchanges Revit geometry and object data with other design tools through Speckle connectors. |
+| [speckle-sketchup](<https://speckle.systems/integrations/sketchup>) | specklesystems | SketchUp | open-source | Connects SketchUp to object-based sharing and version control for geometry and BIM data. |
+| [xeokit-convert](<https://github.com/xeokit/xeokit-convert>) | xeokit | Web | open-source | Converts BIM and AEC models into XKT files for loading into browser viewers. |
 
 ### Developer tools
 

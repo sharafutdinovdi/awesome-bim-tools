@@ -1,0 +1,19 @@
+{
+  "slug": "astral3d",
+  "name": "Astral3D",
+  "vendor": "mlt131220",
+  "category": "visualization",
+  "platforms": [
+    "Web",
+    "IFC"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Displays lightweight RVT and IFC BIM models in a web-based 3D editor.",
+  "website": "https://github.com/mlt131220/Astral3D",
+  "addedAt": "2026-12-17",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/mlt131220/Astral3D",
+  "license": "Apache-2.0",
+  "githubRepo": "mlt131220/Astral3D",
+  "released": "2021-09-29"
+}

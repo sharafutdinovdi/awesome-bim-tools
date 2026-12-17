@@ -1,0 +1,18 @@
+{
+  "slug": "ids",
+  "name": "IDS",
+  "vendor": "buildingSMART",
+  "category": "interop-ifc",
+  "platforms": [
+    "IFC"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Provides an XML based schema to define IFC based Information Delivery Specifications.",
+  "website": "https://github.com/buildingSMART/IDS",
+  "addedAt": "2026-12-17",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/buildingSMART/IDS",
+  "githubRepo": "buildingSMART/IDS",
+  "released": "2020-02-25",
+  "logo": "logos/ids.webp"
+}

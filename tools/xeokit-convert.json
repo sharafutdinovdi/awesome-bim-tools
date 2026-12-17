@@ -1,0 +1,19 @@
+{
+  "slug": "xeokit-convert",
+  "name": "xeokit-convert",
+  "vendor": "xeokit",
+  "category": "interop-ifc",
+  "platforms": [
+    "Web"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Converts BIM and AEC models into XKT files for loading into browser viewers.",
+  "website": "https://github.com/xeokit/xeokit-convert",
+  "addedAt": "2026-12-17",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/xeokit/xeokit-convert",
+  "license": "AGPL-3.0",
+  "githubRepo": "xeokit/xeokit-convert",
+  "released": "2021-09-15",
+  "logo": "logos/xeokit-convert.webp"
+}
