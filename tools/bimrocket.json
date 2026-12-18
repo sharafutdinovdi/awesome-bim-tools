@@ -1,0 +1,19 @@
+{
+  "slug": "bimrocket",
+  "name": "bimrocket",
+  "vendor": "bimrocket",
+  "category": "qa-coordination",
+  "platforms": [
+    "IFC",
+    "Web"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Checks conditions on model objects and detects changes between two versions of an IFC file.",
+  "website": "https://github.com/bimrocket/bimrocket",
+  "addedAt": "2026-12-18",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/bimrocket/bimrocket",
+  "githubRepo": "bimrocket/bimrocket",
+  "released": "2021-05-04",
+  "logo": "logos/bimrocket.webp"
+}

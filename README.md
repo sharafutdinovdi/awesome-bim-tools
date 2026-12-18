@@ -87,6 +87,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
 | [BIMcollab Zoom](<https://www.bimcollab.com/en/plans/bimcollab-modelchecking>) | BIMcollab | Standalone | freemium | Federates models and provides clash detection, IDS validation and coordination workflows. |
+| [bimrocket](<https://github.com/bimrocket/bimrocket>) | bimrocket | IFC, Web | open-source | Checks conditions on model objects and detects changes between two versions of an IFC file. |
 | [Eazy Struct](<https://marketplace.autodesk.com/apps/307ca9b8-7fc2-45b2-a3a6-b62f2bfff764>) | Eazy Struct | Revit | free | Detects concrete mismatches between architectural and structural models, manages openings, and copies elements from links. |
 | [Guardian](<https://www.getguardian.tech/>) | Guardian | Revit | paid | Enforces Revit standards, protects model elements and reports model and user activity. |
 | [Ideate Explorer](<https://ideatesoftware.com/ideate-explorer>) | Ideate Software, GRAITEC Group | Revit | paid | Browses model elements, filters parameters and reviews Revit warnings. |
@@ -153,6 +154,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
+| [CadAddinManager](<https://chuongmep.com/posts/2022-04-28-CAD-Civil3D-Addin-Manager.html>) | chuongmep | AutoCAD | open-source | Runs and debugs add-ins without closing and re-opening AutoCAD or Civil3D. |
 | [itwinjs-core](<https://www.itwinjs.org/>) | iTwin | Web | open-source | Creates, queries, modifies, and displays infrastructure digital twins that aggregate engineering models. |
 | [Nice3point Revit Templates](<https://github.com/Nice3point/RevitTemplates>) | Nice3point | Revit | open-source | Scaffolds .NET Revit add-in projects with multi-version project templates. |
 | [RevitDevTool](<https://github.com/Zhuangkh/RevitDevTool>) | Zhuangkh | Revit | open-source | Provides Revit development and debugging utilities, including transient geometry tracing. |

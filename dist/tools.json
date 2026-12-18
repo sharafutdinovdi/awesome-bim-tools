@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T00:00:00.000Z",
-  "count": 91,
+  "generatedAt": "2026-12-18T00:00:00.000Z",
+  "count": 93,
   "tools": [
     {
       "slug": "ab-mep-supports",
@@ -189,6 +189,25 @@
       "sourceUrl": "https://github.com/IPedrax/BIMCraft"
     },
     {
+      "slug": "bimrocket",
+      "name": "bimrocket",
+      "vendor": "bimrocket",
+      "category": "qa-coordination",
+      "platforms": [
+        "IFC",
+        "Web"
+      ],
+      "pricing": "open-source",
+      "oneLiner": "Checks conditions on model objects and detects changes between two versions of an IFC file.",
+      "website": "https://github.com/bimrocket/bimrocket",
+      "githubRepo": "bimrocket/bimrocket",
+      "addedAt": "2026-12-18",
+      "released": "2021-05-04",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/bimrocket/bimrocket",
+      "logo": "logos/bimrocket.webp"
+    },
+    {
       "slug": "bimroom",
       "name": "bimroom",
       "vendor": "Bimform AG",
@@ -274,6 +293,24 @@
       "released": "2024-06-27",
       "source": "scanner",
       "sourceUrl": "https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc"
+    },
+    {
+      "slug": "cadaddinmanager",
+      "name": "CadAddinManager",
+      "vendor": "chuongmep",
+      "category": "developer",
+      "platforms": [
+        "AutoCAD"
+      ],
+      "pricing": "open-source",
+      "license": "MIT",
+      "oneLiner": "Runs and debugs add-ins without closing and re-opening AutoCAD or Civil3D.",
+      "website": "https://chuongmep.com/posts/2022-04-28-CAD-Civil3D-Addin-Manager.html",
+      "githubRepo": "chuongmep/CadAddinManager",
+      "addedAt": "2026-12-18",
+      "released": "2022-04-27",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/chuongmep/CadAddinManager"
     },
     {
       "slug": "city2bim",
