@@ -140,6 +140,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [BIMCraft](<https://github.com/IPedrax/BIMCraft>) | IPedrax and contributors | Standalone | open-source | Open-source BIM authoring app in Rust that follows the Revit workflow and reads RVT and RFA files. |
 | [Bonsai](<https://bonsaibim.org/>) | IfcOpenShell contributors | Blender | open-source | Authors and edits native IFC models within Blender. |
 | [City2BIM](<https://github.com/dd-bim/City2BIM>) | dd-bim | Revit | open-source | Imports administrative geodata, CityGML buildings and ALKIS parcels into Revit. |
+| [compas&#95;ifc](<https://github.com/compas-dev/compas_ifc>) | compas-dev | IFC | open-source | Opens IFC files and exposes spatial hierarchy, relationships, and geometric representations through a Python API. |
 | [engine&#95;web-ifc](<https://github.com/ThatOpen/engine_web-ifc>) | ThatOpen | IFC | open-source | Reads and writes IFC files with JavaScript and fetches model geometry or properties. |
 | [IDS](<https://github.com/buildingSMART/IDS>) | buildingSMART | IFC | open-source | Provides an XML based schema to define IFC based Information Delivery Specifications. |
 | [IES Sync for Revit](<https://www.iesve.com/products/ies-sync>) | Integrated Environmental Solutions | Revit, Standalone | paid | Prepares and transfers Revit analytical geometry for building-performance analysis in IES VE. |
@@ -157,6 +158,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [CadAddinManager](<https://chuongmep.com/posts/2022-04-28-CAD-Civil3D-Addin-Manager.html>) | chuongmep | AutoCAD | open-source | Runs and debugs add-ins without closing and re-opening AutoCAD or Civil3D. |
 | [itwinjs-core](<https://www.itwinjs.org/>) | iTwin | Web | open-source | Creates, queries, modifies, and displays infrastructure digital twins that aggregate engineering models. |
 | [Nice3point Revit Templates](<https://github.com/Nice3point/RevitTemplates>) | Nice3point | Revit | open-source | Scaffolds .NET Revit add-in projects with multi-version project templates. |
+| [RevitDBExplorer](<https://github.com/NeVeSpl/RevitDBExplorer>) | NeVeSpl | Revit | open-source | Provides Revit database exploration to edit parameter values, query the database and visualize geometrical features of elements. |
 | [RevitDevTool](<https://github.com/Zhuangkh/RevitDevTool>) | Zhuangkh | Revit | open-source | Provides Revit development and debugging utilities, including transient geometry tracing. |
 | [RevitLookup](<https://github.com/lookup-foundation/RevitLookup>) | Lookup Foundation | Revit | open-source | Inspects Revit database elements, properties, parameters and object relationships. |
 | [RevitUnit](<https://github.com/Nice3point/RevitUnit>) | Nice3point | Revit | open-source | Runs unit tests and hooks for Revit add-ins within Revit's single-threaded API context. |

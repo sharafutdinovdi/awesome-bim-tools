@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T00:00:00.000Z",
-  "count": 93,
+  "generatedAt": "2026-12-19T00:00:00.000Z",
+  "count": 95,
   "tools": [
     {
       "slug": "ab-mep-supports",
@@ -330,6 +330,25 @@
       "source": "scanner",
       "sourceUrl": "https://github.com/dd-bim/City2BIM",
       "logo": "logos/city2bim.webp"
+    },
+    {
+      "slug": "compas-ifc",
+      "name": "compas\u005fifc",
+      "vendor": "compas-dev",
+      "category": "interop-ifc",
+      "platforms": [
+        "IFC"
+      ],
+      "pricing": "open-source",
+      "license": "MIT",
+      "oneLiner": "Opens IFC files and exposes spatial hierarchy, relationships, and geometric representations through a Python API.",
+      "website": "https://github.com/compas-dev/compas\u005fifc",
+      "githubRepo": "compas-dev/compas\u005fifc",
+      "addedAt": "2026-12-19",
+      "released": "2022-05-31",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/compas-dev/compas\u005fifc",
+      "logo": "logos/compas-ifc.webp"
     },
     {
       "slug": "ctc-bim-project-suite",
@@ -1180,6 +1199,24 @@
       "released": "2026-09-11",
       "source": "editor",
       "sourceUrl": "https://sharafutdinov.online/products/revit-model-mcp"
+    },
+    {
+      "slug": "revitdbexplorer",
+      "name": "RevitDBExplorer",
+      "vendor": "NeVeSpl",
+      "category": "developer",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "open-source",
+      "license": "Apache-2.0",
+      "oneLiner": "Provides Revit database exploration to edit parameter values, query the database and visualize geometrical features of elements.",
+      "website": "https://github.com/NeVeSpl/RevitDBExplorer",
+      "githubRepo": "NeVeSpl/RevitDBExplorer",
+      "addedAt": "2026-12-19",
+      "released": "2022-07-07",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/NeVeSpl/RevitDBExplorer"
     },
     {
       "slug": "revitdevtool",

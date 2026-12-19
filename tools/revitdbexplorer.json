@@ -1,0 +1,18 @@
+{
+  "slug": "revitdbexplorer",
+  "name": "RevitDBExplorer",
+  "vendor": "NeVeSpl",
+  "category": "developer",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Provides Revit database exploration to edit parameter values, query the database and visualize geometrical features of elements.",
+  "website": "https://github.com/NeVeSpl/RevitDBExplorer",
+  "addedAt": "2026-12-19",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/NeVeSpl/RevitDBExplorer",
+  "license": "Apache-2.0",
+  "githubRepo": "NeVeSpl/RevitDBExplorer",
+  "released": "2022-07-07"
+}
