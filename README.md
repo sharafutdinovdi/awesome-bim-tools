@@ -29,7 +29,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
 | [BIM Project Suite](<https://ctcsoftware.com/product/bim-project-suite>) | CTC Software | Revit | freemium | Bundles Revit tools for sheet production, model data editing and project analysis. |
-| [Dynamo](<https://dynamobim.org/>) | Autodesk and Dynamo contributors | Revit, Civil 3D, Standalone | open-source | Provides visual programming and textual scripting for computational design and automation. |
+| [Dynamo](<https://github.com/DynamoDS/Dynamo>) | Autodesk and Dynamo contributors | Revit, Civil 3D, Standalone | open-source | Provides visual programming and textual scripting for computational design and automation. |
 | [Generate Formwork](<https://marketplace.autodesk.com/apps/72791a65-3f17-49aa-8201-a85b24e4e316>) | Trisita Engineering LLP | Revit | paid | Automates concrete formwork creation and quantity calculation in Revit. |
 | [GSA-Grasshopper](<https://github.com/arup-group/GSA-Grasshopper>) | Oasys (Arup) | Rhino | open-source | Provides a Grasshopper plugin for structural analysis using Oasys GSA. |
 | [Id:door&#38;window](<https://marketplace.autodesk.com/apps/bc605cd2-ebfa-4257-800f-80e21d3e05b1>) | id:arq | Revit | paid | Creates configurable parametric doors and windows from more than ten preset types through a graphical interface. |
@@ -137,7 +137,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [Bonsai](<https://bonsaibim.org/>) | IfcOpenShell contributors | Blender, IFC | open-source | Authors and edits native IFC models within Blender. |
 | [compas&#95;ifc](<https://compas.dev/compas_ifc/>) | compas-dev | IFC | open-source | Opens IFC files and exposes spatial hierarchy, relationships, and geometric representations through a Python API. |
 | [engine&#95;web-ifc](<https://github.com/ThatOpen/engine_web-ifc>) | ThatOpen | IFC, Web | open-source | Reads and writes IFC files with JavaScript and fetches model geometry or properties. |
-| [Information Delivery Specification (IDS)](<https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/>) | buildingSMART | IFC | free | buildingSMART standard for writing computer-checkable information requirements for IFC models, in XML. |
+| [Information Delivery Specification (IDS)](<https://github.com/buildingSMART/IDS>) | buildingSMART | IFC | free | buildingSMART standard for writing computer-checkable information requirements for IFC models, in XML. |
 | [IES Sync for Revit](<https://www.iesve.com/products/ies-sync>) | Integrated Environmental Solutions | Revit, Standalone | paid | Prepares and transfers Revit analytical geometry for building-performance analysis in IES VE. |
 | [IfcConvert](<https://docs.ifcopenshell.org/ifcconvert.html>) | IfcOpenShell contributors | Standalone, IFC | open-source | Converts IFC models into other geometry and data formats from the command line. |
 | [Rhino.Inside.Revit](<https://www.rhino3d.com/inside/revit/>) | Robert McNeel &#38; Associates | Revit, Rhino | open-source | Embeds Rhino and Grasshopper within Revit for geometry and BIM workflows. |

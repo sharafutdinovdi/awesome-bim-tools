@@ -8,7 +8,7 @@
   ],
   "pricing": "free",
   "oneLiner": "buildingSMART standard for writing computer-checkable information requirements for IFC models, in XML.",
-  "website": "https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/",
+  "website": "https://github.com/buildingSMART/IDS",
   "addedAt": "2026-12-17",
   "source": "scanner",
   "sourceUrl": "https://github.com/buildingSMART/IDS",
