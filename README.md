@@ -129,6 +129,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | --- | --- | --- | --- | --- |
 | [Astral3D](<https://github.com/mlt131220/Astral3D>) | mlt131220 | Web, IFC | open-source | Displays lightweight RVT and IFC BIM models in a web-based 3D editor. |
 | [Enscape](<https://www.chaos.com/enscape>) | Chaos | Revit, Rhino, SketchUp, Archicad | paid | Provides real-time rendering and virtual reality linked to supported design applications. |
+| [Model Motion](<https://sharafutdinov.online/products/model-motion>) | Dinar Sharafutdinov | Revit, Navisworks, IFC, Web | free | Turns a Revit, IFC or Navisworks NWC model into a turntable, build sequence or floor by floor MP4 video in the browser. |
 | [NavVis IVION Add-In for Autodesk® Revit®](<https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228>) | NavVis GmbH | Revit | free | Provides a side-by-side comparison of as-planned BIM and as-is 360-degree immersive images and point clouds. |
 | [Neurorenders](<https://marketplace.autodesk.com/apps/02a184b9-6165-4e98-b13f-0c4c0f2d5797>) | Neurorenders | Revit | free | Provides AI render enhancement for user-selected Revit 3D view images through the Neurorenders cloud service. |
 | [revit-glTF-exporter](<https://github.com/EverseDevelopment/revit-glTF-exporter>) | EverseDevelopment | Revit | open-source | Exports glTF files from Revit 3D views with selected properties. |

@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T00:00:00.000Z",
-  "count": 95,
+  "generatedAt": "2026-12-24T00:00:00.000Z",
+  "count": 96,
   "tools": [
     {
       "slug": "ab-mep-supports",
@@ -915,6 +915,26 @@
       "released": "2026-02-08",
       "source": "editor",
       "sourceUrl": "https://github.com/mcp-servers-for-revit/mcp-servers-for-revit"
+    },
+    {
+      "slug": "model-motion",
+      "name": "Model Motion",
+      "vendor": "Dinar Sharafutdinov",
+      "category": "visualization",
+      "platforms": [
+        "Revit",
+        "Navisworks",
+        "IFC",
+        "Web"
+      ],
+      "pricing": "free",
+      "oneLiner": "Turns a Revit, IFC or Navisworks NWC model into a turntable, build sequence or floor by floor MP4 video in the browser.",
+      "website": "https://sharafutdinov.online/products/model-motion",
+      "addedAt": "2026-12-24",
+      "released": "2026-12-24",
+      "source": "editor",
+      "sourceUrl": "https://sharafutdinov.online/products/model-motion",
+      "logo": "logos/model-motion.webp"
     },
     {
       "slug": "morphlab",
