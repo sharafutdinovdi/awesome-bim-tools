@@ -4,12 +4,14 @@
   "vendor": "BIMcollab",
   "category": "qa-coordination",
   "platforms": [
-    "Standalone"
+    "Standalone",
+    "IFC"
   ],
   "pricing": "freemium",
-  "oneLiner": "Federates models and provides clash detection, IDS validation and coordination workflows.",
-  "website": "https://www.bimcollab.com/en/plans/bimcollab-modelchecking",
+  "oneLiner": "Free IFC viewer with federation, Smart Views and BCF issues; paid licences add clash detection and IDS checks.",
+  "website": "https://www.bimcollab.com/en/products/bimcollab-zoom/",
   "addedAt": "2026-11-21",
   "source": "editor",
-  "sourceUrl": "https://www.bimcollab.com/en/plans/bimcollab-modelchecking"
+  "sourceUrl": "https://www.bimcollab.com/en/plans/bimcollab-modelchecking",
+  "logo": "logos/bimcollab-zoom.webp"
 }

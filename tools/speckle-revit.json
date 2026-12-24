@@ -14,5 +14,6 @@
   "addedAt": "2026-11-21",
   "released": "2024-07-04",
   "source": "editor",
-  "sourceUrl": "https://speckle.systems/integrations/revit"
+  "sourceUrl": "https://speckle.systems/integrations/revit",
+  "logo": "logos/speckle-revit.webp"
 }

@@ -13,5 +13,6 @@
   "source": "scanner",
   "sourceUrl": "https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3",
   "appStoreUrl": "https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3",
-  "released": "2026-07-29"
+  "released": "2026-07-29",
+  "logo": "logos/morphlab.webp"
 }

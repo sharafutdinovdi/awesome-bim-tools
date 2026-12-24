@@ -4,7 +4,8 @@
   "vendor": "ThatOpen",
   "category": "interop-ifc",
   "platforms": [
-    "IFC"
+    "IFC",
+    "Web"
   ],
   "pricing": "open-source",
   "oneLiner": "Reads and writes IFC files with JavaScript and fetches model geometry or properties.",

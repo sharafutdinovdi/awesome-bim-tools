@@ -1,17 +1,20 @@
 {
   "slug": "finch",
   "name": "Finch",
-  "vendor": "Finch",
+  "vendor": "Finch / Chaos",
   "category": "ai-mcp",
   "platforms": [
     "Revit",
     "Forma",
-    "Rhino"
+    "Rhino",
+    "Archicad",
+    "Web"
   ],
-  "pricing": "paid",
+  "pricing": "freemium",
   "oneLiner": "Generates floor plans and connects Forma massing to Revit BIM workflows.",
-  "website": "https://docs.finch3d.com/site-to-bim-forma-finch-and-revit",
+  "website": "https://www.finch3d.com/product",
   "addedAt": "2026-11-21",
   "source": "editor",
-  "sourceUrl": "https://docs.finch3d.com/site-to-bim-forma-finch-and-revit"
+  "sourceUrl": "https://docs.finch3d.com/site-to-bim-forma-finch-and-revit",
+  "logo": "logos/finch.webp"
 }

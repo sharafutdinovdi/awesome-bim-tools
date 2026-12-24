@@ -8,10 +8,11 @@
   ],
   "pricing": "paid",
   "oneLiner": "Renames elements in bulk, searches project categories and materials, and publishes PDFs in Revit.",
-  "website": "https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208",
+  "website": "https://rockcad.com.au/rockit/",
   "addedAt": "2026-12-06",
   "source": "scanner",
   "sourceUrl": "https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208",
   "appStoreUrl": "https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208",
-  "released": "2015-08-05"
+  "released": "2015-08-05",
+  "logo": "logos/rockit.webp"
 }

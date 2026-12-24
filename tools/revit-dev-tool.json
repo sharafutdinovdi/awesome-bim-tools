@@ -1,0 +1,21 @@
+{
+  "slug": "revit-dev-tool",
+  "name": "RevitDevTool",
+  "vendor": "trgiangv",
+  "category": "developer",
+  "platforms": [
+    "Revit",
+    "AutoCAD",
+    "Civil 3D"
+  ],
+  "pricing": "open-source",
+  "license": "MIT",
+  "oneLiner": "Runs scripts and add-ins in live Revit or AutoCAD sessions, with debugging, testing and geometry preview.",
+  "website": "https://trgiangv.github.io/RevitDevTool/",
+  "githubRepo": "trgiangv/RevitDevTool",
+  "addedAt": "2026-12-24",
+  "released": "2025-05-01",
+  "source": "editor",
+  "sourceUrl": "https://github.com/trgiangv/RevitDevTool",
+  "logo": "logos/revit-dev-tool.webp"
+}

@@ -7,11 +7,12 @@
     "Revit"
   ],
   "pricing": "paid",
-  "oneLiner": "Creates openings in Walls, Slabs, Beams, Columns and Ceilings for DUCTS, PIPES, TRAYS, CONDUITS or families.",
+  "oneLiner": "Creates openings in walls, slabs, beams, columns and ceilings for ducts, pipes, trays, conduits or families.",
   "website": "https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8",
   "addedAt": "2026-12-15",
   "source": "scanner",
   "sourceUrl": "https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8",
   "appStoreUrl": "https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8",
-  "released": "2021-06-30"
+  "released": "2021-06-30",
+  "logo": "logos/easy-openings.webp"
 }

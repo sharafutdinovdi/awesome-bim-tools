@@ -14,5 +14,6 @@
   "addedAt": "2026-11-21",
   "released": "2026-04-15",
   "source": "editor",
-  "sourceUrl": "https://github.com/KenLP/RevitMCPServer"
+  "sourceUrl": "https://github.com/KenLP/RevitMCPServer",
+  "logo": "logos/kenlp-revit-mcp-server.webp"
 }

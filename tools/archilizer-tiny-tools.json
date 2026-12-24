@@ -11,5 +11,7 @@
   "website": "https://www.archilizer.com/projects/tiny-tools",
   "addedAt": "2026-11-21",
   "source": "editor",
-  "sourceUrl": "https://www.archilizer.com/projects/tiny-tools"
+  "sourceUrl": "https://www.archilizer.com/projects/tiny-tools",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/d90f49ca-1ad8-4a4b-b2e5-1497cf305c58",
+  "logo": "logos/archilizer-tiny-tools.webp"
 }

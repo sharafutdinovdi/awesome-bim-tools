@@ -1,7 +1,7 @@
 {
   "slug": "bimrocket",
   "name": "bimrocket",
-  "vendor": "bimrocket",
+  "vendor": "Ajuntament de Sant Feliu de Llobregat",
   "category": "qa-coordination",
   "platforms": [
     "IFC",
@@ -9,7 +9,7 @@
   ],
   "pricing": "open-source",
   "oneLiner": "Checks conditions on model objects and detects changes between two versions of an IFC file.",
-  "website": "https://github.com/bimrocket/bimrocket",
+  "website": "https://bimrocket.org/",
   "addedAt": "2026-12-18",
   "source": "scanner",
   "sourceUrl": "https://github.com/bimrocket/bimrocket",

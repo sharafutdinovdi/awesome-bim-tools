@@ -8,11 +8,12 @@
   ],
   "pricing": "open-source",
   "license": "Apache-2.0",
-  "oneLiner": "Connects MCP clients to Revit for typed modelling, family authoring, audits and exports.",
+  "oneLiner": "Connects MCP clients to Revit for typed modelling, drawings, audits, quantities and exports.",
   "website": "https://github.com/HorizunGroup/horizun-revit-mcp",
   "githubRepo": "HorizunGroup/horizun-revit-mcp",
   "addedAt": "2026-11-21",
   "released": "2026-08-02",
   "source": "editor",
-  "sourceUrl": "https://github.com/HorizunGroup/horizun-revit-mcp"
+  "sourceUrl": "https://github.com/HorizunGroup/horizun-revit-mcp",
+  "logo": "logos/horizun-revit-mcp.webp"
 }

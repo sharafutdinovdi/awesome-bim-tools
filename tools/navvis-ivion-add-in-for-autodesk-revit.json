@@ -7,11 +7,12 @@
     "Revit"
   ],
   "pricing": "free",
-  "oneLiner": "Provides a side-by-side comparison of as-planned BIM and as-is 360-degree immersive images and point clouds.",
-  "website": "https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228",
+  "oneLiner": "Compares a Revit model side by side with NavVis IVION 360-degree images and point clouds; needs an IVION site.",
+  "website": "https://www.navvis.com/integrations/autodesk/revit",
   "addedAt": "2026-12-15",
   "source": "scanner",
   "sourceUrl": "https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228",
   "appStoreUrl": "https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228",
-  "released": "2018-04-17"
+  "released": "2018-04-17",
+  "logo": "logos/navvis-ivion-add-in-for-autodesk-revit.webp"
 }

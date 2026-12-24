@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "slug": "addins-excelexporterimporter",
+    "identity": "github:383795921",
+    "removedAt": "2026-12-24"
+  },
+  {
+    "slug": "addins-nwcbatchexport",
+    "identity": "github:383822531",
+    "removedAt": "2026-12-24"
+  },
+  {
+    "slug": "city2bim",
+    "identity": "github:229267030",
+    "removedAt": "2026-12-24"
+  },
+  {
+    "slug": "dynamorevit",
+    "identity": "github:22768182",
+    "removedAt": "2026-12-24"
+  },
+  {
+    "slug": "linked-id-finder",
+    "identity": "appstore:eeca46ee-b101-4b17-8da3-3b11798bd91e",
+    "removedAt": "2026-12-24"
+  },
+  {
+    "slug": "sheetori",
+    "identity": "appstore:7b34af99-8ce8-4775-9158-1d56a0c5ab99",
+    "removedAt": "2026-12-24"
+  },
+  {
+    "slug": "revitdevtool",
+    "identity": "github:228206017",
+    "removedAt": "2026-12-24"
+  }
+]

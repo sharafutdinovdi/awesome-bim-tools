@@ -4,7 +4,8 @@
   "vendor": "IfcOpenShell contributors",
   "category": "interop-ifc",
   "platforms": [
-    "Blender"
+    "Blender",
+    "IFC"
   ],
   "pricing": "open-source",
   "license": "GPL-3.0-or-later",
@@ -14,5 +15,6 @@
   "addedAt": "2026-11-21",
   "released": "2015-08-10",
   "source": "editor",
-  "sourceUrl": "https://bonsaibim.org/"
+  "sourceUrl": "https://bonsaibim.org/",
+  "logo": "logos/bonsai.webp"
 }

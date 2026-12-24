@@ -4,15 +4,17 @@
   "vendor": "chuongmep",
   "category": "developer",
   "platforms": [
-    "AutoCAD"
+    "AutoCAD",
+    "Civil 3D"
   ],
   "pricing": "open-source",
-  "oneLiner": "Runs and debugs add-ins without closing and re-opening AutoCAD or Civil3D.",
+  "oneLiner": "Reloads and runs AutoCAD or Civil 3D add-ins during development without restarting the application.",
   "website": "https://chuongmep.com/posts/2022-04-28-CAD-Civil3D-Addin-Manager.html",
   "addedAt": "2026-12-18",
   "source": "scanner",
   "sourceUrl": "https://github.com/chuongmep/CadAddinManager",
   "license": "MIT",
   "githubRepo": "chuongmep/CadAddinManager",
-  "released": "2022-04-27"
+  "released": "2022-04-27",
+  "logo": "logos/cadaddinmanager.webp"
 }

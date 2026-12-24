@@ -10,9 +10,10 @@
     "Archicad"
   ],
   "pricing": "paid",
-  "oneLiner": "Provides real-time rendering and virtual reality linked to supported design applications.",
+  "oneLiner": "Real-time rendering and VR walkthroughs inside Revit, SketchUp, Rhino, Archicad and Vectorworks.",
   "website": "https://www.chaos.com/enscape",
   "addedAt": "2026-11-21",
   "source": "editor",
-  "sourceUrl": "https://www.chaos.com/enscape"
+  "sourceUrl": "https://www.chaos.com/enscape",
+  "logo": "logos/enscape.webp"
 }

@@ -8,8 +8,9 @@
   ],
   "pricing": "paid",
   "oneLiner": "Finds, checks and edits BIM data and geometry through agents inside Qonic's IFC-based environment.",
-  "website": "https://www.qonic.com/posts/qonic-november-2026-release",
+  "website": "https://help.qonic.com/documentation/qonic-application/data-and-collaboration/qonic-ai",
   "addedAt": "2026-11-21",
   "source": "editor",
-  "sourceUrl": "https://www.qonic.com/posts/qonic-november-2026-release"
+  "sourceUrl": "https://www.qonic.com/posts/qonic-november-2026-release",
+  "logo": "logos/qonic-ai.webp"
 }

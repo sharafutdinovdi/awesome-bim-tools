@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-24T00:00:00.000Z",
-  "count": 96,
+  "count": 90,
   "tools": [
     {
       "slug": "ab-mep-supports",
@@ -17,45 +17,8 @@
       "addedAt": "2026-12-14",
       "released": "2026-11-06",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/915bf475-4eca-4324-aaad-2c30ecbd6cea"
-    },
-    {
-      "slug": "addins-excelexporterimporter",
-      "name": "addins-excelexporterimporter",
-      "vendor": "bimone",
-      "category": "data",
-      "platforms": [
-        "Revit"
-      ],
-      "pricing": "open-source",
-      "license": "MIT",
-      "oneLiner": "Exports Revit schedules to Excel and imports modified data to update schedules automatically.",
-      "website": "https://github.com/bimone/addins-excelexporterimporter",
-      "githubRepo": "bimone/addins-excelexporterimporter",
-      "addedAt": "2026-12-13",
-      "released": "2021-07-07",
-      "source": "scanner",
-      "sourceUrl": "https://github.com/bimone/addins-excelexporterimporter",
-      "logo": "logos/addins-excelexporterimporter.webp"
-    },
-    {
-      "slug": "addins-nwcbatchexport",
-      "name": "addins-NWCBatchExport",
-      "vendor": "bimone",
-      "category": "automation",
-      "platforms": [
-        "Revit"
-      ],
-      "pricing": "open-source",
-      "license": "MIT",
-      "oneLiner": "Exports multiple Revit 3D views in batch to NWC files in a predefined folder for Navisworks.",
-      "website": "https://github.com/bimone/addins-NWCBatchExport",
-      "githubRepo": "bimone/addins-NWCBatchExport",
-      "addedAt": "2026-12-16",
-      "released": "2021-07-07",
-      "source": "scanner",
-      "sourceUrl": "https://github.com/bimone/addins-NWCBatchExport",
-      "logo": "logos/addins-nwcbatchexport.webp"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/915bf475-4eca-4324-aaad-2c30ecbd6cea",
+      "logo": "logos/ab-mep-supports.webp"
     },
     {
       "slug": "advanced-revision-cloud",
@@ -72,7 +35,8 @@
       "addedAt": "2026-12-15",
       "released": "2018-04-06",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/a4dee151-99eb-4123-892e-25283ddd2776"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/a4dee151-99eb-4123-892e-25283ddd2776",
+      "logo": "logos/advanced-revision-cloud.webp"
     },
     {
       "slug": "ag-hanger-generator",
@@ -89,7 +53,8 @@
       "addedAt": "2026-12-07",
       "released": "2024-01-30",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/f8a0348c-f102-424c-ad1c-3bd069f97935"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/f8a0348c-f102-424c-ad1c-3bd069f97935",
+      "logo": "logos/ag-hanger-generator.webp"
     },
     {
       "slug": "archeform-bim",
@@ -104,7 +69,8 @@
       "website": "https://archeform.eu/",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://archeform.eu/"
+      "sourceUrl": "https://archeform.eu/",
+      "logo": "logos/archeform-bim.webp"
     },
     {
       "slug": "archilizer-tiny-tools",
@@ -117,9 +83,11 @@
       "pricing": "free",
       "oneLiner": "Duplicates Revit views and sheets and aligns viewports for drawing production.",
       "website": "https://www.archilizer.com/projects/tiny-tools",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/d90f49ca-1ad8-4a4b-b2e5-1497cf305c58",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://www.archilizer.com/projects/tiny-tools"
+      "sourceUrl": "https://www.archilizer.com/projects/tiny-tools",
+      "logo": "logos/archilizer-tiny-tools.webp"
     },
     {
       "slug": "astral3d",
@@ -132,13 +100,14 @@
       ],
       "pricing": "open-source",
       "license": "Apache-2.0",
-      "oneLiner": "Displays lightweight RVT and IFC BIM models in a web-based 3D editor.",
+      "oneLiner": "Web 3D editor that displays RVT, IFC, glTF and other model formats.",
       "website": "https://github.com/mlt131220/Astral3D",
       "githubRepo": "mlt131220/Astral3D",
       "addedAt": "2026-12-17",
       "released": "2021-09-29",
       "source": "scanner",
-      "sourceUrl": "https://github.com/mlt131220/Astral3D"
+      "sourceUrl": "https://github.com/mlt131220/Astral3D",
+      "logo": "logos/astral3d.webp"
     },
     {
       "slug": "atomatiq-electric-pack",
@@ -153,7 +122,8 @@
       "website": "https://www.apps.atomatiq.io/electrical-pack",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://www.apps.atomatiq.io/electrical-pack"
+      "sourceUrl": "https://www.apps.atomatiq.io/electrical-pack",
+      "logo": "logos/atomatiq-electric-pack.webp"
     },
     {
       "slug": "bimcollab-zoom",
@@ -161,14 +131,16 @@
       "vendor": "BIMcollab",
       "category": "qa-coordination",
       "platforms": [
-        "Standalone"
+        "Standalone",
+        "IFC"
       ],
       "pricing": "freemium",
-      "oneLiner": "Federates models and provides clash detection, IDS validation and coordination workflows.",
-      "website": "https://www.bimcollab.com/en/plans/bimcollab-modelchecking",
+      "oneLiner": "Free IFC viewer with federation, Smart Views and BCF issues; paid licences add clash detection and IDS checks.",
+      "website": "https://www.bimcollab.com/en/products/bimcollab-zoom/",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://www.bimcollab.com/en/plans/bimcollab-modelchecking"
+      "sourceUrl": "https://www.bimcollab.com/en/plans/bimcollab-modelchecking",
+      "logo": "logos/bimcollab-zoom.webp"
     },
     {
       "slug": "bimcraft",
@@ -176,7 +148,8 @@
       "vendor": "IPedrax and contributors",
       "category": "interop-ifc",
       "platforms": [
-        "Standalone"
+        "Standalone",
+        "IFC"
       ],
       "pricing": "open-source",
       "license": "MIT OR Apache-2.0",
@@ -186,12 +159,13 @@
       "addedAt": "2026-11-21",
       "released": "2026-10-15",
       "source": "editor",
-      "sourceUrl": "https://github.com/IPedrax/BIMCraft"
+      "sourceUrl": "https://github.com/IPedrax/BIMCraft",
+      "logo": "logos/bimcraft.webp"
     },
     {
       "slug": "bimrocket",
       "name": "bimrocket",
-      "vendor": "bimrocket",
+      "vendor": "Ajuntament de Sant Feliu de Llobregat",
       "category": "qa-coordination",
       "platforms": [
         "IFC",
@@ -199,7 +173,7 @@
       ],
       "pricing": "open-source",
       "oneLiner": "Checks conditions on model objects and detects changes between two versions of an IFC file.",
-      "website": "https://github.com/bimrocket/bimrocket",
+      "website": "https://bimrocket.org/",
       "githubRepo": "bimrocket/bimrocket",
       "addedAt": "2026-12-18",
       "released": "2021-05-04",
@@ -217,12 +191,13 @@
       ],
       "pricing": "free",
       "oneLiner": "Provides access to generic and manufacturer BIM objects to search, place, and replace directly within Revit.",
-      "website": "https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c",
+      "website": "https://www.bimroom.com/",
       "appStoreUrl": "https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c",
       "addedAt": "2026-12-06",
       "released": "2026-01-13",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/561548d9-ecd5-4dbb-9959-df2c3f56167c",
+      "logo": "logos/bimroom.webp"
     },
     {
       "slug": "bimwright-rvt-mcp",
@@ -240,7 +215,8 @@
       "addedAt": "2026-11-21",
       "released": "2026-04-17",
       "source": "editor",
-      "sourceUrl": "https://github.com/bimwright/rvt-mcp"
+      "sourceUrl": "https://github.com/bimwright/rvt-mcp",
+      "logo": "logos/bimwright-rvt-mcp.webp"
     },
     {
       "slug": "bonsai",
@@ -248,7 +224,8 @@
       "vendor": "IfcOpenShell contributors",
       "category": "interop-ifc",
       "platforms": [
-        "Blender"
+        "Blender",
+        "IFC"
       ],
       "pricing": "open-source",
       "license": "GPL-3.0-or-later",
@@ -258,7 +235,8 @@
       "addedAt": "2026-11-21",
       "released": "2015-08-10",
       "source": "editor",
-      "sourceUrl": "https://bonsaibim.org/"
+      "sourceUrl": "https://bonsaibim.org/",
+      "logo": "logos/bonsai.webp"
     },
     {
       "slug": "cable-modeling",
@@ -275,7 +253,8 @@
       "addedAt": "2026-12-06",
       "released": "2024-12-05",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf",
+      "logo": "logos/cable-modeling.webp"
     },
     {
       "slug": "cables-generator",
@@ -292,7 +271,8 @@
       "addedAt": "2026-12-06",
       "released": "2024-06-27",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/bd530034-f296-408e-84fc-5eab526493fc",
+      "logo": "logos/cables-generator.webp"
     },
     {
       "slug": "cadaddinmanager",
@@ -300,36 +280,19 @@
       "vendor": "chuongmep",
       "category": "developer",
       "platforms": [
-        "AutoCAD"
+        "AutoCAD",
+        "Civil 3D"
       ],
       "pricing": "open-source",
       "license": "MIT",
-      "oneLiner": "Runs and debugs add-ins without closing and re-opening AutoCAD or Civil3D.",
+      "oneLiner": "Reloads and runs AutoCAD or Civil 3D add-ins during development without restarting the application.",
       "website": "https://chuongmep.com/posts/2022-04-28-CAD-Civil3D-Addin-Manager.html",
       "githubRepo": "chuongmep/CadAddinManager",
       "addedAt": "2026-12-18",
       "released": "2022-04-27",
       "source": "scanner",
-      "sourceUrl": "https://github.com/chuongmep/CadAddinManager"
-    },
-    {
-      "slug": "city2bim",
-      "name": "City2BIM",
-      "vendor": "dd-bim",
-      "category": "interop-ifc",
-      "platforms": [
-        "Revit"
-      ],
-      "pricing": "open-source",
-      "license": "GPL-3.0",
-      "oneLiner": "Imports administrative geodata, CityGML buildings and ALKIS parcels into Revit.",
-      "website": "https://github.com/dd-bim/City2BIM",
-      "githubRepo": "dd-bim/City2BIM",
-      "addedAt": "2026-12-13",
-      "released": "2019-12-20",
-      "source": "scanner",
-      "sourceUrl": "https://github.com/dd-bim/City2BIM",
-      "logo": "logos/city2bim.webp"
+      "sourceUrl": "https://github.com/chuongmep/CadAddinManager",
+      "logo": "logos/cadaddinmanager.webp"
     },
     {
       "slug": "compas-ifc",
@@ -342,7 +305,7 @@
       "pricing": "open-source",
       "license": "MIT",
       "oneLiner": "Opens IFC files and exposes spatial hierarchy, relationships, and geometric representations through a Python API.",
-      "website": "https://github.com/compas-dev/compas\u005fifc",
+      "website": "https://compas.dev/compas\u005fifc/",
       "githubRepo": "compas-dev/compas\u005fifc",
       "addedAt": "2026-12-19",
       "released": "2022-05-31",
@@ -363,7 +326,8 @@
       "website": "https://ctcsoftware.com/product/bim-project-suite",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://ctcsoftware.com/product/bim-project-suite"
+      "sourceUrl": "https://ctcsoftware.com/product/bim-project-suite",
+      "logo": "logos/ctc-bim-project-suite.webp"
     },
     {
       "slug": "detailmanager",
@@ -381,7 +345,8 @@
       "addedAt": "2026-12-15",
       "released": "2016-02-01",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/555591e8-8e6d-4e2f-83f0-c7983eda777d"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/555591e8-8e6d-4e2f-83f0-c7983eda777d",
+      "logo": "logos/detailmanager.webp"
     },
     {
       "slug": "dynamo",
@@ -390,37 +355,19 @@
       "category": "automation",
       "platforms": [
         "Revit",
+        "Civil 3D",
         "Standalone"
       ],
       "pricing": "open-source",
       "license": "Apache-2.0",
       "oneLiner": "Provides visual programming and textual scripting for computational design and automation.",
-      "website": "https://github.com/DynamoDS/Dynamo",
+      "website": "https://dynamobim.org/",
       "githubRepo": "DynamoDS/Dynamo",
       "addedAt": "2026-11-21",
       "released": "2012-02-09",
       "source": "editor",
-      "sourceUrl": "https://github.com/DynamoDS/Dynamo"
-    },
-    {
-      "slug": "dynamorevit",
-      "name": "DynamoRevit",
-      "vendor": "DynamoDS",
-      "category": "automation",
-      "platforms": [
-        "Revit",
-        "Dynamo"
-      ],
-      "pricing": "open-source",
-      "license": "Apache-2.0",
-      "oneLiner": "Provides a Revit plugin and a library of Dynamo nodes.",
-      "website": "https://github.com/DynamoDS/DynamoRevit",
-      "githubRepo": "DynamoDS/DynamoRevit",
-      "addedAt": "2026-11-21",
-      "released": "2014-08-08",
-      "source": "community",
-      "sourceUrl": "https://github.com/DynamoDS/DynamoRevit",
-      "logo": "logos/dynamorevit.webp"
+      "sourceUrl": "https://github.com/DynamoDS/Dynamo",
+      "logo": "logos/dynamo.webp"
     },
     {
       "slug": "easy-openings",
@@ -431,13 +378,14 @@
         "Revit"
       ],
       "pricing": "paid",
-      "oneLiner": "Creates openings in Walls, Slabs, Beams, Columns and Ceilings for DUCTS, PIPES, TRAYS, CONDUITS or families.",
+      "oneLiner": "Creates openings in walls, slabs, beams, columns and ceilings for ducts, pipes, trays, conduits or families.",
       "website": "https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8",
       "appStoreUrl": "https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8",
       "addedAt": "2026-12-15",
       "released": "2021-06-30",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/c9433041-9a26-4a2b-89ff-7653cb133eb8",
+      "logo": "logos/easy-openings.webp"
     },
     {
       "slug": "eazy-struct",
@@ -449,12 +397,13 @@
       ],
       "pricing": "free",
       "oneLiner": "Detects concrete mismatches between architectural and structural models, manages openings, and copies elements from links.",
-      "website": "https://marketplace.autodesk.com/apps/307ca9b8-7fc2-45b2-a3a6-b62f2bfff764",
+      "website": "https://eazystruct.com/plugins/eazystruct/",
       "appStoreUrl": "https://marketplace.autodesk.com/apps/307ca9b8-7fc2-45b2-a3a6-b62f2bfff764",
       "addedAt": "2026-12-11",
       "released": "2026-08-13",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/307ca9b8-7fc2-45b2-a3a6-b62f2bfff764"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/307ca9b8-7fc2-45b2-a3a6-b62f2bfff764",
+      "logo": "logos/eazy-struct.webp"
     },
     {
       "slug": "engine-web-ifc",
@@ -462,7 +411,8 @@
       "vendor": "ThatOpen",
       "category": "interop-ifc",
       "platforms": [
-        "IFC"
+        "IFC",
+        "Web"
       ],
       "pricing": "open-source",
       "license": "MPL-2.0",
@@ -487,11 +437,12 @@
         "Archicad"
       ],
       "pricing": "paid",
-      "oneLiner": "Provides real-time rendering and virtual reality linked to supported design applications.",
+      "oneLiner": "Real-time rendering and VR walkthroughs inside Revit, SketchUp, Rhino, Archicad and Vectorworks.",
       "website": "https://www.chaos.com/enscape",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://www.chaos.com/enscape"
+      "sourceUrl": "https://www.chaos.com/enscape",
+      "logo": "logos/enscape.webp"
     },
     {
       "slug": "export-import-excel",
@@ -502,13 +453,14 @@
         "Revit"
       ],
       "pricing": "free",
-      "oneLiner": "Exports Autodesk Revit schedules to Excel for modification.",
-      "website": "https://marketplace.autodesk.com/apps/284d1b90-504e-4ea2-8eb2-7788694d868c",
+      "oneLiner": "Exports Revit schedules to Excel and imports the edits back into the model.",
+      "website": "https://mlabsolution.com/revit-export-import-excel/",
       "appStoreUrl": "https://marketplace.autodesk.com/apps/284d1b90-504e-4ea2-8eb2-7788694d868c",
       "addedAt": "2026-12-17",
       "released": "2021-04-23",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/284d1b90-504e-4ea2-8eb2-7788694d868c"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/284d1b90-504e-4ea2-8eb2-7788694d868c",
+      "logo": "logos/export-import-excel.webp"
     },
     {
       "slug": "export-sheets-to-dwg",
@@ -520,12 +472,13 @@
       ],
       "pricing": "paid",
       "oneLiner": "Exports multiple sheets to one DWG file with multiple layouts, model space or one layout.",
-      "website": "https://marketplace.autodesk.com/apps/3d7e4cd2-e2ba-48a6-9063-9a4ca897769a",
+      "website": "https://mlabsolution.com/export-revit-sheets-to-dwg/",
       "appStoreUrl": "https://marketplace.autodesk.com/apps/3d7e4cd2-e2ba-48a6-9063-9a4ca897769a",
       "addedAt": "2026-12-14",
       "released": "2021-06-16",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/3d7e4cd2-e2ba-48a6-9063-9a4ca897769a"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/3d7e4cd2-e2ba-48a6-9063-9a4ca897769a",
+      "logo": "logos/export-sheets-to-dwg.webp"
     },
     {
       "slug": "familyreviser",
@@ -540,24 +493,28 @@
       "website": "https://diroots.com/revit-plugins/manage-revit-families-and-worksets-with-familyreviser/",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://diroots.com/revit-plugins/manage-revit-families-and-worksets-with-familyreviser/"
+      "sourceUrl": "https://diroots.com/revit-plugins/manage-revit-families-and-worksets-with-familyreviser/",
+      "logo": "logos/familyreviser.webp"
     },
     {
       "slug": "finch",
       "name": "Finch",
-      "vendor": "Finch",
+      "vendor": "Finch / Chaos",
       "category": "ai-mcp",
       "platforms": [
         "Revit",
         "Forma",
-        "Rhino"
+        "Rhino",
+        "Archicad",
+        "Web"
       ],
-      "pricing": "paid",
+      "pricing": "freemium",
       "oneLiner": "Generates floor plans and connects Forma massing to Revit BIM workflows.",
-      "website": "https://docs.finch3d.com/site-to-bim-forma-finch-and-revit",
+      "website": "https://www.finch3d.com/product",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://docs.finch3d.com/site-to-bim-forma-finch-and-revit"
+      "sourceUrl": "https://docs.finch3d.com/site-to-bim-forma-finch-and-revit",
+      "logo": "logos/finch.webp"
     },
     {
       "slug": "generate-formwork",
@@ -574,7 +531,8 @@
       "addedAt": "2026-12-06",
       "released": "2026-10-07",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/72791a65-3f17-49aa-8201-a85b24e4e316"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/72791a65-3f17-49aa-8201-a85b24e4e316",
+      "logo": "logos/generate-formwork.webp"
     },
     {
       "slug": "glyph",
@@ -586,17 +544,18 @@
       ],
       "pricing": "paid",
       "oneLiner": "Automates Revit views, sheets, tags, dimensions and sheet packing.",
-      "website": "https://www.evolvelab.io/glyph",
-      "appStoreUrl": "https://apps.autodesk.com/RVT/en/Detail/Index?id=8610393188605971463\u0026appLang=en\u0026os=Win64",
+      "website": "https://www.chaos.com/glyph",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/0d8bdf4a-740d-4196-a3dc-3ad8a3be9804",
       "addedAt": "2026-11-21",
       "released": "2024-12-06",
       "source": "editor",
-      "sourceUrl": "https://www.evolvelab.io/glyph"
+      "sourceUrl": "https://www.evolvelab.io/glyph",
+      "logo": "logos/glyph.webp"
     },
     {
       "slug": "gsa-grasshopper",
       "name": "GSA-Grasshopper",
-      "vendor": "arup-group",
+      "vendor": "Oasys (Arup)",
       "category": "automation",
       "platforms": [
         "Rhino"
@@ -625,7 +584,8 @@
       "website": "https://www.getguardian.tech/",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://www.getguardian.tech/"
+      "sourceUrl": "https://www.getguardian.tech/",
+      "logo": "logos/guardian.webp"
     },
     {
       "slug": "horizun-revit-mcp",
@@ -637,13 +597,14 @@
       ],
       "pricing": "open-source",
       "license": "Apache-2.0",
-      "oneLiner": "Connects MCP clients to Revit for typed modelling, family authoring, audits and exports.",
+      "oneLiner": "Connects MCP clients to Revit for typed modelling, drawings, audits, quantities and exports.",
       "website": "https://github.com/HorizunGroup/horizun-revit-mcp",
       "githubRepo": "HorizunGroup/horizun-revit-mcp",
       "addedAt": "2026-11-21",
       "released": "2026-08-02",
       "source": "editor",
-      "sourceUrl": "https://github.com/HorizunGroup/horizun-revit-mcp"
+      "sourceUrl": "https://github.com/HorizunGroup/horizun-revit-mcp",
+      "logo": "logos/horizun-revit-mcp.webp"
     },
     {
       "slug": "id-door-window",
@@ -660,7 +621,8 @@
       "addedAt": "2026-12-06",
       "released": "2021-05-17",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/bc605cd2-ebfa-4257-800f-80e21d3e05b1"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/bc605cd2-ebfa-4257-800f-80e21d3e05b1",
+      "logo": "logos/id-door-window.webp"
     },
     {
       "slug": "ideate-automation",
@@ -675,7 +637,8 @@
       "website": "https://ideatesoftware.com/ideate-automation",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://ideatesoftware.com/ideate-automation"
+      "sourceUrl": "https://ideatesoftware.com/ideate-automation",
+      "logo": "logos/ideate-automation.webp"
     },
     {
       "slug": "ideate-bimlink",
@@ -690,7 +653,8 @@
       "website": "https://ideatesoftware.com/ideate-bimlink",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://ideatesoftware.com/ideate-bimlink"
+      "sourceUrl": "https://ideatesoftware.com/ideate-bimlink",
+      "logo": "logos/ideate-bimlink.webp"
     },
     {
       "slug": "ideate-explorer",
@@ -705,7 +669,8 @@
       "website": "https://ideatesoftware.com/ideate-explorer",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://ideatesoftware.com/ideate-explorer"
+      "sourceUrl": "https://ideatesoftware.com/ideate-explorer",
+      "logo": "logos/ideate-explorer.webp"
     },
     {
       "slug": "ideate-sticky",
@@ -720,19 +685,20 @@
       "website": "https://ideatesoftware.com/ideate-sticky",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://ideatesoftware.com/ideate-sticky"
+      "sourceUrl": "https://ideatesoftware.com/ideate-sticky",
+      "logo": "logos/ideate-sticky.webp"
     },
     {
       "slug": "ids",
-      "name": "IDS",
+      "name": "Information Delivery Specification (IDS)",
       "vendor": "buildingSMART",
       "category": "interop-ifc",
       "platforms": [
         "IFC"
       ],
-      "pricing": "open-source",
-      "oneLiner": "Provides an XML based schema to define IFC based Information Delivery Specifications.",
-      "website": "https://github.com/buildingSMART/IDS",
+      "pricing": "free",
+      "oneLiner": "buildingSMART standard for writing computer-checkable information requirements for IFC models, in XML.",
+      "website": "https://www.buildingsmart.org/standards/bsi-standards/information-delivery-specification-ids/",
       "githubRepo": "buildingSMART/IDS",
       "addedAt": "2026-12-17",
       "released": "2020-02-25",
@@ -754,7 +720,8 @@
       "website": "https://www.iesve.com/products/ies-sync",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://www.iesve.com/products/ies-sync"
+      "sourceUrl": "https://www.iesve.com/products/ies-sync",
+      "logo": "logos/ies-sync-revit.webp"
     },
     {
       "slug": "ifcconvert",
@@ -762,7 +729,8 @@
       "vendor": "IfcOpenShell contributors",
       "category": "interop-ifc",
       "platforms": [
-        "Standalone"
+        "Standalone",
+        "IFC"
       ],
       "pricing": "open-source",
       "license": "LGPL-3.0-or-later",
@@ -770,7 +738,8 @@
       "website": "https://docs.ifcopenshell.org/ifcconvert.html",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://docs.ifcopenshell.org/ifcconvert.html"
+      "sourceUrl": "https://docs.ifcopenshell.org/ifcconvert.html",
+      "logo": "logos/ifcconvert.webp"
     },
     {
       "slug": "in-out-coordinates-txt-csv-gsi-sdr",
@@ -788,19 +757,20 @@
       "addedAt": "2026-12-16",
       "released": "2022-06-27",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/c1cf9600-b07a-4413-b5d2-7000f76211b1"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/c1cf9600-b07a-4413-b5d2-7000f76211b1",
+      "logo": "logos/in-out-coordinates-txt-csv-gsi-sdr.webp"
     },
     {
       "slug": "itwinjs-core",
-      "name": "itwinjs-core",
-      "vendor": "iTwin",
+      "name": "iTwin.js",
+      "vendor": "Bentley Systems",
       "category": "developer",
       "platforms": [
         "Web"
       ],
       "pricing": "open-source",
       "license": "MIT",
-      "oneLiner": "Creates, queries, modifies, and displays infrastructure digital twins that aggregate engineering models.",
+      "oneLiner": "TypeScript libraries from Bentley for building infrastructure digital twin applications.",
       "website": "https://www.itwinjs.org/",
       "githubRepo": "iTwin/itwinjs-core",
       "addedAt": "2026-12-13",
@@ -825,7 +795,8 @@
       "addedAt": "2026-11-21",
       "released": "2026-04-15",
       "source": "editor",
-      "sourceUrl": "https://github.com/KenLP/RevitMCPServer"
+      "sourceUrl": "https://github.com/KenLP/RevitMCPServer",
+      "logo": "logos/kenlp-revit-mcp-server.webp"
     },
     {
       "slug": "kiwicodes-bonus-tools",
@@ -837,29 +808,13 @@
       ],
       "pricing": "paid",
       "oneLiner": "Bundles Revit commands for sheets, families, parameters, Excel exchange and quality control.",
-      "website": "https://apps.autodesk.com/RVT/en/Detail/Index?id=2077603980990329161\u0026appLang=en\u0026os=Win64",
-      "appStoreUrl": "https://apps.autodesk.com/RVT/en/Detail/Index?id=2077603980990329161\u0026appLang=en\u0026os=Win64",
+      "website": "https://bonustools.kiwicodes.com/public",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/4ad8190d-c6ba-483e-a7ff-e65ccf4805c0",
       "addedAt": "2026-11-21",
       "released": "2018-02-28",
       "source": "editor",
-      "sourceUrl": "https://apps.autodesk.com/RVT/en/Detail/Index?id=2077603980990329161\u0026appLang=en\u0026os=Win64"
-    },
-    {
-      "slug": "linked-id-finder",
-      "name": "Linked Id Finder",
-      "vendor": "BIMODEL",
-      "category": "data",
-      "platforms": [
-        "Revit"
-      ],
-      "pricing": "free",
-      "oneLiner": "Finds the ID of a linked element in an Autodesk Revit file.",
-      "website": "https://marketplace.autodesk.com/apps/eeca46ee-b101-4b17-8da3-3b11798bd91e",
-      "appStoreUrl": "https://marketplace.autodesk.com/apps/eeca46ee-b101-4b17-8da3-3b11798bd91e",
-      "addedAt": "2026-12-11",
-      "released": "2018-02-22",
-      "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/eeca46ee-b101-4b17-8da3-3b11798bd91e"
+      "sourceUrl": "https://apps.autodesk.com/RVT/en/Detail/Index?id=2077603980990329161\u0026appLang=en\u0026os=Win64",
+      "logo": "logos/kiwicodes-bonus-tools.webp"
     },
     {
       "slug": "maestro",
@@ -870,18 +825,19 @@
         "Revit",
         "Dynamo"
       ],
-      "pricing": "free",
+      "pricing": "freemium",
       "oneLiner": "Creates and manages custom Revit ribbon interfaces and connects buttons to Python scripts, Dynamo graphs, and other resources.",
-      "website": "https://marketplace.autodesk.com/apps/44ce5e56-4a69-47ef-b753-8427790aca62",
+      "website": "https://www.maestroaec.com/",
       "appStoreUrl": "https://marketplace.autodesk.com/apps/44ce5e56-4a69-47ef-b753-8427790aca62",
       "addedAt": "2026-12-15",
       "released": "2026-08-13",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/44ce5e56-4a69-47ef-b753-8427790aca62"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/44ce5e56-4a69-47ef-b753-8427790aca62",
+      "logo": "logos/maestro.webp"
     },
     {
       "slug": "mcp-server-for-revit-python",
-      "name": "mcp-server-for-revit-python",
+      "name": "MCP Server for Revit (Python)",
       "vendor": "mcp-servers-for-revit",
       "category": "ai-mcp",
       "platforms": [
@@ -914,7 +870,8 @@
       "addedAt": "2026-11-21",
       "released": "2026-02-08",
       "source": "editor",
-      "sourceUrl": "https://github.com/mcp-servers-for-revit/mcp-servers-for-revit"
+      "sourceUrl": "https://github.com/mcp-servers-for-revit/mcp-servers-for-revit",
+      "logo": "logos/mcp-servers-for-revit.webp"
     },
     {
       "slug": "model-motion",
@@ -951,22 +908,24 @@
       "addedAt": "2026-12-06",
       "released": "2026-07-29",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/9a57d8b5-1abd-4263-80eb-7eadcf24a1e3",
+      "logo": "logos/morphlab.webp"
     },
     {
       "slug": "naviate-accelerate",
       "name": "Naviate Accelerate",
-      "vendor": "Naviate",
+      "vendor": "Symetri",
       "category": "automation",
       "platforms": [
         "Revit"
       ],
       "pricing": "paid",
       "oneLiner": "Provides Revit parameter editing, project cleanup, publishing and productivity commands.",
-      "website": "https://store.naviate.com/products/naviate-accelerate",
+      "website": "https://www.naviate.com/naviate-for-revit/naviate-accelerate/",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://store.naviate.com/products/naviate-accelerate"
+      "sourceUrl": "https://store.naviate.com/products/naviate-accelerate",
+      "logo": "logos/naviate-accelerate.webp"
     },
     {
       "slug": "navvis-ivion-add-in-for-autodesk-revit",
@@ -977,13 +936,14 @@
         "Revit"
       ],
       "pricing": "free",
-      "oneLiner": "Provides a side-by-side comparison of as-planned BIM and as-is 360-degree immersive images and point clouds.",
-      "website": "https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228",
+      "oneLiner": "Compares a Revit model side by side with NavVis IVION 360-degree images and point clouds; needs an IVION site.",
+      "website": "https://www.navvis.com/integrations/autodesk/revit",
       "appStoreUrl": "https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228",
       "addedAt": "2026-12-15",
       "released": "2018-04-17",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/80d6a178-0f4a-4558-8bcc-076486d9c228",
+      "logo": "logos/navvis-ivion-add-in-for-autodesk-revit.webp"
     },
     {
       "slug": "neurorenders",
@@ -993,14 +953,15 @@
       "platforms": [
         "Revit"
       ],
-      "pricing": "free",
+      "pricing": "paid",
       "oneLiner": "Provides AI render enhancement for user-selected Revit 3D view images through the Neurorenders cloud service.",
-      "website": "https://marketplace.autodesk.com/apps/02a184b9-6165-4e98-b13f-0c4c0f2d5797",
+      "website": "https://neurorenders.com/revit-ai-rendering",
       "appStoreUrl": "https://marketplace.autodesk.com/apps/02a184b9-6165-4e98-b13f-0c4c0f2d5797",
       "addedAt": "2026-12-15",
       "released": "2026-11-10",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/02a184b9-6165-4e98-b13f-0c4c0f2d5797"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/02a184b9-6165-4e98-b13f-0c4c0f2d5797",
+      "logo": "logos/neurorenders.webp"
     },
     {
       "slug": "nice3point-revit-templates",
@@ -1018,7 +979,8 @@
       "addedAt": "2026-11-21",
       "released": "2021-07-26",
       "source": "editor",
-      "sourceUrl": "https://github.com/Nice3point/RevitTemplates"
+      "sourceUrl": "https://github.com/Nice3point/RevitTemplates",
+      "logo": "logos/nice3point-revit-templates.webp"
     },
     {
       "slug": "onefilter",
@@ -1033,7 +995,8 @@
       "website": "https://diroots.com/revit-plugins/revit-advanced-filter-onefilter/",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://diroots.com/revit-plugins/revit-advanced-filter-onefilter/"
+      "sourceUrl": "https://diroots.com/revit-plugins/revit-advanced-filter-onefilter/",
+      "logo": "logos/onefilter.webp"
     },
     {
       "slug": "open-without-links-linkless",
@@ -1050,7 +1013,8 @@
       "addedAt": "2026-12-06",
       "released": "2018-09-27",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/6c7f009b-16ba-46da-bfad-f6dc99aa54f7"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/6c7f009b-16ba-46da-bfad-f6dc99aa54f7",
+      "logo": "logos/open-without-links-linkless.webp"
     },
     {
       "slug": "paramanager",
@@ -1062,10 +1026,11 @@
       ],
       "pricing": "free",
       "oneLiner": "Manages project, family and shared parameters in Revit.",
-      "website": "https://diroots.com/revit-plugins/manage-revit-paramanager-in-projects-and-families-with-paramanager/",
+      "website": "https://diroots.com/revit-plugins/manage-revit-parameters-in-projects-and-families-with-paramanager/",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://diroots.com/revit-plugins/manage-revit-paramanager-in-projects-and-families-with-paramanager/"
+      "sourceUrl": "https://diroots.com/revit-plugins/manage-revit-paramanager-in-projects-and-families-with-paramanager/",
+      "logo": "logos/paramanager.webp"
     },
     {
       "slug": "pars-bim-architecture-tools",
@@ -1082,7 +1047,8 @@
       "addedAt": "2026-12-15",
       "released": "2025-08-28",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/c0da6c7e-c749-4270-8155-415fadb12c48"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/c0da6c7e-c749-4270-8155-415fadb12c48",
+      "logo": "logos/pars-bim-architecture-tools.webp"
     },
     {
       "slug": "pars-bim-mep-tools",
@@ -1093,13 +1059,14 @@
         "Revit"
       ],
       "pricing": "paid",
-      "oneLiner": "Automates pipe/duct routing and solves complex clash detection for MEP workflows in Revit.",
+      "oneLiner": "Adds Revit tools for pipe and duct routing, clash review, sheet management and other MEP tasks.",
       "website": "https://marketplace.autodesk.com/apps/624f9391-0ee2-451a-9bc1-742c58aa9768",
       "appStoreUrl": "https://marketplace.autodesk.com/apps/624f9391-0ee2-451a-9bc1-742c58aa9768",
       "addedAt": "2026-12-14",
       "released": "2025-08-19",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/624f9391-0ee2-451a-9bc1-742c58aa9768"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/624f9391-0ee2-451a-9bc1-742c58aa9768",
+      "logo": "logos/pars-bim-mep-tools.webp"
     },
     {
       "slug": "pinly",
@@ -1114,7 +1081,8 @@
       "website": "https://www.apps.atomatiq.io/pinly",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://www.apps.atomatiq.io/pinly"
+      "sourceUrl": "https://www.apps.atomatiq.io/pinly",
+      "logo": "logos/pinly.webp"
     },
     {
       "slug": "previsions",
@@ -1126,13 +1094,14 @@
         "Civil 3D"
       ],
       "pricing": "free",
-      "oneLiner": "Streamlines file and revision management in Autodesk AutoCAD with smart tools.",
+      "oneLiner": "Creates timestamped, commented backups of AutoCAD drawings and restores earlier revisions.",
       "website": "https://marketplace.autodesk.com/apps/5b0b0573-fc26-480e-9ca5-9b6e7ba77a8c",
       "appStoreUrl": "https://marketplace.autodesk.com/apps/5b0b0573-fc26-480e-9ca5-9b6e7ba77a8c",
       "addedAt": "2026-12-15",
       "released": "2025-09-12",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/5b0b0573-fc26-480e-9ca5-9b6e7ba77a8c"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/5b0b0573-fc26-480e-9ca5-9b6e7ba77a8c",
+      "logo": "logos/previsions.webp"
     },
     {
       "slug": "prosheets",
@@ -1144,10 +1113,11 @@
       ],
       "pricing": "freemium",
       "oneLiner": "Batch exports Revit views and sheets to PDF, CAD, model and image formats.",
-      "website": "https://diroots.com/apps/",
+      "website": "https://diroots.com/revit-plugins/revit-to-pdf-dwg-dgn-dwf-nwc-ifc-and-images-with-prosheets/",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://diroots.com/apps/"
+      "sourceUrl": "https://diroots.com/apps/",
+      "logo": "logos/prosheets.webp"
     },
     {
       "slug": "pyrevit",
@@ -1165,7 +1135,8 @@
       "addedAt": "2026-11-21",
       "released": "2015-08-16",
       "source": "editor",
-      "sourceUrl": "https://github.com/pyrevitlabs/pyRevit"
+      "sourceUrl": "https://github.com/pyrevitlabs/pyRevit",
+      "logo": "logos/pyrevit.webp"
     },
     {
       "slug": "qonic-ai",
@@ -1177,15 +1148,37 @@
       ],
       "pricing": "paid",
       "oneLiner": "Finds, checks and edits BIM data and geometry through agents inside Qonic's IFC-based environment.",
-      "website": "https://www.qonic.com/posts/qonic-november-2026-release",
+      "website": "https://help.qonic.com/documentation/qonic-application/data-and-collaboration/qonic-ai",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://www.qonic.com/posts/qonic-november-2026-release"
+      "sourceUrl": "https://www.qonic.com/posts/qonic-november-2026-release",
+      "logo": "logos/qonic-ai.webp"
+    },
+    {
+      "slug": "revit-dev-tool",
+      "name": "RevitDevTool",
+      "vendor": "trgiangv",
+      "category": "developer",
+      "platforms": [
+        "Revit",
+        "AutoCAD",
+        "Civil 3D"
+      ],
+      "pricing": "open-source",
+      "license": "MIT",
+      "oneLiner": "Runs scripts and add-ins in live Revit or AutoCAD sessions, with debugging, testing and geometry preview.",
+      "website": "https://trgiangv.github.io/RevitDevTool/",
+      "githubRepo": "trgiangv/RevitDevTool",
+      "addedAt": "2026-12-24",
+      "released": "2025-05-01",
+      "source": "editor",
+      "sourceUrl": "https://github.com/trgiangv/RevitDevTool",
+      "logo": "logos/revit-dev-tool.webp"
     },
     {
       "slug": "revit-gltf-exporter",
-      "name": "revit-glTF-exporter",
-      "vendor": "EverseDevelopment",
+      "name": "Leia - glTF Exporter",
+      "vendor": "e-verse",
       "category": "visualization",
       "platforms": [
         "Revit"
@@ -1193,8 +1186,9 @@
       "pricing": "open-source",
       "license": "MIT",
       "oneLiner": "Exports glTF files from Revit 3D views with selected properties.",
-      "website": "https://github.com/EverseDevelopment/revit-glTF-exporter",
+      "website": "https://e-verse.com/leia-plugin/",
       "githubRepo": "EverseDevelopment/revit-glTF-exporter",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/410885bc-6a21-42f9-ade7-e86f4658ffdc",
       "addedAt": "2026-12-17",
       "released": "2021-08-10",
       "source": "scanner",
@@ -1218,7 +1212,8 @@
       "addedAt": "2026-11-21",
       "released": "2026-09-11",
       "source": "editor",
-      "sourceUrl": "https://sharafutdinov.online/products/revit-model-mcp"
+      "sourceUrl": "https://sharafutdinov.online/products/revit-model-mcp",
+      "logo": "logos/revit-model-mcp.webp"
     },
     {
       "slug": "revitdbexplorer",
@@ -1236,25 +1231,8 @@
       "addedAt": "2026-12-19",
       "released": "2022-07-07",
       "source": "scanner",
-      "sourceUrl": "https://github.com/NeVeSpl/RevitDBExplorer"
-    },
-    {
-      "slug": "revitdevtool",
-      "name": "RevitDevTool",
-      "vendor": "Zhuangkh",
-      "category": "developer",
-      "platforms": [
-        "Revit"
-      ],
-      "pricing": "open-source",
-      "license": "GPL-3.0",
-      "oneLiner": "Provides Revit development and debugging utilities, including transient geometry tracing.",
-      "website": "https://github.com/Zhuangkh/RevitDevTool",
-      "githubRepo": "Zhuangkh/RevitDevTool",
-      "addedAt": "2026-11-21",
-      "released": "2019-12-15",
-      "source": "editor",
-      "sourceUrl": "https://github.com/Zhuangkh/RevitDevTool"
+      "sourceUrl": "https://github.com/NeVeSpl/RevitDBExplorer",
+      "logo": "logos/revitdbexplorer.webp"
     },
     {
       "slug": "revitlookup",
@@ -1272,7 +1250,8 @@
       "addedAt": "2026-11-21",
       "released": "2013-10-22",
       "source": "editor",
-      "sourceUrl": "https://github.com/lookup-foundation/RevitLookup"
+      "sourceUrl": "https://github.com/lookup-foundation/RevitLookup",
+      "logo": "logos/revitlookup.webp"
     },
     {
       "slug": "revitunit",
@@ -1290,7 +1269,8 @@
       "addedAt": "2026-12-07",
       "released": "2025-07-18",
       "source": "scanner",
-      "sourceUrl": "https://github.com/Nice3point/RevitUnit"
+      "sourceUrl": "https://github.com/Nice3point/RevitUnit",
+      "logo": "logos/revitunit.webp"
     },
     {
       "slug": "revizto",
@@ -1302,10 +1282,11 @@
       ],
       "pricing": "paid",
       "oneLiner": "Provides model review, clash automation and virtual reality with per-user or per-project licensing.",
-      "website": "https://revizto.com/pricing",
+      "website": "https://revizto.com/product/collaboration-hub",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://revizto.com/pricing"
+      "sourceUrl": "https://revizto.com/pricing",
+      "logo": "logos/revizto.webp"
     },
     {
       "slug": "rhino-inside-revit",
@@ -1319,12 +1300,13 @@
       "pricing": "open-source",
       "license": "MIT",
       "oneLiner": "Embeds Rhino and Grasshopper within Revit for geometry and BIM workflows.",
-      "website": "https://www.rhino3d.com/inside/revit/1.0/getting-started",
+      "website": "https://www.rhino3d.com/inside/revit/",
       "githubRepo": "mcneel/rhino.inside-revit",
       "addedAt": "2026-11-21",
       "released": "2019-11-04",
       "source": "editor",
-      "sourceUrl": "https://www.rhino3d.com/inside/revit/1.0/getting-started"
+      "sourceUrl": "https://www.rhino3d.com/inside/revit/1.0/getting-started",
+      "logo": "logos/rhino-inside-revit.webp"
     },
     {
       "slug": "rockit",
@@ -1336,12 +1318,13 @@
       ],
       "pricing": "paid",
       "oneLiner": "Renames elements in bulk, searches project categories and materials, and publishes PDFs in Revit.",
-      "website": "https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208",
+      "website": "https://rockcad.com.au/rockit/",
       "appStoreUrl": "https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208",
       "addedAt": "2026-12-06",
       "released": "2015-08-05",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/0693ff78-c1bc-44fc-84b9-53fc79303208",
+      "logo": "logos/rockit.webp"
     },
     {
       "slug": "section-box-pro",
@@ -1358,7 +1341,8 @@
       "addedAt": "2026-12-15",
       "released": "2026-09-25",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/38e18e6c-ce04-4f1b-964f-62cc9250eb09"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/38e18e6c-ce04-4f1b-964f-62cc9250eb09",
+      "logo": "logos/section-box-pro.webp"
     },
     {
       "slug": "shared-parameter-manager",
@@ -1375,7 +1359,8 @@
       "addedAt": "2026-12-06",
       "released": "2026-09-21",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/a8fb4d2d-e1ef-45ba-854c-ec957b2464d7"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/a8fb4d2d-e1ef-45ba-854c-ec957b2464d7",
+      "logo": "logos/shared-parameter-manager.webp"
     },
     {
       "slug": "sheetgen",
@@ -1390,7 +1375,8 @@
       "website": "https://diroots.com/revit-plugins/batch-create-revit-sheets-and-place-views-with-sheetgen/",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://diroots.com/revit-plugins/batch-create-revit-sheets-and-place-views-with-sheetgen/"
+      "sourceUrl": "https://diroots.com/revit-plugins/batch-create-revit-sheets-and-place-views-with-sheetgen/",
+      "logo": "logos/sheetgen.webp"
     },
     {
       "slug": "sheetlink",
@@ -1405,24 +1391,8 @@
       "website": "https://diroots.com/revit-plugins/revit-to-excel-sheetlink/",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://diroots.com/revit-plugins/revit-to-excel-sheetlink/"
-    },
-    {
-      "slug": "sheetori",
-      "name": "Sheetori",
-      "vendor": "BIM Ninja",
-      "category": "documentation",
-      "platforms": [
-        "Revit"
-      ],
-      "pricing": "free",
-      "oneLiner": "Manages project sheets in Autodesk Revit.",
-      "website": "https://marketplace.autodesk.com/apps/7b34af99-8ce8-4775-9158-1d56a0c5ab99",
-      "appStoreUrl": "https://marketplace.autodesk.com/apps/7b34af99-8ce8-4775-9158-1d56a0c5ab99",
-      "addedAt": "2026-12-07",
-      "released": "2022-02-09",
-      "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/7b34af99-8ce8-4775-9158-1d56a0c5ab99"
+      "sourceUrl": "https://diroots.com/revit-plugins/revit-to-excel-sheetlink/",
+      "logo": "logos/sheetlink.webp"
     },
     {
       "slug": "snaptrude-agent",
@@ -1432,12 +1402,13 @@
       "platforms": [
         "Web"
       ],
-      "pricing": "freemium",
+      "pricing": "paid",
       "oneLiner": "Turns briefs and prompts into editable Snaptrude design models, with paid BIM and export workflows.",
-      "website": "https://www.snaptrude.com/product-releases/3-56-0",
+      "website": "https://www.snaptrude.com/",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://www.snaptrude.com/product-releases/3-56-0"
+      "sourceUrl": "https://www.snaptrude.com/product-releases/3-56-0",
+      "logo": "logos/snaptrude-agent.webp"
     },
     {
       "slug": "solibri",
@@ -1449,22 +1420,23 @@
       ],
       "pricing": "paid",
       "oneLiner": "Federates models and checks BIM information and geometry against validation rules.",
-      "website": "https://www.solibri.com/our-offerings",
+      "website": "https://www.solibri.com/",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://www.solibri.com/our-offerings"
+      "sourceUrl": "https://www.solibri.com/our-offerings",
+      "logo": "logos/solibri.webp"
     },
     {
       "slug": "speckle-blender",
-      "name": "speckle-blender",
-      "vendor": "specklesystems",
+      "name": "Speckle for Blender",
+      "vendor": "Speckle",
       "category": "interop-ifc",
       "platforms": [
         "Blender"
       ],
       "pricing": "open-source",
       "license": "Apache-2.0",
-      "oneLiner": "Provides a Blender connector to get CAD and BIM models into other software.",
+      "oneLiner": "Publishes Blender objects to Speckle and loads models from CAD and BIM tools.",
       "website": "https://speckle.systems/integrations/blender",
       "githubRepo": "specklesystems/speckle-blender",
       "addedAt": "2026-12-06",
@@ -1489,19 +1461,20 @@
       "addedAt": "2026-11-21",
       "released": "2024-07-04",
       "source": "editor",
-      "sourceUrl": "https://speckle.systems/integrations/revit"
+      "sourceUrl": "https://speckle.systems/integrations/revit",
+      "logo": "logos/speckle-revit.webp"
     },
     {
       "slug": "speckle-sketchup",
-      "name": "speckle-sketchup",
-      "vendor": "specklesystems",
+      "name": "Speckle for SketchUp",
+      "vendor": "Speckle",
       "category": "interop-ifc",
       "platforms": [
         "SketchUp"
       ],
       "pricing": "open-source",
       "license": "Apache-2.0",
-      "oneLiner": "Connects SketchUp to object-based sharing and version control for geometry and BIM data.",
+      "oneLiner": "Publishes SketchUp models to Speckle and loads models from other design tools.",
       "website": "https://speckle.systems/integrations/sketchup",
       "githubRepo": "specklesystems/speckle-sketchup",
       "addedAt": "2026-12-17",
@@ -1513,7 +1486,7 @@
     {
       "slug": "specklepy",
       "name": "specklepy",
-      "vendor": "specklesystems",
+      "vendor": "Speckle",
       "category": "developer",
       "platforms": [
         "Standalone"
@@ -1521,7 +1494,7 @@
       "pricing": "open-source",
       "license": "Apache-2.0",
       "oneLiner": "Provides a Python SDK to send and receive data from a Speckle Server and interact with the Speckle API.",
-      "website": "https://speckle.systems/",
+      "website": "https://docs.speckle.systems/developers/sdks/python/introduction",
       "githubRepo": "specklesystems/specklepy",
       "addedAt": "2026-11-29",
       "released": "2020-11-12",
@@ -1539,12 +1512,13 @@
       ],
       "pricing": "free",
       "oneLiner": "Imports product families, planning ideas and material libraries from Steelcase and its community of brands into Revit.",
-      "website": "https://marketplace.autodesk.com/apps/2f9c5045-cf2f-4b77-baf1-8cfbffea6963",
+      "website": "https://www.steelcase.com/steelcase-smarttools-for-revit/",
       "appStoreUrl": "https://marketplace.autodesk.com/apps/2f9c5045-cf2f-4b77-baf1-8cfbffea6963",
       "addedAt": "2026-12-15",
       "released": "2025-09-29",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/2f9c5045-cf2f-4b77-baf1-8cfbffea6963"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/2f9c5045-cf2f-4b77-baf1-8cfbffea6963",
+      "logo": "logos/steelcase-smarttools-for-autodesk-revit.webp"
     },
     {
       "slug": "svs-exporter",
@@ -1555,13 +1529,14 @@
         "Revit"
       ],
       "pricing": "free",
-      "oneLiner": "Exports Revit sheets, schedules, site data, and model formats.",
-      "website": "https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672",
+      "oneLiner": "Exports Revit sheets to PDF and DWG, exchanges schedules with Excel and exports IFC and Navisworks files.",
+      "website": "https://svsbimtools.com/exporter",
       "appStoreUrl": "https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672",
       "addedAt": "2026-12-07",
       "released": "2026-07-07",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672",
+      "logo": "logos/svs-exporter.webp"
     },
     {
       "slug": "tablegen",
@@ -1576,7 +1551,8 @@
       "website": "https://diroots.com/revit-plugins/excel-to-revit-as-drafting-legend-and-schedule-views-with-tablegen/",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://diroots.com/revit-plugins/excel-to-revit-as-drafting-legend-and-schedule-views-with-tablegen/"
+      "sourceUrl": "https://diroots.com/revit-plugins/excel-to-revit-as-drafting-legend-and-schedule-views-with-tablegen/",
+      "logo": "logos/tablegen.webp"
     },
     {
       "slug": "tabmanager-themes-view-navigation",
@@ -1593,7 +1569,8 @@
       "addedAt": "2026-12-07",
       "released": "2023-09-24",
       "source": "scanner",
-      "sourceUrl": "https://marketplace.autodesk.com/apps/d2df7113-415c-4d65-97e4-85db80f698a9"
+      "sourceUrl": "https://marketplace.autodesk.com/apps/d2df7113-415c-4d65-97e4-85db80f698a9",
+      "logo": "logos/tabmanager-themes-view-navigation.webp"
     },
     {
       "slug": "testfit-site-solver",
@@ -1609,24 +1586,28 @@
       "website": "https://www.testfit.io/product/site-solver",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://www.testfit.io/product/site-solver"
+      "sourceUrl": "https://www.testfit.io/product/site-solver",
+      "logo": "logos/testfit-site-solver.webp"
     },
     {
       "slug": "veras",
       "name": "Veras",
-      "vendor": "Chaos / EvolveLAB",
+      "vendor": "Chaos",
       "category": "ai-mcp",
       "platforms": [
         "Revit",
         "Forma",
-        "Web"
+        "SketchUp",
+        "Rhino",
+        "Archicad"
       ],
       "pricing": "paid",
       "oneLiner": "Generates AI visualizations from design geometry, sketches and reference images.",
       "website": "https://www.chaos.com/veras",
       "addedAt": "2026-11-21",
       "source": "editor",
-      "sourceUrl": "https://www.chaos.com/veras"
+      "sourceUrl": "https://www.chaos.com/veras",
+      "logo": "logos/veras.webp"
     },
     {
       "slug": "xeokit-convert",
@@ -1634,7 +1615,8 @@
       "vendor": "xeokit",
       "category": "interop-ifc",
       "platforms": [
-        "Web"
+        "Standalone",
+        "IFC"
       ],
       "pricing": "open-source",
       "license": "AGPL-3.0",

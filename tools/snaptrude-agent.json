@@ -6,10 +6,11 @@
   "platforms": [
     "Web"
   ],
-  "pricing": "freemium",
+  "pricing": "paid",
   "oneLiner": "Turns briefs and prompts into editable Snaptrude design models, with paid BIM and export workflows.",
-  "website": "https://www.snaptrude.com/product-releases/3-56-0",
+  "website": "https://www.snaptrude.com/",
   "addedAt": "2026-11-21",
   "source": "editor",
-  "sourceUrl": "https://www.snaptrude.com/product-releases/3-56-0"
+  "sourceUrl": "https://www.snaptrude.com/product-releases/3-56-0",
+  "logo": "logos/snaptrude-agent.webp"
 }

@@ -1,13 +1,13 @@
 {
   "slug": "itwinjs-core",
-  "name": "itwinjs-core",
-  "vendor": "iTwin",
+  "name": "iTwin.js",
+  "vendor": "Bentley Systems",
   "category": "developer",
   "platforms": [
     "Web"
   ],
   "pricing": "open-source",
-  "oneLiner": "Creates, queries, modifies, and displays infrastructure digital twins that aggregate engineering models.",
+  "oneLiner": "TypeScript libraries from Bentley for building infrastructure digital twin applications.",
   "website": "https://www.itwinjs.org/",
   "addedAt": "2026-12-13",
   "source": "scanner",

@@ -4,7 +4,8 @@
   "vendor": "IPedrax and contributors",
   "category": "interop-ifc",
   "platforms": [
-    "Standalone"
+    "Standalone",
+    "IFC"
   ],
   "pricing": "open-source",
   "license": "MIT OR Apache-2.0",
@@ -14,5 +15,6 @@
   "addedAt": "2026-11-21",
   "released": "2026-10-15",
   "source": "editor",
-  "sourceUrl": "https://github.com/IPedrax/BIMCraft"
+  "sourceUrl": "https://github.com/IPedrax/BIMCraft",
+  "logo": "logos/bimcraft.webp"
 }

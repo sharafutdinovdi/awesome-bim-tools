@@ -13,5 +13,6 @@
   "source": "scanner",
   "sourceUrl": "https://marketplace.autodesk.com/apps/a8fb4d2d-e1ef-45ba-854c-ec957b2464d7",
   "appStoreUrl": "https://marketplace.autodesk.com/apps/a8fb4d2d-e1ef-45ba-854c-ec957b2464d7",
-  "released": "2026-09-21"
+  "released": "2026-09-21",
+  "logo": "logos/shared-parameter-manager.webp"
 }

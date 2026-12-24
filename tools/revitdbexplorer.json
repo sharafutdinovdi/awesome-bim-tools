@@ -14,5 +14,6 @@
   "sourceUrl": "https://github.com/NeVeSpl/RevitDBExplorer",
   "license": "Apache-2.0",
   "githubRepo": "NeVeSpl/RevitDBExplorer",
-  "released": "2022-07-07"
+  "released": "2022-07-07",
+  "logo": "logos/revitdbexplorer.webp"
 }

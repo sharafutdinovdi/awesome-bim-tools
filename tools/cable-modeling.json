@@ -13,5 +13,6 @@
   "source": "scanner",
   "sourceUrl": "https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf",
   "appStoreUrl": "https://marketplace.autodesk.com/apps/4b4cb6a7-10ef-4c75-a6df-b2ff4fb7cdbf",
-  "released": "2024-12-05"
+  "released": "2024-12-05",
+  "logo": "logos/cable-modeling.webp"
 }

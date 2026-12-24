@@ -8,12 +8,13 @@
     "IFC"
   ],
   "pricing": "open-source",
-  "oneLiner": "Displays lightweight RVT and IFC BIM models in a web-based 3D editor.",
+  "oneLiner": "Web 3D editor that displays RVT, IFC, glTF and other model formats.",
   "website": "https://github.com/mlt131220/Astral3D",
   "addedAt": "2026-12-17",
   "source": "scanner",
   "sourceUrl": "https://github.com/mlt131220/Astral3D",
   "license": "Apache-2.0",
   "githubRepo": "mlt131220/Astral3D",
-  "released": "2021-09-29"
+  "released": "2021-09-29",
+  "logo": "logos/astral3d.webp"
 }

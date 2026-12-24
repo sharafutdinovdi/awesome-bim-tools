@@ -7,11 +7,12 @@
     "Revit"
   ],
   "pricing": "free",
-  "oneLiner": "Exports Revit sheets, schedules, site data, and model formats.",
-  "website": "https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672",
+  "oneLiner": "Exports Revit sheets to PDF and DWG, exchanges schedules with Excel and exports IFC and Navisworks files.",
+  "website": "https://svsbimtools.com/exporter",
   "addedAt": "2026-12-07",
   "source": "scanner",
   "sourceUrl": "https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672",
   "appStoreUrl": "https://marketplace.autodesk.com/apps/869968ca-2991-4885-a07c-2e6e05f68672",
-  "released": "2026-07-07"
+  "released": "2026-07-07",
+  "logo": "logos/svs-exporter.webp"
 }

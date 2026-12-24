@@ -8,7 +8,7 @@
   ],
   "pricing": "open-source",
   "oneLiner": "Opens IFC files and exposes spatial hierarchy, relationships, and geometric representations through a Python API.",
-  "website": "https://github.com/compas-dev/compas_ifc",
+  "website": "https://compas.dev/compas_ifc/",
   "addedAt": "2026-12-19",
   "source": "scanner",
   "sourceUrl": "https://github.com/compas-dev/compas_ifc",

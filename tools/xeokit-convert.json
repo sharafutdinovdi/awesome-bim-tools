@@ -4,7 +4,8 @@
   "vendor": "xeokit",
   "category": "interop-ifc",
   "platforms": [
-    "Web"
+    "Standalone",
+    "IFC"
   ],
   "pricing": "open-source",
   "oneLiner": "Converts BIM and AEC models into XKT files for loading into browser viewers.",

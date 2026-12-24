@@ -14,5 +14,6 @@
   "addedAt": "2026-11-21",
   "released": "2026-02-08",
   "source": "editor",
-  "sourceUrl": "https://github.com/mcp-servers-for-revit/mcp-servers-for-revit"
+  "sourceUrl": "https://github.com/mcp-servers-for-revit/mcp-servers-for-revit",
+  "logo": "logos/mcp-servers-for-revit.webp"
 }

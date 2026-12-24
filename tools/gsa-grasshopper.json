@@ -1,7 +1,7 @@
 {
   "slug": "gsa-grasshopper",
   "name": "GSA-Grasshopper",
-  "vendor": "arup-group",
+  "vendor": "Oasys (Arup)",
   "category": "automation",
   "platforms": [
     "Rhino"

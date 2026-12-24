@@ -1,15 +1,16 @@
 {
   "slug": "naviate-accelerate",
   "name": "Naviate Accelerate",
-  "vendor": "Naviate",
+  "vendor": "Symetri",
   "category": "automation",
   "platforms": [
     "Revit"
   ],
   "pricing": "paid",
   "oneLiner": "Provides Revit parameter editing, project cleanup, publishing and productivity commands.",
-  "website": "https://store.naviate.com/products/naviate-accelerate",
+  "website": "https://www.naviate.com/naviate-for-revit/naviate-accelerate/",
   "addedAt": "2026-11-21",
   "source": "editor",
-  "sourceUrl": "https://store.naviate.com/products/naviate-accelerate"
+  "sourceUrl": "https://store.naviate.com/products/naviate-accelerate",
+  "logo": "logos/naviate-accelerate.webp"
 }

@@ -8,8 +8,9 @@
   ],
   "pricing": "paid",
   "oneLiner": "Federates models and checks BIM information and geometry against validation rules.",
-  "website": "https://www.solibri.com/our-offerings",
+  "website": "https://www.solibri.com/",
   "addedAt": "2026-11-21",
   "source": "editor",
-  "sourceUrl": "https://www.solibri.com/our-offerings"
+  "sourceUrl": "https://www.solibri.com/our-offerings",
+  "logo": "logos/solibri.webp"
 }

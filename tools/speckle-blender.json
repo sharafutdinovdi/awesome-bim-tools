@@ -1,13 +1,13 @@
 {
   "slug": "speckle-blender",
-  "name": "speckle-blender",
-  "vendor": "specklesystems",
+  "name": "Speckle for Blender",
+  "vendor": "Speckle",
   "category": "interop-ifc",
   "platforms": [
     "Blender"
   ],
   "pricing": "open-source",
-  "oneLiner": "Provides a Blender connector to get CAD and BIM models into other software.",
+  "oneLiner": "Publishes Blender objects to Speckle and loads models from CAD and BIM tools.",
   "website": "https://speckle.systems/integrations/blender",
   "addedAt": "2026-12-06",
   "source": "scanner",

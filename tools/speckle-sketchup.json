@@ -1,13 +1,13 @@
 {
   "slug": "speckle-sketchup",
-  "name": "speckle-sketchup",
-  "vendor": "specklesystems",
+  "name": "Speckle for SketchUp",
+  "vendor": "Speckle",
   "category": "interop-ifc",
   "platforms": [
     "SketchUp"
   ],
   "pricing": "open-source",
-  "oneLiner": "Connects SketchUp to object-based sharing and version control for geometry and BIM data.",
+  "oneLiner": "Publishes SketchUp models to Speckle and loads models from other design tools.",
   "website": "https://speckle.systems/integrations/sketchup",
   "addedAt": "2026-12-17",
   "source": "scanner",
