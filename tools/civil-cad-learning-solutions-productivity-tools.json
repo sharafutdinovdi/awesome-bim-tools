@@ -1,0 +1,18 @@
+{
+  "slug": "civil-cad-learning-solutions-productivity-tools",
+  "name": "Civil CAD Learning Solutions Productivity Tools",
+  "vendor": "Civil CAD Learning Solutions, LLC",
+  "category": "automation",
+  "platforms": [
+    "Civil 3D"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Supports parking counts, part description renaming, dry utility modeling and labels at intersections in Civil 3D.",
+  "website": "https://marketplace.autodesk.com/apps/6f3e17ea-4a7c-4be6-a460-f6afb03119a7",
+  "addedAt": "2026-12-25",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/6f3e17ea-4a7c-4be6-a460-f6afb03119a7",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/6f3e17ea-4a7c-4be6-a460-f6afb03119a7",
+  "released": "2021-02-12",
+  "logo": "logos/civil-cad-learning-solutions-productivity-tools.webp"
+}

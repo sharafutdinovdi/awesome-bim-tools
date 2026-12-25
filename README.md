@@ -28,6 +28,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
+| [Civil CAD Learning Solutions Productivity Tools](<https://marketplace.autodesk.com/apps/6f3e17ea-4a7c-4be6-a460-f6afb03119a7>) | Civil CAD Learning Solutions, LLC | Civil 3D | paid | Supports parking counts, part description renaming, dry utility modeling and labels at intersections in Civil 3D. |
 | [BIM Project Suite](<https://ctcsoftware.com/product/bim-project-suite>) | CTC Software | Revit | freemium | Bundles Revit tools for sheet production, model data editing and project analysis. |
 | [Dynamo](<https://github.com/DynamoDS/Dynamo>) | Autodesk and Dynamo contributors | Revit, Civil 3D, Standalone | open-source | Provides visual programming and textual scripting for computational design and automation. |
 | [Generate Formwork](<https://marketplace.autodesk.com/apps/72791a65-3f17-49aa-8201-a85b24e4e316>) | Trisita Engineering LLP | Revit | paid | Automates concrete formwork creation and quantity calculation in Revit. |
