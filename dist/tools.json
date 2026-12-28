@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T00:00:00.000Z",
-  "count": 91,
+  "generatedAt": "2026-12-28T00:00:00.000Z",
+  "count": 92,
   "tools": [
     {
       "slug": "ab-mep-supports",
@@ -1212,6 +1212,26 @@
       "source": "scanner",
       "sourceUrl": "https://github.com/EverseDevelopment/revit-glTF-exporter",
       "logo": "logos/revit-gltf-exporter.webp"
+    },
+    {
+      "slug": "revit-ifc",
+      "name": "revit-ifc",
+      "vendor": "Autodesk",
+      "category": "interop-ifc",
+      "platforms": [
+        "Revit",
+        "Navisworks",
+        "IFC"
+      ],
+      "pricing": "open-source",
+      "oneLiner": "Provides Link IFC, IFC export, and the IFC export UI for Revit and improves Navisworks import.",
+      "website": "https://github.com/Autodesk/revit-ifc",
+      "githubRepo": "Autodesk/revit-ifc",
+      "addedAt": "2026-12-28",
+      "released": "2018-06-26",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/Autodesk/revit-ifc",
+      "logo": "logos/revit-ifc.webp"
     },
     {
       "slug": "revit-model-mcp",

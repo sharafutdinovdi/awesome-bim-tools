@@ -141,6 +141,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [Information Delivery Specification (IDS)](<https://github.com/buildingSMART/IDS>) | buildingSMART | IFC | free | buildingSMART standard for writing computer-checkable information requirements for IFC models, in XML. |
 | [IES Sync for Revit](<https://www.iesve.com/products/ies-sync>) | Integrated Environmental Solutions | Revit, Standalone | paid | Prepares and transfers Revit analytical geometry for building-performance analysis in IES VE. |
 | [IfcConvert](<https://docs.ifcopenshell.org/ifcconvert.html>) | IfcOpenShell contributors | Standalone, IFC | open-source | Converts IFC models into other geometry and data formats from the command line. |
+| [revit-ifc](<https://github.com/Autodesk/revit-ifc>) | Autodesk | Revit, Navisworks, IFC | open-source | Provides Link IFC, IFC export, and the IFC export UI for Revit and improves Navisworks import. |
 | [Rhino.Inside.Revit](<https://www.rhino3d.com/inside/revit/>) | Robert McNeel &#38; Associates | Revit, Rhino | open-source | Embeds Rhino and Grasshopper within Revit for geometry and BIM workflows. |
 | [Speckle for Blender](<https://speckle.systems/integrations/blender>) | Speckle | Blender | open-source | Publishes Blender objects to Speckle and loads models from CAD and BIM tools. |
 | [Speckle for Revit](<https://speckle.systems/integrations/revit>) | Speckle | Revit | open-source | Exchanges Revit geometry and object data with other design tools through Speckle connectors. |
