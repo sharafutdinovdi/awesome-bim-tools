@@ -1,0 +1,19 @@
+{
+  "slug": "block-references-to-from-excel-worksheet-package",
+  "name": "Block references to/ from Excel® worksheet package",
+  "vendor": "NTCL Soft",
+  "category": "data",
+  "platforms": [
+    "AutoCAD",
+    "Civil 3D"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Supports AutoCAD Block to Excel data exchange, batch Block attribute creation, and multi-file batch plotting.",
+  "website": "https://marketplace.autodesk.com/apps/bf3a198b-fc48-4c1a-a170-e931b3459e1b",
+  "addedAt": "2026-12-30",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/bf3a198b-fc48-4c1a-a170-e931b3459e1b",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/bf3a198b-fc48-4c1a-a170-e931b3459e1b",
+  "released": "2022-09-08",
+  "logo": "logos/block-references-to-from-excel-worksheet-package.webp"
+}

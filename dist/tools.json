@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T00:00:00.000Z",
-  "count": 92,
+  "generatedAt": "2026-12-30T00:00:00.000Z",
+  "count": 94,
   "tools": [
     {
       "slug": "ab-mep-supports",
@@ -217,6 +217,25 @@
       "source": "editor",
       "sourceUrl": "https://github.com/bimwright/rvt-mcp",
       "logo": "logos/bimwright-rvt-mcp.webp"
+    },
+    {
+      "slug": "block-references-to-from-excel-worksheet-package",
+      "name": "Block references to/ from Excel® worksheet package",
+      "vendor": "NTCL Soft",
+      "category": "data",
+      "platforms": [
+        "AutoCAD",
+        "Civil 3D"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Supports AutoCAD Block to Excel data exchange, batch Block attribute creation, and multi-file batch plotting.",
+      "website": "https://marketplace.autodesk.com/apps/bf3a198b-fc48-4c1a-a170-e931b3459e1b",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/bf3a198b-fc48-4c1a-a170-e931b3459e1b",
+      "addedAt": "2026-12-30",
+      "released": "2022-09-08",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/bf3a198b-fc48-4c1a-a170-e931b3459e1b",
+      "logo": "logos/block-references-to-from-excel-worksheet-package.webp"
     },
     {
       "slug": "bonsai",
@@ -1501,6 +1520,25 @@
       "source": "editor",
       "sourceUrl": "https://speckle.systems/integrations/revit",
       "logo": "logos/speckle-revit.webp"
+    },
+    {
+      "slug": "speckle-server",
+      "name": "speckle-server",
+      "vendor": "specklesystems",
+      "category": "developer",
+      "platforms": [
+        "Web"
+      ],
+      "pricing": "open-source",
+      "license": "Apache-2.0",
+      "oneLiner": "Provides a Server, Frontend, 3D Viewer and JS utilities to stream objects from the Speckle Server API.",
+      "website": "https://speckle.systems/",
+      "githubRepo": "specklesystems/speckle-server",
+      "addedAt": "2026-12-30",
+      "released": "2020-04-14",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/specklesystems/speckle-server",
+      "logo": "logos/speckle-server.webp"
     },
     {
       "slug": "speckle-sketchup",

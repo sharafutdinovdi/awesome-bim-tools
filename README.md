@@ -68,6 +68,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
 | [bimroom](<https://www.bimroom.com/>) | Bimform AG | Revit | free | Provides access to generic and manufacturer BIM objects to search, place, and replace directly within Revit. |
+| [Block references to/ from Excel® worksheet package](<https://marketplace.autodesk.com/apps/bf3a198b-fc48-4c1a-a170-e931b3459e1b>) | NTCL Soft | AutoCAD, Civil 3D | paid | Supports AutoCAD Block to Excel data exchange, batch Block attribute creation, and multi-file batch plotting. |
 | [Export/ Import Excel](<https://mlabsolution.com/revit-export-import-excel/>) | MLabs | Revit | free | Exports Revit schedules to Excel and imports the edits back into the model. |
 | [FamilyReviser](<https://diroots.com/revit-plugins/manage-revit-families-and-worksets-with-familyreviser/>) | DiRoots | Revit | freemium | Manages Revit families and worksets and exports families from projects. |
 | [Ideate BIMLink](<https://ideatesoftware.com/ideate-bimlink>) | Ideate Software, GRAITEC Group | Revit | paid | Exports Revit model data to Excel and imports spreadsheet edits back into the model. |
@@ -159,6 +160,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [RevitDBExplorer](<https://github.com/NeVeSpl/RevitDBExplorer>) | NeVeSpl | Revit | open-source | Provides Revit database exploration to edit parameter values, query the database and visualize geometrical features of elements. |
 | [RevitLookup](<https://github.com/lookup-foundation/RevitLookup>) | Lookup Foundation | Revit | open-source | Inspects Revit database elements, properties, parameters and object relationships. |
 | [RevitUnit](<https://github.com/Nice3point/RevitUnit>) | Nice3point | Revit | open-source | Runs unit tests and hooks for Revit add-ins within Revit's single-threaded API context. |
+| [speckle-server](<https://speckle.systems/>) | specklesystems | Web | open-source | Provides a Server, Frontend, 3D Viewer and JS utilities to stream objects from the Speckle Server API. |
 | [specklepy](<https://docs.speckle.systems/developers/sdks/python/introduction>) | Speckle | Standalone | open-source | Provides a Python SDK to send and receive data from a Speckle Server and interact with the Speckle API. |
 
 <!-- END TOOLS -->

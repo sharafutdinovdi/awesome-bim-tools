@@ -1,0 +1,19 @@
+{
+  "slug": "speckle-server",
+  "name": "speckle-server",
+  "vendor": "specklesystems",
+  "category": "developer",
+  "platforms": [
+    "Web"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Provides a Server, Frontend, 3D Viewer and JS utilities to stream objects from the Speckle Server API.",
+  "website": "https://speckle.systems/",
+  "addedAt": "2026-12-30",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/specklesystems/speckle-server",
+  "license": "Apache-2.0",
+  "githubRepo": "specklesystems/speckle-server",
+  "released": "2020-04-14",
+  "logo": "logos/speckle-server.webp"
+}
