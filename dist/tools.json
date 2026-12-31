@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T00:00:00.000Z",
-  "count": 94,
+  "generatedAt": "2026-12-31T00:00:00.000Z",
+  "count": 95,
   "tools": [
     {
       "slug": "ab-mep-supports",
@@ -1684,6 +1684,25 @@
       "source": "editor",
       "sourceUrl": "https://www.chaos.com/veras",
       "logo": "logos/veras.webp"
+    },
+    {
+      "slug": "xbimgeometry",
+      "name": "XbimGeometry",
+      "vendor": "xBimTeam",
+      "category": "developer",
+      "platforms": [
+        "IFC"
+      ],
+      "pricing": "open-source",
+      "license": "CDDL-1.0",
+      "oneLiner": "Provides geometric and topological operations to visualise models in 3D as a tessellated scene or mesh.",
+      "website": "https://github.com/xBimTeam/XbimGeometry",
+      "githubRepo": "xBimTeam/XbimGeometry",
+      "addedAt": "2026-12-31",
+      "released": "2014-12-09",
+      "source": "scanner",
+      "sourceUrl": "https://github.com/xBimTeam/XbimGeometry",
+      "logo": "logos/xbimgeometry.webp"
     },
     {
       "slug": "xeokit-convert",

@@ -1,0 +1,19 @@
+{
+  "slug": "xbimgeometry",
+  "name": "XbimGeometry",
+  "vendor": "xBimTeam",
+  "category": "developer",
+  "platforms": [
+    "IFC"
+  ],
+  "pricing": "open-source",
+  "oneLiner": "Provides geometric and topological operations to visualise models in 3D as a tessellated scene or mesh.",
+  "website": "https://github.com/xBimTeam/XbimGeometry",
+  "addedAt": "2026-12-31",
+  "source": "scanner",
+  "sourceUrl": "https://github.com/xBimTeam/XbimGeometry",
+  "license": "CDDL-1.0",
+  "githubRepo": "xBimTeam/XbimGeometry",
+  "released": "2014-12-09",
+  "logo": "logos/xbimgeometry.webp"
+}

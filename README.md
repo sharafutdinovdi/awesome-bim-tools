@@ -162,6 +162,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [RevitUnit](<https://github.com/Nice3point/RevitUnit>) | Nice3point | Revit | open-source | Runs unit tests and hooks for Revit add-ins within Revit's single-threaded API context. |
 | [speckle-server](<https://speckle.systems/>) | specklesystems | Web | open-source | Provides a Server, Frontend, 3D Viewer and JS utilities to stream objects from the Speckle Server API. |
 | [specklepy](<https://docs.speckle.systems/developers/sdks/python/introduction>) | Speckle | Standalone | open-source | Provides a Python SDK to send and receive data from a Speckle Server and interact with the Speckle API. |
+| [XbimGeometry](<https://github.com/xBimTeam/XbimGeometry>) | xBimTeam | IFC | open-source | Provides geometric and topological operations to visualise models in 3D as a tessellated scene or mesh. |
 
 <!-- END TOOLS -->
 
