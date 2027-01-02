@@ -110,6 +110,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
+| [AEC Pilot](<https://www.aecpilot.com/>) | 7Dimensions | Revit, Navisworks, AutoCAD, Civil 3D | paid | Runs an AI chat and a local MCP server inside Revit, AutoCAD, Civil 3D and Navisworks to query and edit the open model. |
 | [BIMwright rvt-mcp](<https://github.com/bimwright/rvt-mcp>) | BIMwright contributors | Revit | open-source | Provides local Revit MCP tools, C&#35; execution and optional reusable personal tools through ToolBaker. |
 | [Finch](<https://www.finch3d.com/product>) | Finch / Chaos | Revit, Forma, Rhino, Archicad, Web | freemium | Generates floor plans and connects Forma massing to Revit BIM workflows. |
 | [Horizun Revit MCP](<https://github.com/HorizunGroup/horizun-revit-mcp>) | Horizun Group | Revit | open-source | Connects MCP clients to Revit for typed modelling, drawings, audits, quantities and exports. |

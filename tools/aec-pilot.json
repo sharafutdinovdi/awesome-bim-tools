@@ -1,0 +1,21 @@
+{
+  "slug": "aec-pilot",
+  "name": "AEC Pilot",
+  "vendor": "7Dimensions",
+  "category": "ai-mcp",
+  "platforms": [
+    "Revit",
+    "Navisworks",
+    "AutoCAD",
+    "Civil 3D"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Runs an AI chat and a local MCP server inside Revit, AutoCAD, Civil 3D and Navisworks to query and edit the open model.",
+  "website": "https://www.aecpilot.com/",
+  "addedAt": "2027-01-02",
+  "released": "2026-08-06",
+  "source": "community",
+  "sourceUrl": "https://github.com/sharafutdinovdi/awesome-bim-tools/issues/10",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/64aff156-c166-4dd5-93f4-d79aa0ed3502",
+  "logo": "logos/aec-pilot.webp"
+}

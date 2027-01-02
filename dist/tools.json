@@ -1,6 +1,6 @@
 {
   "generatedAt": "2027-01-02T00:00:00.000Z",
-  "count": 97,
+  "count": 98,
   "tools": [
     {
       "slug": "ab-mep-supports",
@@ -37,6 +37,27 @@
       "source": "scanner",
       "sourceUrl": "https://marketplace.autodesk.com/apps/a4dee151-99eb-4123-892e-25283ddd2776",
       "logo": "logos/advanced-revision-cloud.webp"
+    },
+    {
+      "slug": "aec-pilot",
+      "name": "AEC Pilot",
+      "vendor": "7Dimensions",
+      "category": "ai-mcp",
+      "platforms": [
+        "Revit",
+        "Navisworks",
+        "AutoCAD",
+        "Civil 3D"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Runs an AI chat and a local MCP server inside Revit, AutoCAD, Civil 3D and Navisworks to query and edit the open model.",
+      "website": "https://www.aecpilot.com/",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/64aff156-c166-4dd5-93f4-d79aa0ed3502",
+      "addedAt": "2027-01-02",
+      "released": "2026-08-06",
+      "source": "community",
+      "sourceUrl": "https://github.com/sharafutdinovdi/awesome-bim-tools/issues/10",
+      "logo": "logos/aec-pilot.webp"
     },
     {
       "slug": "ag-hanger-generator",
