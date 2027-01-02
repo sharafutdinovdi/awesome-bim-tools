@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T00:00:00.000Z",
-  "count": 95,
+  "generatedAt": "2027-01-02T00:00:00.000Z",
+  "count": 97,
   "tools": [
     {
       "slug": "ab-mep-supports",
@@ -124,6 +124,24 @@
       "source": "editor",
       "sourceUrl": "https://www.apps.atomatiq.io/electrical-pack",
       "logo": "logos/atomatiq-electric-pack.webp"
+    },
+    {
+      "slug": "auto-finishes",
+      "name": "Auto Finishes",
+      "vendor": "Biminent",
+      "category": "automation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "paid",
+      "oneLiner": "Creates floor, wall and ceiling finishes in Revit from your own types, keeping openings cut and adding room data.",
+      "website": "https://marketplace.autodesk.com/apps/e8f30727-4131-477b-bbd0-f1425b6e161c",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/e8f30727-4131-477b-bbd0-f1425b6e161c",
+      "addedAt": "2027-01-02",
+      "released": "2023-05-15",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/e8f30727-4131-477b-bbd0-f1425b6e161c",
+      "logo": "logos/auto-finishes.webp"
     },
     {
       "slug": "bimcollab-zoom",
@@ -1664,6 +1682,24 @@
       "source": "editor",
       "sourceUrl": "https://www.testfit.io/product/site-solver",
       "logo": "logos/testfit-site-solver.webp"
+    },
+    {
+      "slug": "tool-palette-free",
+      "name": "Tool Palette Free",
+      "vendor": "BIMGrove",
+      "category": "automation",
+      "platforms": [
+        "Revit"
+      ],
+      "pricing": "free",
+      "oneLiner": "Creates responsive buttons from the active project's loaded families.",
+      "website": "https://marketplace.autodesk.com/apps/db3f1ce5-15d9-476b-98c8-64296f559109",
+      "appStoreUrl": "https://marketplace.autodesk.com/apps/db3f1ce5-15d9-476b-98c8-64296f559109",
+      "addedAt": "2027-01-02",
+      "released": "2026-11-20",
+      "source": "scanner",
+      "sourceUrl": "https://marketplace.autodesk.com/apps/db3f1ce5-15d9-476b-98c8-64296f559109",
+      "logo": "logos/tool-palette-free.webp"
     },
     {
       "slug": "veras",

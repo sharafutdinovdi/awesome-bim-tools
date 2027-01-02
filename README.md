@@ -28,6 +28,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 
 | Name | Maker | Platforms | Pricing | What it does |
 | --- | --- | --- | --- | --- |
+| [Auto Finishes](<https://marketplace.autodesk.com/apps/e8f30727-4131-477b-bbd0-f1425b6e161c>) | Biminent | Revit | paid | Creates floor, wall and ceiling finishes in Revit from your own types, keeping openings cut and adding room data. |
 | [Civil CAD Learning Solutions Productivity Tools](<https://marketplace.autodesk.com/apps/6f3e17ea-4a7c-4be6-a460-f6afb03119a7>) | Civil CAD Learning Solutions, LLC | Civil 3D | paid | Supports parking counts, part description renaming, dry utility modeling and labels at intersections in Civil 3D. |
 | [BIM Project Suite](<https://ctcsoftware.com/product/bim-project-suite>) | CTC Software | Revit | freemium | Bundles Revit tools for sheet production, model data editing and project analysis. |
 | [Dynamo](<https://github.com/DynamoDS/Dynamo>) | Autodesk and Dynamo contributors | Revit, Civil 3D, Standalone | open-source | Provides visual programming and textual scripting for computational design and automation. |
@@ -45,6 +46,7 @@ See the [catalog schema](schema/catalog.schema.json) and [tool schema](schema/to
 | [Section Box Pro](<https://marketplace.autodesk.com/apps/38e18e6c-ce04-4f1b-964f-62cc9250eb09>) | Penguin Tools (PTP) | Revit | free | Creates precise 3D views around selected elements in Revit, with auto-naming, batch view creation, and buffer presets. |
 | [SVS Exporter](<https://svsbimtools.com/exporter>) | SVS Team | Revit | free | Exports Revit sheets to PDF and DWG, exchanges schedules with Excel and exports IFC and Navisworks files. |
 | [TabManager - Themes &#38; View Navigation](<https://marketplace.autodesk.com/apps/d2df7113-415c-4d65-97e4-85db80f698a9>) | NOVA Addins | Revit | paid | Provides custom UI themes, visual tab previews, and instant view search across open Revit models. |
+| [Tool Palette Free](<https://marketplace.autodesk.com/apps/db3f1ce5-15d9-476b-98c8-64296f559109>) | BIMGrove | Revit | free | Creates responsive buttons from the active project's loaded families. |
 
 ### Documentation and sheets
 

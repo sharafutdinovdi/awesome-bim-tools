@@ -1,0 +1,18 @@
+{
+  "slug": "auto-finishes",
+  "name": "Auto Finishes",
+  "vendor": "Biminent",
+  "category": "automation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "paid",
+  "oneLiner": "Creates floor, wall and ceiling finishes in Revit from your own types, keeping openings cut and adding room data.",
+  "website": "https://marketplace.autodesk.com/apps/e8f30727-4131-477b-bbd0-f1425b6e161c",
+  "addedAt": "2027-01-02",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/e8f30727-4131-477b-bbd0-f1425b6e161c",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/e8f30727-4131-477b-bbd0-f1425b6e161c",
+  "released": "2023-05-15",
+  "logo": "logos/auto-finishes.webp"
+}

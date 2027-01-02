@@ -1,0 +1,18 @@
+{
+  "slug": "tool-palette-free",
+  "name": "Tool Palette Free",
+  "vendor": "BIMGrove",
+  "category": "automation",
+  "platforms": [
+    "Revit"
+  ],
+  "pricing": "free",
+  "oneLiner": "Creates responsive buttons from the active project's loaded families.",
+  "website": "https://marketplace.autodesk.com/apps/db3f1ce5-15d9-476b-98c8-64296f559109",
+  "addedAt": "2027-01-02",
+  "source": "scanner",
+  "sourceUrl": "https://marketplace.autodesk.com/apps/db3f1ce5-15d9-476b-98c8-64296f559109",
+  "appStoreUrl": "https://marketplace.autodesk.com/apps/db3f1ce5-15d9-476b-98c8-64296f559109",
+  "released": "2026-11-20",
+  "logo": "logos/tool-palette-free.webp"
+}
